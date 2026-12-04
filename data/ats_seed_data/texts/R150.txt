@@ -1,0 +1,23 @@
+Maria Sheikh
+maria.sheikh@example.com | +1-555-0163 | Dubai
+Address: House 62, Street 16, Dubai
+
+Summary
+Senior Business Analyst with 10.8 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Business Analyst - Cobalt Technologies, London (Jul 2024 - Present)
+* Mentored colleagues on SQL and contributed to team standards.
+* Mentored colleagues on Python and contributed to team standards.
+Business Analyst - Apex Digital, London (Dec 2019 - May 2024)
+* Delivered projects using Excel, working closely with cross-functional teammates.
+* Applied data visualization to solve recurring problems and documented the approach, reducing turnaround time by 28%.
+Reporting Analyst - Cobalt Technologies, Faisalabad (Nov 2015 - Oct 2019)
+* Used hypothesis tests and regression analysis to improve turnaround time and reduce rework.
+* Applied Tableau to solve recurring problems and documented the approach, reducing turnaround time by 36%.
+
+Education
+BS in Data Science, Alder Hill University (2014)
+
+Skills
+SQL, Microsoft Excel, data visualization, Python, Tableau

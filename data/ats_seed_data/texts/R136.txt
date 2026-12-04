@@ -1,0 +1,24 @@
+Amina Iqbal
+amina.iqbal34@example.com | +1-555-0102 | Bengaluru
+Address: House 55, Street 25, Bengaluru
+
+Summary
+Junior Python Developer with 2.1 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Python Developer - Quanta Cloud, Berlin (Nov 2024 - Present)
+* Used Python to improve turnaround time and reduce rework.
+* Built and maintained solutions with Git for production use, reducing turnaround time by 29%.
+* Mentored colleagues on Flask and contributed to team standards.
+* Delivered projects using Docker, working closely with cross-functional teammates, reducing turnaround time by 10%.
+* Applied RESTful services to solve recurring problems and documented the approach.
+* Built and maintained solutions with Amazon Web Services for production use, reducing turnaround time by 13%.
+* Used SQL to improve turnaround time and reduce rework.
+* Used relational databases, including schema design and query tuning to improve turnaround time and reduce rework.
+* Used Jenkins to improve turnaround time and reduce rework, reducing turnaround time by 10%.
+
+Education
+BS in Information Technology, Eastgate Polytechnic (2023)
+
+Skills
+Python, REST, SQL, Docker, GitHub, Amazon Web Services

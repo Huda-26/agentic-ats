@@ -1,0 +1,21 @@
+Elena Chen
+elena.chen@example.com | +1-555-0142 | Islamabad
+Date of birth: 8 May 2002
+Address: House 98, Street 1, Islamabad
+
+Summary
+Junior Test Engineer with 1.2 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Test Engineer - Ironleaf Works, Islamabad (2025 - Present)
+* Applied REST to solve recurring problems and documented the approach, reducing turnaround time by 35%.
+* Mentored colleagues on CI/CD and contributed to team standards, reducing turnaround time by 45%.
+* Delivered projects using scripted regression checks that run on every build, working closely with cross-functional teammates.
+* Delivered projects using Jira, working closely with cross-functional teammates.
+* Delivered projects using Postman, working closely with cross-functional teammates.
+
+Education
+BE in Electrical Engineering, Lakeshore University (2024)
+
+Skills
+Selenium, manual testing, Jira, Postman, REST, GitHub Actions, SQL

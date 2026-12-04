@@ -1,0 +1,23 @@
+Bilal Khan
+bilal.khan25@example.com | +1-555-0129 | Islamabad
+
+Summary
+Cloud Engineer with 4.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Cloud Engineer - Ironleaf Analytics, London (2024 - Present)
+* Applied GCP to solve recurring problems and documented the approach, reducing turnaround time by 31%.
+* Built and maintained solutions with Git for production use.
+* Built and maintained solutions with Python for production use.
+* Applied k8s to solve recurring problems and documented the approach, reducing turnaround time by 24%.
+Site Reliability Engineer - Skyline Analytics, Berlin (2021 - 2024)
+* Used Bash to improve turnaround time and reduce rework.
+* Mentored colleagues on Helm and contributed to team standards, reducing turnaround time by 16%.
+* Applied Docker to solve recurring problems and documented the approach.
+* Used Linux to improve turnaround time and reduce rework, reducing turnaround time by 11%.
+
+Education
+BS in Software Engineering, Meridian Institute of Computing (2021)
+
+Skills
+Linux, k8s, Jenkins, GitHub, Python, Helm, GCP

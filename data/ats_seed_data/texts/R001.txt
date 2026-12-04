@@ -1,0 +1,18 @@
+Hannah Schmidt
+hannah.schmidt76@example.com | +1-555-0164 | London
+
+Summary
+Business Analyst with 5.0 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Business Analyst - Skyline Systems, Islamabad (Sep 2024 - Present)
+* Applied data visualization to solve recurring problems and documented the approach.
+* Delivered projects using R, working closely with cross-functional teammates.
+BI Analyst - Orbit Group, Islamabad (Dec 2021 - Sep 2024)
+* Used Microsoft Excel to improve turnaround time and reduce rework.
+
+Education
+BS in Statistics, Riverbend College of Engineering (2020)
+
+Skills
+Excel, data visualization, R, PowerBI

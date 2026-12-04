@@ -1,0 +1,25 @@
+Tariq Khan
+tariq.khan59@example.com | +1-555-0183 | Rawalpindi
+Address: House 36, Street 20, Rawalpindi
+
+Summary
+Senior Software Engineer with 7.0 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Ironleaf Systems, Bengaluru (2025 - Present)
+* Mentored colleagues on REST and contributed to team standards, reducing turnaround time by 36%.
+* Delivered projects using GitHub, working closely with cross-functional teammates.
+* Mentored colleagues on SQL and contributed to team standards, reducing turnaround time by 52%.
+Web Application Developer - Apex Technologies, Berlin (2021 - 2025)
+* Mentored colleagues on Postgres and contributed to team standards, reducing turnaround time by 32%.
+* Applied Express to solve recurring problems and documented the approach.
+* Built and maintained solutions with HTML/CSS for production use, reducing turnaround time by 10%.
+Software Engineer - Apex Group, Berlin (2019 - 2021)
+* Delivered projects using ReactJS, working closely with cross-functional teammates, reducing turnaround time by 41%.
+* Applied JavaScript to solve recurring problems and documented the approach.
+
+Education
+BS in Computer Science, Riverbend College of Engineering (2019)
+
+Skills
+JS, ReactJS, SQL, RESTful services, HTML/CSS, Mongo, Postgres

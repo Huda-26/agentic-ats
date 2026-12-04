@@ -1,0 +1,21 @@
+Fatima Chen
+fatima.chen11@example.com | +1-555-0160 | Singapore
+
+Summary
+API Developer with 3.8 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Lumen Solutions, Bengaluru (2025 - Present)
+* Mentored colleagues on Git and contributed to team standards, reducing turnaround time by 16%.
+* Mentored colleagues on Postgres and contributed to team standards, reducing turnaround time by 26%.
+* Applied Kubernetes to solve recurring problems and documented the approach, reducing turnaround time by 54%.
+Python Developer - Skyline Group, Islamabad (2023 - 2025)
+* Mentored colleagues on RESTful services and contributed to team standards.
+* Applied Python to solve recurring problems and documented the approach.
+* Mentored colleagues on relational databases, including schema design and query tuning and contributed to team standards.
+
+Education
+BS in Software Engineering, Granite State Institute (2022)
+
+Skills
+Python, PostgreSQL, Django

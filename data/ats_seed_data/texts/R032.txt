@@ -1,0 +1,24 @@
+Mariam Khan
+mariam.khan6@example.com | +1-555-0157 | Karachi
+
+Summary
+Senior NLP Engineer with 9.7 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior NLP Engineer - Quanta Cloud, Toronto (Apr 2022 - Present)
+* Built and maintained solutions with Python for production use.
+* Used pandas/NumPy to improve turnaround time and reduce rework.
+* Used PyTorch to improve turnaround time and reduce rework.
+Research Engineer - Cedar Systems, Faisalabad (Sep 2019 - Feb 2022)
+* Built and maintained solutions with ML for production use.
+* Applied SQL to solve recurring problems and documented the approach.
+* Mentored colleagues on transformer models and contributed to team standards, reducing turnaround time by 38%.
+ML Engineer - Apex Solutions, Austin (Feb 2017 - Sep 2019)
+* Applied natural language processing to solve recurring problems and documented the approach, reducing turnaround time by 26%.
+* Delivered projects using HF Hub, working closely with cross-functional teammates.
+
+Education
+BS in Data Science, Riverbend College of Engineering (2017)
+
+Skills
+Python 3, ML, NLP, pandas/NumPy, SQL, transformer models, HF Hub

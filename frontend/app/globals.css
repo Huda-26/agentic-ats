@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-bg: 255 255 255;
+  --secondary-bg: 248 250 252;
+  --primary-fg: 241 245 249;
+  --secondary-fg: 241 245 249;
+  --text-primary: 15 23 42;
+  --text-secondary: 71 85 105;
+  --text-tertiary: 148 163 184;
+  --border: 226 232 240;
+  --accent: 79 70 229; /* Indigo 600 */
+  --accent-dark: 67 56 202;
+  --accent-darkest: 55 48 163;
+  --accent-light: 99 102 241;
+  --status-success: 5 150 105;
+  --status-error: 225 29 72;
+  --status-warning: 217 119 6;
+  --status-alert: 245 158 11;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --primary-bg: 17 24 39;
+  --secondary-bg: 11 15 23;
+  --primary-fg: 30 41 59;
+  --secondary-fg: 30 41 59;
+  --text-primary: 241 245 249;
+  --text-secondary: 148 163 184;
+  --text-tertiary: 100 116 139;
+  --border: 30 41 59;
+  --accent: 99 102 241;
+  --accent-dark: 79 70 229;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-jakarta), var(--font-inter), sans-serif;
+    letter-spacing: -0.015em;
+  }
+  code, pre, .font-mono {
+    font-family: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(79, 70, 229);
+  outline-offset: 2px;
+}

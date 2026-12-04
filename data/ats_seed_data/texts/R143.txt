@@ -1,0 +1,17 @@
+Yuki Hussain
+yuki.hussain@example.com | +1-555-0179 | Toronto
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Cobalt Systems, Faisalabad (Feb 2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+BS in Software Engineering, Eastgate Polytechnic (2026)
+
+Skills
+FastAPI, Docker, Jenkins, data visualization, TypeScript, NLP, RESTful services, PowerBI, SQL, HTML/CSS, Python 3, Microsoft Excel, PostgreSQL, Linux, Tableau, ES6, NodeJS, GitHub, Java 17, k8s, Django, ML, Terraform, PyTorch, pandas

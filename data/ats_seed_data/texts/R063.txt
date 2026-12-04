@@ -1,0 +1,18 @@
+Kenji Ali
+kenji.ali@example.com | +1-555-0133 | Rawalpindi
+Address: House 80, Street 12, Rawalpindi
+
+Summary
+Junior Reporting Analyst with 2.3 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Reporting Analyst - Nimbus Technologies, Berlin (Aug 2024 - Present)
+* Used SQL to improve turnaround time and reduce rework.
+* Used Microsoft Excel to improve turnaround time and reduce rework, reducing turnaround time by 38%.
+* Delivered projects using Tableau, working closely with cross-functional teammates, reducing turnaround time by 16%.
+
+Education
+BS in Statistics, Silverline College (2023)
+
+Skills
+Microsoft Excel, dbt

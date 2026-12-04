@@ -1,0 +1,22 @@
+Ahmed Lee
+ahmed.lee@example.com | +1-555-0120 | London
+
+Summary
+Junior Data Scientist with 1.6 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Data Scientist - Orbit Technologies, Berlin (2025 - Present)
+* Mentored colleagues on PyTorch and contributed to team standards, reducing turnaround time by 40%.
+* Delivered projects using transformer models, working closely with cross-functional teammates, reducing turnaround time by 27%.
+* Mentored colleagues on ML and contributed to team standards.
+* Built and maintained solutions with NLP for production use.
+* Applied Python 3 to solve recurring problems and documented the approach, reducing turnaround time by 47%.
+* Built and maintained solutions with pandas for production use, reducing turnaround time by 58%.
+* Applied GitHub to solve recurring problems and documented the approach.
+* Used sklearn to improve turnaround time and reduce rework.
+
+Education
+BS in Data Science, Westbrook University (2025)
+
+Skills
+Python, natural language processing, pandas, sklearn, PyTorch, transformer models, GitHub

@@ -1,0 +1,24 @@
+Maria Ibrahim
+maria.ibrahim94@example.com | +1-555-0117 | Singapore
+Date of birth: 3 July 1997
+
+Summary
+Senior Software Engineer with 7.1 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Quanta Analytics, Toronto (2024 - Present)
+* Delivered projects using microservices, working closely with cross-functional teammates, reducing turnaround time by 19%.
+* Used SQL to improve turnaround time and reduce rework.
+* Applied Java to solve recurring problems and documented the approach.
+Backend Engineer - Quanta Group, Austin (2022 - 2024)
+* Delivered projects using Amazon Web Services, working closely with cross-functional teammates, reducing turnaround time by 44%.
+* Used Git to improve turnaround time and reduce rework.
+* Applied Maven to solve recurring problems and documented the approach.
+Java Developer - Cedar Analytics, Bengaluru (2019 - 2022)
+* Built and maintained solutions with Spring for production use.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2018)
+
+Skills
+Java 17, Spring, SQL, microservice architecture, Git, Amazon Web Services

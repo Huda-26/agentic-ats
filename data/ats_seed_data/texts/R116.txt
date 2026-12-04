@@ -1,0 +1,25 @@
+Arjun Hussain
+arjun.hussain@example.com | +1-555-0183 | Dubai
+Address: House 66, Street 11, Dubai
+
+Summary
+Senior NLP Engineer with 8.8 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior NLP Engineer - Harbor Networks, Austin (2024 - Present)
+* Used PyTorch to improve turnaround time and reduce rework.
+* Used natural language processing to improve turnaround time and reduce rework.
+* Built and maintained solutions with Python 3 for production use, reducing turnaround time by 45%.
+NLP Engineer - Apex Analytics, Singapore (2021 - 2023)
+* Mentored colleagues on sklearn and contributed to team standards.
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Built and maintained solutions with Hugging Face for production use.
+Data Scientist - Skyline Group, Berlin (2017 - 2021)
+* Applied Transformers to solve recurring problems and documented the approach.
+* Applied machine learning to solve recurring problems and documented the approach.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2017)
+
+Skills
+Python, machine learning, NLP, pandas/NumPy, scikit-learn, PyTorch, transformer models, HF Hub

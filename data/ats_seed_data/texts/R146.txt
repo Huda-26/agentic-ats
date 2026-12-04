@@ -1,0 +1,19 @@
+Bilal Kumar
+bilal.kumar91@example.com | +1-555-0174 | Singapore
+
+Summary
+Junior Backend Engineer with 2.2 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Backend Engineer - Harbor Systems, Lahore (2024 - Present)
+* Built and maintained solutions with Git for production use.
+* Built and maintained solutions with Flask for production use, reducing turnaround time by 56%.
+* Built and maintained solutions with Redis for production use.
+* Mentored colleagues on Python 3 and contributed to team standards.
+* Delivered projects using SQL, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Meridian Institute of Computing (2023)
+
+Skills
+Python, SQL, Redis, Flask

@@ -1,0 +1,20 @@
+Tariq Okafor
+tariq.okafor@example.com | +1-555-0134 | Rawalpindi
+
+Summary
+UI Engineer with 3.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+UI Engineer - Verdant Analytics, Berlin (Mar 2025 - Present)
+* Built and maintained solutions with JavaScript for production use.
+* Used Next.js to improve turnaround time and reduce rework, reducing turnaround time by 50%.
+* Delivered projects using TypeScript, working closely with cross-functional teammates.
+Frontend Developer - Lumen Solutions, Faisalabad (Mar 2023 - Mar 2025)
+* Delivered projects using HTML5 and CSS3, working closely with cross-functional teammates.
+* Built and maintained solutions with Git for production use.
+
+Education
+BS in Computer Science, Lakeshore University (2023)
+
+Skills
+HTML5 and CSS3, TypeScript, NextJS

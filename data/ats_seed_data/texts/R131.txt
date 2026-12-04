@@ -1,0 +1,23 @@
+Sofia Sheikh
+sofia.sheikh@example.com | +1-555-0128 | Dubai
+Address: House 51, Street 11, Dubai
+
+Summary
+Python Developer with 5.3 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Python Developer - Harbor Cloud, Austin (2024 - Present)
+* Used containerised services and images to improve turnaround time and reduce rework, reducing turnaround time by 28%.
+* Delivered projects using Python 3, working closely with cross-functional teammates.
+* Built and maintained solutions with automated build, test and release pipelines for production use.
+* Mentored colleagues on Django REST Framework and contributed to team standards.
+Backend Engineer - Ironleaf Solutions, Berlin (2021 - 2023)
+* Used k8s to improve turnaround time and reduce rework, reducing turnaround time by 53%.
+* Built and maintained solutions with AWS for production use, reducing turnaround time by 47%.
+* Mentored colleagues on GitHub and contributed to team standards, reducing turnaround time by 36%.
+
+Education
+BS in Information Technology, Meridian Institute of Computing (2021)
+
+Skills
+SQL, k8s, Django REST Framework

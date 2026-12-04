@@ -1,0 +1,18 @@
+Mateo Tanaka
+mateo.tanaka@example.com | +1-555-0182 | Singapore
+
+Summary
+Junior QA Engineer with 0.9 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior QA Engineer - Harbor Cloud, Rawalpindi (2026 - Present)
+* Used Cypress to improve turnaround time and reduce rework.
+* Used GitHub Actions to improve turnaround time and reduce rework, reducing turnaround time by 34%.
+* Built and maintained solutions with Jira for production use.
+* Built and maintained solutions with automated testing for production use, reducing turnaround time by 38%.
+
+Education
+BE in Electrical Engineering, Granite State Institute (2025)
+
+Skills
+test automation, Jira, Python 3, CI/CD

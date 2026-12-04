@@ -1,0 +1,25 @@
+Rohan Ahmed
+rohan.ahmed@example.com | +1-555-0122 | Toronto
+
+Summary
+Senior ML Engineer with 6.8 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior ML Engineer - Pioneer Analytics, Islamabad (Dec 2023 - Present)
+* Mentored colleagues on NLP and contributed to team standards.
+* Mentored colleagues on Git and contributed to team standards.
+* Mentored colleagues on HF Hub and contributed to team standards, reducing turnaround time by 52%.
+Research Engineer - Zenith Systems, Berlin (Mar 2022 - Nov 2023)
+* Used Python to improve turnaround time and reduce rework, reducing turnaround time by 42%.
+* Mentored colleagues on predictive models trained and evaluated on labelled data and contributed to team standards, reducing turnaround time by 60%.
+* Mentored colleagues on sklearn and contributed to team standards, reducing turnaround time by 31%.
+Research Engineer - Zenith Works, Lahore (Oct 2019 - Dec 2021)
+* Used Docker to improve turnaround time and reduce rework.
+* Delivered projects using pandas, working closely with cross-functional teammates, reducing turnaround time by 38%.
+* Mentored colleagues on PyTorch and contributed to team standards.
+
+Education
+BS in Computer Science, Lakeshore University (2018)
+
+Skills
+Python, NLP, pandas, scikit-learn, PyTorch, HF Hub, GitHub, Docker

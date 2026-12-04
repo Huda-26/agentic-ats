@@ -1,0 +1,25 @@
+Kenji Qureshi
+kenji.qureshi13@example.com | +1-555-0122 | Karachi
+Date of birth: 14 May 1998
+
+Summary
+Senior Python Developer with 7.2 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Python Developer - Skyline Technologies, Austin (2024 - Present)
+* Applied Docker to solve recurring problems and documented the approach.
+* Built and maintained solutions with SQL for production use, reducing turnaround time by 27%.
+* Mentored colleagues on relational databases, including schema design and query tuning and contributed to team standards.
+Python Developer - Lumen Systems, Toronto (2021 - 2024)
+* Delivered projects using GitHub, working closely with cross-functional teammates, reducing turnaround time by 45%.
+* Built and maintained solutions with RESTful services for production use, reducing turnaround time by 44%.
+* Delivered projects using Redis, working closely with cross-functional teammates.
+Backend Engineer - Quanta Digital, London (2019 - 2021)
+* Mentored colleagues on Django and contributed to team standards, reducing turnaround time by 35%.
+* Built and maintained solutions with Python 3 for production use, reducing turnaround time by 25%.
+
+Education
+BS in Information Technology, Harbor City University (2019)
+
+Skills
+REST APIs, SQL, Docker, GitHub, Redis, Django REST Framework

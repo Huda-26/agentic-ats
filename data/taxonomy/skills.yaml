@@ -1,0 +1,218 @@
+version: "skills-v1.0.0"
+skills:
+  Python:
+    aliases: ["python", "python 3", "python3", "py"]
+    paraphrases: ["python programming", "python services"]
+  Java:
+    aliases: ["java", "java 17", "java 11", "java 8", "jdk"]
+    paraphrases: []
+  JavaScript:
+    aliases: ["javascript", "js", "es6", "ecmascript"]
+    paraphrases: []
+  TypeScript:
+    aliases: ["typescript", "ts"]
+    paraphrases: []
+  React:
+    aliases: ["react", "react.js", "reactjs"]
+    paraphrases: ["component-based single-page web interfaces", "single-page web interfaces"]
+  Next.js:
+    aliases: ["next.js", "nextjs", "next js"]
+    paraphrases: []
+  Redux:
+    aliases: ["redux", "redux toolkit", "rtk"]
+    paraphrases: ["centralized client state management"]
+  HTML/CSS:
+    aliases: ["html/css", "html5 and css3", "html5", "css3", "html", "css"]
+    paraphrases: ["responsive page markup and styling", "page markup and styling"]
+  Tailwind:
+    aliases: ["tailwind css", "tailwind", "tailwindcss"]
+    paraphrases: []
+  Jest:
+    aliases: ["jest", "jest and testing library", "react testing library"]
+    paraphrases: []
+  Accessibility:
+    aliases: ["web accessibility", "wcag", "a11y", "accessibility"]
+    paraphrases: ["interfaces usable with screen readers and keyboards", "screen readers and keyboards"]
+  GraphQL:
+    aliases: ["graphql", "apollo", "apollo graphql"]
+    paraphrases: []
+  Node.js:
+    aliases: ["node.js", "nodejs", "express", "express.js"]
+    paraphrases: []
+  REST APIs:
+    aliases: ["rest apis", "rest api", "restful services", "restful apis", "rest"]
+    paraphrases: ["http service endpoints consumed by web and mobile clients", "http service endpoints", "http apis"]
+  FastAPI:
+    aliases: ["fastapi"]
+    paraphrases: []
+  Django:
+    aliases: ["django", "django rest framework", "drf"]
+    paraphrases: []
+  Flask:
+    aliases: ["flask"]
+    paraphrases: []
+  SQL:
+    aliases: ["sql", "structured query language"]
+    paraphrases: ["relational databases, including schema design and query tuning", "schema design and query tuning"]
+  PostgreSQL:
+    aliases: ["postgresql", "postgres", "psql"]
+    paraphrases: ["relational databases, including schema design and query tuning"]
+  MySQL:
+    aliases: ["mysql"]
+    paraphrases: []
+  MongoDB:
+    aliases: ["mongodb", "mongo"]
+    paraphrases: ["document database"]
+  Redis:
+    aliases: ["redis"]
+    paraphrases: ["in-memory cache"]
+  Docker:
+    aliases: ["docker", "dockerfile", "docker compose"]
+    paraphrases: ["containerised services and images", "containerized services and images"]
+  Kubernetes:
+    aliases: ["kubernetes", "k8s"]
+    paraphrases: ["container orchestration clusters in production", "container orchestration"]
+  CI/CD:
+    aliases: ["ci/cd", "github actions", "jenkins", "gitlab ci", "ci cd"]
+    paraphrases: ["automated build, test and release pipelines", "build, test and release pipelines"]
+  AWS:
+    aliases: ["aws", "amazon web services"]
+    paraphrases: ["cloud infrastructure for compute, storage and networking"]
+  Azure:
+    aliases: ["azure", "microsoft azure"]
+    paraphrases: []
+  GCP:
+    aliases: ["gcp", "google cloud", "google cloud platform"]
+    paraphrases: []
+  Linux:
+    aliases: ["linux", "ubuntu/rhel", "ubuntu", "rhel", "centos"]
+    paraphrases: []
+  Bash:
+    aliases: ["bash", "shell scripting", "sh"]
+    paraphrases: []
+  Terraform:
+    aliases: ["terraform", "tf"]
+    paraphrases: ["infrastructure as code"]
+  Ansible:
+    aliases: ["ansible"]
+    paraphrases: ["configuration management"]
+  Prometheus:
+    aliases: ["prometheus", "grafana", "prometheus/grafana"]
+    paraphrases: []
+  Helm:
+    aliases: ["helm", "helm charts"]
+    paraphrases: []
+  Git:
+    aliases: ["git", "github", "gitlab"]
+    paraphrases: []
+  Celery:
+    aliases: ["celery"]
+    paraphrases: []
+  Machine Learning:
+    aliases: ["machine learning", "ml"]
+    paraphrases: ["predictive models trained and evaluated on labelled data", "predictive models trained and evaluated"]
+  NLP:
+    aliases: ["nlp", "natural language processing"]
+    paraphrases: ["systems that classify and extract information from free text", "classify and extract information from free text"]
+  scikit-learn:
+    aliases: ["scikit-learn", "sklearn"]
+    paraphrases: []
+  PyTorch:
+    aliases: ["pytorch", "torch"]
+    paraphrases: []
+  Transformers:
+    aliases: ["transformer models", "transformers"]
+    paraphrases: []
+  Hugging Face:
+    aliases: ["hugging face", "huggingface", "hf hub"]
+    paraphrases: []
+  pandas:
+    aliases: ["pandas", "pandas/numpy", "numpy"]
+    paraphrases: []
+  MLOps:
+    aliases: ["mlops", "model deployment pipelines"]
+    paraphrases: []
+  Statistics:
+    aliases: ["statistics", "statistical analysis"]
+    paraphrases: ["hypothesis tests and regression analysis"]
+  Excel:
+    aliases: ["excel", "microsoft excel", "ms excel"]
+    paraphrases: []
+  Tableau:
+    aliases: ["tableau"]
+    paraphrases: []
+  Power BI:
+    aliases: ["power bi", "powerbi"]
+    paraphrases: []
+  Data Visualization:
+    aliases: ["data visualization", "data visualisation", "dashboarding"]
+    paraphrases: ["interactive dashboards for business stakeholders"]
+  dbt:
+    aliases: ["dbt"]
+    paraphrases: []
+  R:
+    aliases: ["r (tidyverse)", "tidyverse", "r language"]
+    paraphrases: []
+  Spring Boot:
+    aliases: ["spring boot", "spring"]
+    paraphrases: []
+  Maven:
+    aliases: ["maven"]
+    paraphrases: []
+  Kafka:
+    aliases: ["kafka", "apache kafka"]
+    paraphrases: []
+  Microservices:
+    aliases: ["microservices", "microservice architecture"]
+    paraphrases: ["independently deployable services with clear boundaries"]
+  Test Automation:
+    aliases: ["test automation", "automated testing"]
+    paraphrases: ["scripted regression checks that run on every build"]
+  Selenium:
+    aliases: ["selenium", "selenium webdriver"]
+    paraphrases: []
+  Manual Testing:
+    aliases: ["manual testing", "exploratory testing"]
+    paraphrases: []
+  Jira:
+    aliases: ["jira"]
+    paraphrases: []
+  pytest:
+    aliases: ["pytest"]
+    paraphrases: []
+  Postman:
+    aliases: ["postman"]
+    paraphrases: []
+  Cypress:
+    aliases: ["cypress"]
+    paraphrases: []
+  SEO:
+    aliases: ["seo", "search engine optimisation", "search engine optimization"]
+    paraphrases: []
+  Content Marketing:
+    aliases: ["content marketing", "content strategy"]
+    paraphrases: []
+  Google Analytics:
+    aliases: ["google analytics", "ga4"]
+    paraphrases: []
+  Social Media Marketing:
+    aliases: ["social media marketing", "social media campaigns"]
+    paraphrases: []
+  Microsoft Office:
+    aliases: ["microsoft office", "ms office"]
+    paraphrases: []
+  Project Management:
+    aliases: ["project management", "stakeholder coordination"]
+    paraphrases: []
+  Communication:
+    aliases: ["communication", "client communication"]
+    paraphrases: []
+  Bookkeeping:
+    aliases: ["bookkeeping", "ledger maintenance"]
+    paraphrases: []
+  QuickBooks:
+    aliases: ["quickbooks"]
+    paraphrases: []
+  Financial Reporting:
+    aliases: ["financial reporting", "monthly closing"]
+    paraphrases: []

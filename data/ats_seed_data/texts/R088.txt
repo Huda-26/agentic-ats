@@ -1,0 +1,20 @@
+Arjun Tanaka
+arjun.tanaka1@example.com | +1-555-0180 | Singapore
+
+Summary
+Senior Reporting Analyst with 6.7 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Reporting Analyst - Quanta Systems, Karachi (Jul 2024 - Present)
+* Applied Excel to solve recurring problems and documented the approach, reducing turnaround time by 47%.
+* Applied dashboarding to solve recurring problems and documented the approach.
+BI Analyst - Verdant Works, Berlin (Jan 2023 - Jun 2024)
+* Applied Power BI to solve recurring problems and documented the approach, reducing turnaround time by 49%.
+Reporting Analyst - Orbit Solutions, Karachi (Dec 2019 - Oct 2022)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Computer Science, Westbrook University (2018)
+
+Skills
+Microsoft Excel, dashboarding, Power BI

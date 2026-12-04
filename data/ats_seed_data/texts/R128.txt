@@ -1,0 +1,22 @@
+Kenji Raza
+kenji.raza@example.com | +1-555-0103 | Bengaluru
+Address: House 65, Street 11, Bengaluru
+
+Summary
+NLP Engineer with 4.0 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+NLP Engineer - Apex Group, Berlin (2024 - Present)
+* Built and maintained solutions with SQL for production use.
+* Delivered projects using Python, working closely with cross-functional teammates.
+* Mentored colleagues on ML and contributed to team standards.
+Research Engineer - Pioneer Analytics, Singapore (2022 - 2024)
+* Built and maintained solutions with pandas/NumPy for production use.
+* Applied natural language processing to solve recurring problems and documented the approach, reducing turnaround time by 59%.
+* Built and maintained solutions with sklearn for production use, reducing turnaround time by 20%.
+
+Education
+BS in Statistics, Granite State Institute (2022)
+
+Skills
+NLP, pandas, sklearn, PyTorch, SQL, HF Hub

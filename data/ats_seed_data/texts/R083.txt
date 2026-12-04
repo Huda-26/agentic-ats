@@ -1,0 +1,21 @@
+Elena Lee
+elena.lee@example.com | +1-555-0198 | Islamabad
+Date of birth: 5 March 1998
+
+Summary
+Frontend Developer with 5.4 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Frontend Developer - Harbor Cloud, Rawalpindi (Apr 2025 - Present)
+* Built and maintained solutions with Redux for production use.
+* Built and maintained solutions with HTML5 and CSS3 for production use.
+* Mentored colleagues on component-based single-page web interfaces and contributed to team standards.
+Web Developer - Apex Networks, Dubai (May 2021 - Feb 2025)
+* Applied Next.js to solve recurring problems and documented the approach, reducing turnaround time by 19%.
+* Built and maintained solutions with Jest and Testing Library for production use, reducing turnaround time by 14%.
+
+Education
+BS in Computer Science, Summit Valley University (2021)
+
+Skills
+JavaScript, HTML/CSS, TS, NextJS, Redux Toolkit, Jest and Testing Library

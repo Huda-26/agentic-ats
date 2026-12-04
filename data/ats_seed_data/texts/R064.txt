@@ -1,0 +1,21 @@
+Sana Chen
+sana.chen1@example.com | +1-555-0189 | Islamabad
+Address: House 64, Street 24, Islamabad
+
+Profile
+Software Engineer with 3.3 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Career history
+Software Engineer - Bright Systems, Karachi (Mar 2025 - Present)
+* Applied Spring Boot to solve recurring problems and documented the approach.
+* Mentored colleagues on REST and contributed to team standards.
+* Used cloud infrastructure for compute, storage and networking to improve turnaround time and reduce rework.
+Backend Engineer - Pioneer Technologies, Karachi (May 2023 - Dec 2024)
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 41%.
+* Delivered projects using GitHub, working closely with cross-functional teammates.
+
+Academic background
+MS in Computer Science, Riverbend College of Engineering (2023)
+
+Technical toolbox
+Java, Spring Boot, SQL, GitHub

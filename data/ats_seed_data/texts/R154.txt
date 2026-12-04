@@ -1,0 +1,21 @@
+Marco Silva
+marco.silva@example.com | +1-555-0175 | Toronto
+Address: House 57, Street 27, Toronto
+
+Summary
+Junior Site Reliability Engineer with 1.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Site Reliability Engineer - Cedar Works, Islamabad (2025 - Present)
+* Applied containerised services and images to solve recurring problems and documented the approach, reducing turnaround time by 31%.
+* Mentored colleagues on Linux and contributed to team standards, reducing turnaround time by 18%.
+* Built and maintained solutions with Microsoft Azure for production use, reducing turnaround time by 44%.
+* Built and maintained solutions with GitHub for production use.
+* Applied Python 3 to solve recurring problems and documented the approach, reducing turnaround time by 26%.
+* Applied GitHub Actions to solve recurring problems and documented the approach, reducing turnaround time by 10%.
+
+Education
+BS in Computer Science, Silverline College (2024)
+
+Skills
+CI/CD, Bash, Git, Python 3, Azure

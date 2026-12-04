@@ -1,0 +1,20 @@
+Samuel Schmidt
+samuel.schmidt@example.com | +1-555-0189 | London
+
+Summary
+SDET with 4.4 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+SDET - Verdant Works, Rawalpindi (2025 - Present)
+* Used HTTP service endpoints consumed by web and mobile clients to improve turnaround time and reduce rework.
+* Used Jira to improve turnaround time and reduce rework, reducing turnaround time by 34%.
+* Used manual testing to improve turnaround time and reduce rework.
+Test Engineer - Pioneer Networks, Dubai (2022 - 2025)
+* Mentored colleagues on Selenium and contributed to team standards.
+* Used pytest to improve turnaround time and reduce rework, reducing turnaround time by 25%.
+
+Education
+BS in Information Technology, Harbor City University (2021)
+
+Skills
+test automation, Selenium WebDriver, exploratory testing, Jira, Python, pytest

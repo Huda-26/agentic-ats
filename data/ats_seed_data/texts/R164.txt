@@ -1,0 +1,23 @@
+Mei Schmidt
+mei.schmidt@example.com | +1-555-0101 | London
+Date of birth: 9 July 2000
+
+Summary
+React Developer with 4.4 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+React Developer - Harbor Analytics, Faisalabad (2024 - Present)
+* Built and maintained solutions with React for production use.
+* Used HTML5 and CSS3 to improve turnaround time and reduce rework.
+* Applied TypeScript to solve recurring problems and documented the approach.
+* Built and maintained solutions with Redux for production use, reducing turnaround time by 16%.
+Web Developer - Vertex Technologies, Lahore (2022 - 2024)
+* Applied Jest to solve recurring problems and documented the approach.
+* Delivered projects using JavaScript, working closely with cross-functional teammates, reducing turnaround time by 25%.
+* Built and maintained solutions with WCAG for production use.
+
+Education
+BS in Computer Science, Summit Valley University (2022)
+
+Skills
+JS, React, HTML/CSS, TypeScript, Redux, Jest and Testing Library, GitHub, web accessibility

@@ -1,0 +1,25 @@
+Hamza Khan
+hamza.khan54@example.com | +1-555-0156 | Berlin
+Address: House 35, Street 5, Berlin
+
+Summary
+Senior Research Engineer with 6.1 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Research Engineer - Ironleaf Cloud, Austin (2025 - Present)
+* Used model deployment pipelines to improve turnaround time and reduce rework.
+* Delivered projects using scikit-learn, working closely with cross-functional teammates.
+* Mentored colleagues on Python and contributed to team standards.
+ML Engineer - Ironleaf Cloud, Islamabad (2022 - 2025)
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Applied machine learning to solve recurring problems and documented the approach.
+* Used transformer models to improve turnaround time and reduce rework.
+Data Scientist - Verdant Cloud, Lahore (2020 - 2022)
+* Built and maintained solutions with NLP for production use.
+* Applied pandas to solve recurring problems and documented the approach.
+
+Education
+BS in Statistics, Granite State Institute (2020)
+
+Skills
+ML, natural language processing, pandas/NumPy, sklearn, SQL, transformer models, Git, MLOps

@@ -1,0 +1,21 @@
+Maria Rossi
+maria.rossi18@example.com | +1-555-0127 | Rawalpindi
+
+Summary
+Full Stack Developer with 3.2 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Full Stack Developer - Harbor Works, Dubai (Jun 2025 - Present)
+* Applied Node.js to solve recurring problems and documented the approach.
+* Applied HTML5 and CSS3 to solve recurring problems and documented the approach, reducing turnaround time by 26%.
+* Mentored colleagues on React and contributed to team standards.
+Web Application Developer - Skyline Cloud, Lahore (Jul 2023 - Mar 2025)
+* Used Mongo to improve turnaround time and reduce rework.
+* Applied JavaScript to solve recurring problems and documented the approach.
+* Built and maintained solutions with TS for production use, reducing turnaround time by 16%.
+
+Education
+BS in Information Technology, Granite State Institute (2022)
+
+Skills
+JS, React.js, Node.js, HTML/CSS, Mongo

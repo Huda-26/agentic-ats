@@ -1,0 +1,24 @@
+Zainab Iqbal
+zainab.iqbal@example.com | +1-555-0122 | London
+
+Summary
+Senior Platform Engineer with 10.7 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Platform Engineer - Apex Digital, Berlin (2021 - Present)
+* Applied Azure to solve recurring problems and documented the approach.
+* Delivered projects using Terraform, working closely with cross-functional teammates, reducing turnaround time by 60%.
+* Applied Docker to solve recurring problems and documented the approach.
+Platform Engineer - Zenith Works, Singapore (2019 - 2021)
+* Mentored colleagues on Kubernetes and contributed to team standards.
+* Used CI/CD to improve turnaround time and reduce rework.
+* Applied Ansible to solve recurring problems and documented the approach, reducing turnaround time by 53%.
+DevOps Engineer - Ironleaf Cloud, Faisalabad (2016 - 2019)
+* Used Linux to improve turnaround time and reduce rework.
+* Delivered projects using shell scripting, working closely with cross-functional teammates.
+
+Education
+BE in Electrical Engineering, Westbrook University (2016)
+
+Skills
+Ubuntu/RHEL, Docker, GitHub Actions, Terraform, Ansible, GitHub

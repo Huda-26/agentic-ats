@@ -1,0 +1,20 @@
+Hannah Okafor
+hannah.okafor43@example.com | +1-555-0131 | Singapore
+Address: House 17, Street 5, Singapore
+
+Summary
+Junior React Developer with 1.2 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior React Developer - Quanta Technologies, Singapore (2025 - Present)
+* Used JavaScript to improve turnaround time and reduce rework, reducing turnaround time by 57%.
+* Mentored colleagues on TS and contributed to team standards.
+* Delivered projects using HTML/CSS, working closely with cross-functional teammates, reducing turnaround time by 43%.
+* Applied Next.js to solve recurring problems and documented the approach.
+* Built and maintained solutions with ReactJS for production use.
+
+Education
+BS in Information Technology, Silverline College (2025)
+
+Skills
+JavaScript, React.js, TS, NextJS

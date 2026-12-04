@@ -1,0 +1,21 @@
+Bilal Cooper
+bilal.cooper51@example.com | +1-555-0125 | Karachi
+
+Profile
+Junior Platform Engineer with 1.7 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Career history
+Junior Platform Engineer - Pioneer Analytics, Singapore (Apr 2025 - Present)
+* Applied Linux to solve recurring problems and documented the approach.
+* Used Microsoft Azure to improve turnaround time and reduce rework.
+* Mentored colleagues on CI/CD and contributed to team standards.
+* Mentored colleagues on Docker and contributed to team standards, reducing turnaround time by 20%.
+* Applied k8s to solve recurring problems and documented the approach.
+* Used Python to improve turnaround time and reduce rework.
+* Built and maintained solutions with GitHub for production use.
+
+Academic background
+MS in Computer Science, Riverbend College of Engineering (2024)
+
+Technical toolbox
+Linux, k8s, Git, Microsoft Azure

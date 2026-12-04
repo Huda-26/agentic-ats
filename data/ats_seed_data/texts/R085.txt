@@ -1,0 +1,22 @@
+Clara Hussain
+clara.hussain@example.com | +1-555-0196 | Dubai
+
+Summary
+Junior NLP Engineer with 1.9 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior NLP Engineer - Verdant Digital, Lahore (2025 - Present)
+* Built and maintained solutions with natural language processing for production use.
+* Applied scikit-learn to solve recurring problems and documented the approach.
+* Mentored colleagues on PyTorch and contributed to team standards, reducing turnaround time by 26%.
+* Mentored colleagues on relational databases, including schema design and query tuning and contributed to team standards.
+* Delivered projects using pandas, working closely with cross-functional teammates, reducing turnaround time by 13%.
+* Mentored colleagues on Python 3 and contributed to team standards, reducing turnaround time by 47%.
+* Built and maintained solutions with ML for production use.
+* Applied Hugging Face to solve recurring problems and documented the approach.
+
+Education
+MS in Data Science, Northfield Institute of Technology (2025)
+
+Skills
+machine learning, NLP, pandas, PyTorch, HF Hub

@@ -1,0 +1,24 @@
+Zainab Raza
+zainab.raza44@example.com | +1-555-0179 | Austin
+Address: House 83, Street 2, Austin
+
+Summary
+Senior Backend Engineer with 8.8 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Backend Engineer - Bright Technologies, Islamabad (Jun 2024 - Present)
+* Delivered projects using independently deployable services with clear boundaries, working closely with cross-functional teammates, reducing turnaround time by 41%.
+* Used Java 17 to improve turnaround time and reduce rework, reducing turnaround time by 37%.
+* Used Kubernetes to improve turnaround time and reduce rework.
+Java Developer - Nimbus Cloud, Dubai (Sep 2021 - Mar 2024)
+* Used Docker to improve turnaround time and reduce rework.
+* Mentored colleagues on Maven and contributed to team standards.
+* Built and maintained solutions with Spring for production use, reducing turnaround time by 38%.
+Java Developer - Nimbus Labs, Toronto (Aug 2017 - Jun 2021)
+* Delivered projects using REST APIs, working closely with cross-functional teammates.
+
+Education
+MS in Computer Science, Northfield Institute of Technology (2017)
+
+Skills
+Java, Spring Boot, SQL, Docker, Maven

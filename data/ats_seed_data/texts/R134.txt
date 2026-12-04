@@ -1,0 +1,19 @@
+Emily Ali
+emily.ali34@example.com | +1-555-0106 | Rawalpindi
+
+Summary
+BI Analyst with 3.6 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+BI Analyst - Verdant Analytics, Faisalabad (2024 - Present)
+* Used Microsoft Excel to improve turnaround time and reduce rework.
+* Built and maintained solutions with Tableau for production use.
+Reporting Analyst - Apex Analytics, Toronto (2023 - 2024)
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates, reducing turnaround time by 58%.
+* Applied R to solve recurring problems and documented the approach, reducing turnaround time by 27%.
+
+Education
+BS in Computer Science, Westbrook University (2023)
+
+Skills
+Excel, dashboarding, R

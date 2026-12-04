@@ -1,0 +1,23 @@
+Sofia Tanaka
+sofia.tanaka@example.com | +1-555-0103 | Islamabad
+Address: House 78, Street 25, Islamabad
+
+Summary
+Senior Site Reliability Engineer with 9.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Site Reliability Engineer - Pioneer Networks, Singapore (2022 - Present)
+* Delivered projects using Linux, working closely with cross-functional teammates.
+* Delivered projects using k8s, working closely with cross-functional teammates.
+DevOps Engineer - Cedar Technologies, Bengaluru (2019 - 2022)
+* Used Python 3 to improve turnaround time and reduce rework.
+* Mentored colleagues on GCP and contributed to team standards, reducing turnaround time by 60%.
+Platform Engineer - Ironleaf Digital, London (2016 - 2019)
+* Delivered projects using Jenkins, working closely with cross-functional teammates.
+* Applied Docker to solve recurring problems and documented the approach, reducing turnaround time by 22%.
+
+Education
+BS in Software Engineering, Lakeshore University (2016)
+
+Skills
+Ubuntu/RHEL, Docker, Kubernetes, Prometheus, shell scripting, Python, GCP

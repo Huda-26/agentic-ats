@@ -1,0 +1,25 @@
+Yuki Patel
+yuki.patel@example.com | +1-555-0156 | Dubai
+Address: House 4, Street 30, Dubai
+
+Summary
+Senior Software Engineer with 8.5 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Quanta Networks, Rawalpindi (2024 - Present)
+* Applied containerised services and images to solve recurring problems and documented the approach, reducing turnaround time by 46%.
+* Used Python 3 to improve turnaround time and reduce rework.
+* Used Postgres to improve turnaround time and reduce rework, reducing turnaround time by 53%.
+Software Engineer - Harbor Works, Faisalabad (2020 - 2023)
+* Built and maintained solutions with GitHub for production use.
+* Used cloud infrastructure for compute, storage and networking to improve turnaround time and reduce rework.
+* Applied SQL to solve recurring problems and documented the approach.
+Software Engineer - Nimbus Works, Singapore (2018 - 2020)
+* Delivered projects using GitHub Actions, working closely with cross-functional teammates.
+* Used RESTful services to improve turnaround time and reduce rework, reducing turnaround time by 19%.
+
+Education
+MS in Computer Science, Silverline College (2018)
+
+Skills
+Git, Redis, GitHub Actions, Flask

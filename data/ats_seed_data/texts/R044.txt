@@ -1,0 +1,25 @@
+Usman Ali
+usman.ali@example.com | +1-555-0122 | Islamabad
+Date of birth: 25 July 1998
+Address: House 11, Street 29, Islamabad
+
+Summary
+UI Engineer with 5.2 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+UI Engineer - Verdant Labs, London (Dec 2023 - Present)
+* Used GitHub to improve turnaround time and reduce rework.
+* Mentored colleagues on React and contributed to team standards.
+* Delivered projects using Tailwind, working closely with cross-functional teammates.
+* Mentored colleagues on TypeScript and contributed to team standards.
+Frontend Developer - Orbit Networks, Berlin (Oct 2021 - Dec 2023)
+* Applied responsive page markup and styling to solve recurring problems and documented the approach, reducing turnaround time by 37%.
+* Mentored colleagues on web accessibility and contributed to team standards.
+* Built and maintained solutions with JS for production use.
+* Built and maintained solutions with Jest for production use, reducing turnaround time by 43%.
+
+Education
+MS in Computer Science, Lakeshore University (2021)
+
+Skills
+ES6, ReactJS, TypeScript, Jest, Tailwind, web accessibility

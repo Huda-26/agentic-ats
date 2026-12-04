@@ -1,0 +1,24 @@
+Usman Raza
+usman.raza@example.com | +1-555-0183 | Bengaluru
+Address: House 59, Street 19, Bengaluru
+
+Summary
+Senior Software Engineer with 9.2 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Vertex Solutions, Faisalabad (Dec 2023 - Present)
+* Delivered projects using AWS, working closely with cross-functional teammates, reducing turnaround time by 34%.
+* Applied React.js to solve recurring problems and documented the approach, reducing turnaround time by 32%.
+* Delivered projects using Express, working closely with cross-functional teammates.
+Web Application Developer - Ironleaf Cloud, Bengaluru (May 2021 - Dec 2023)
+* Built and maintained solutions with HTML/CSS for production use.
+* Used SQL to improve turnaround time and reduce rework.
+* Mentored colleagues on Git and contributed to team standards.
+Web Application Developer - Nimbus Digital, Singapore (Jul 2017 - Mar 2021)
+* Used JS to improve turnaround time and reduce rework.
+
+Education
+MS in Computer Science, Northfield Institute of Technology (2017)
+
+Skills
+React, Node.js, SQL, HTML/CSS, Git

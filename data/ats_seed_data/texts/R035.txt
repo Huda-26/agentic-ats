@@ -1,0 +1,21 @@
+Yuki Okafor
+yuki.okafor@example.com | +1-555-0113 | London
+
+Summary
+Senior Software Engineer with 9.4 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Nimbus Systems, Lahore (2024 - Present)
+* Built and maintained solutions with HTTP service endpoints consumed by web and mobile clients for production use.
+* Delivered projects using GitHub, working closely with cross-functional teammates.
+Python Developer - Ironleaf Digital, London (2020 - 2024)
+* Used Docker to improve turnaround time and reduce rework, reducing turnaround time by 28%.
+* Built and maintained solutions with Python for production use, reducing turnaround time by 26%.
+Software Engineer - Nimbus Systems, Rawalpindi (2017 - 2020)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Information Technology, Alder Hill University (2017)
+
+Skills
+Python, GitHub, Redis, Celery, FastAPI

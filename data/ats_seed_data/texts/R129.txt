@@ -1,0 +1,21 @@
+Noor Tanaka
+noor.tanaka79@example.com | +1-555-0125 | Karachi
+Address: House 88, Street 12, Karachi
+
+Summary
+Junior Test Engineer with 1.7 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Test Engineer - Vertex Group, Lahore (Apr 2025 - Present)
+* Mentored colleagues on scripted regression checks that run on every build and contributed to team standards.
+* Applied Jira to solve recurring problems and documented the approach.
+* Delivered projects using pytest, working closely with cross-functional teammates.
+* Delivered projects using Postman, working closely with cross-functional teammates.
+* Built and maintained solutions with Selenium for production use, reducing turnaround time by 36%.
+* Built and maintained solutions with Python for production use.
+
+Education
+BS in Software Engineering, Riverbend College of Engineering (2024)
+
+Skills
+Selenium, Jira, Python

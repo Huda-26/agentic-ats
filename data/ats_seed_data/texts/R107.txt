@@ -1,0 +1,23 @@
+Samuel Sheikh
+samuel.sheikh24@example.com | +1-555-0153 | Karachi
+
+Summary
+Full Stack Developer with 3.8 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Full Stack Developer - Skyline Cloud, Berlin (2024 - Present)
+* Delivered projects using Mongo, working closely with cross-functional teammates.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 58%.
+* Applied Python 3 to solve recurring problems and documented the approach.
+* Applied NodeJS to solve recurring problems and documented the approach.
+Full Stack Developer - Nimbus Analytics, Islamabad (2023 - 2024)
+* Applied TypeScript to solve recurring problems and documented the approach, reducing turnaround time by 16%.
+* Delivered projects using component-based single-page web interfaces, working closely with cross-functional teammates.
+* Applied JavaScript to solve recurring problems and documented the approach.
+* Built and maintained solutions with HTTP service endpoints consumed by web and mobile clients for production use, reducing turnaround time by 30%.
+
+Education
+BS in Information Technology, Riverbend College of Engineering (2023)
+
+Skills
+JavaScript, NodeJS, TypeScript, Python, Docker, GitHub, PostgreSQL

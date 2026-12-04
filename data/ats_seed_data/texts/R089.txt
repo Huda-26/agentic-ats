@@ -1,0 +1,24 @@
+Mei Patel
+mei.patel@example.com | +1-555-0146 | Singapore
+Address: House 10, Street 19, Singapore
+
+Summary
+Senior Web Developer with 8.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Web Developer - Orbit Systems, Dubai (2024 - Present)
+* Built and maintained solutions with responsive page markup and styling for production use.
+* Built and maintained solutions with Jest for production use.
+* Mentored colleagues on Next.js and contributed to team standards.
+Frontend Developer - Zenith Labs, Berlin (2020 - 2023)
+* Mentored colleagues on JavaScript and contributed to team standards.
+* Mentored colleagues on component-based single-page web interfaces and contributed to team standards.
+* Applied GitHub to solve recurring problems and documented the approach.
+Frontend Developer - Zenith Labs, Toronto (2017 - 2020)
+* Delivered projects using TypeScript, working closely with cross-functional teammates, reducing turnaround time by 33%.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2017)
+
+Skills
+ES6, TS, NextJS, Jest and Testing Library

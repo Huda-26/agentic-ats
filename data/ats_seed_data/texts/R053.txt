@@ -1,0 +1,23 @@
+Omar Malik
+omar.malik7@example.com | +1-555-0154 | Islamabad
+Date of birth: 15 May 1996
+
+Summary
+Senior SDET with 7.6 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior SDET - Cedar Cloud, Toronto (2024 - Present)
+* Delivered projects using REST, working closely with cross-functional teammates.
+* Delivered projects using exploratory testing, working closely with cross-functional teammates.
+Test Engineer - Orbit Technologies, Singapore (2021 - 2024)
+* Built and maintained solutions with Selenium for production use, reducing turnaround time by 27%.
+* Applied test automation to solve recurring problems and documented the approach, reducing turnaround time by 48%.
+Test Engineer - Cobalt Cloud, Karachi (2019 - 2021)
+* Built and maintained solutions with Postman for production use, reducing turnaround time by 41%.
+* Mentored colleagues on Jira and contributed to team standards.
+
+Education
+BS in Information Technology, Alder Hill University (2019)
+
+Skills
+automated testing, Selenium WebDriver, manual testing, Python, Postman, REST APIs

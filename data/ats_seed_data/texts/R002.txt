@@ -1,0 +1,24 @@
+Elena Brown
+elena.brown64@example.com | +1-555-0136 | Toronto
+Date of birth: 23 July 2002
+
+Summary
+Junior Backend Engineer with 1.5 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Backend Engineer - Ironleaf Analytics, Austin (2025 - Present)
+* Delivered projects using MongoDB, working closely with cross-functional teammates, reducing turnaround time by 29%.
+* Mentored colleagues on SQL and contributed to team standards.
+* Applied REST APIs to solve recurring problems and documented the approach.
+* Mentored colleagues on Python and contributed to team standards.
+* Mentored colleagues on Docker and contributed to team standards, reducing turnaround time by 26%.
+* Delivered projects using Postgres, working closely with cross-functional teammates, reducing turnaround time by 14%.
+* Mentored colleagues on Amazon Web Services and contributed to team standards.
+* Delivered projects using FastAPI, working closely with cross-functional teammates.
+* Delivered projects using Git, working closely with cross-functional teammates.
+
+Education
+BS in Information Technology, Crescent Institute of Sciences (2025)
+
+Skills
+Python 3, Docker, Git, FastAPI

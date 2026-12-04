@@ -1,0 +1,22 @@
+Sarah Kumar
+sarah.kumar86@example.com | +1-555-0149 | Berlin
+
+Summary
+Junior Web Application Developer with 1.2 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Web Application Developer - Quanta Networks, Lahore (Sep 2025 - Present)
+* Applied GitHub to solve recurring problems and documented the approach.
+* Built and maintained solutions with JS for production use.
+* Applied NodeJS to solve recurring problems and documented the approach.
+* Delivered projects using React, working closely with cross-functional teammates, reducing turnaround time by 29%.
+* Built and maintained solutions with Docker for production use.
+* Built and maintained solutions with Mongo for production use.
+* Delivered projects using HTML5 and CSS3, working closely with cross-functional teammates, reducing turnaround time by 13%.
+* Applied REST APIs to solve recurring problems and documented the approach, reducing turnaround time by 21%.
+
+Education
+MS in Computer Science, Granite State Institute (2025)
+
+Skills
+ES6, ReactJS, NodeJS, HTML5 and CSS3, GitHub, Mongo

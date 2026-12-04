@@ -1,0 +1,17 @@
+Zainab Ibrahim
+zainab.ibrahim52@example.com | +1-555-0176 | Berlin
+
+Profile
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Career history
+Intern - Quanta Digital, Austin (2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Academic background
+BCom, Silverline College (2025)
+
+Technical toolbox
+Java 17, JS, REST, Terraform, AWS, TS, pandas, Django, Ubuntu/RHEL, HTML5 and CSS3, NLP, PyTorch, GitHub, machine learning, CI/CD, SQL, data visualization, Kubernetes, Tableau, React.js, Docker, Power BI, PostgreSQL, Python 3

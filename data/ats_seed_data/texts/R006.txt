@@ -1,0 +1,20 @@
+Hira Iqbal
+hira.iqbal@example.com | +1-555-0113 | Lahore
+
+Summary
+Junior Backend Engineer with 1.3 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Backend Engineer - Verdant Solutions, London (Aug 2025 - Present)
+* Mentored colleagues on Amazon Web Services and contributed to team standards, reducing turnaround time by 45%.
+* Used Java to improve turnaround time and reduce rework.
+* Used Apache Kafka to improve turnaround time and reduce rework.
+* Mentored colleagues on Docker and contributed to team standards.
+* Used independently deployable services with clear boundaries to improve turnaround time and reduce rework.
+* Delivered projects using REST, working closely with cross-functional teammates.
+
+Education
+MS in Computer Science, Riverbend College of Engineering (2024)
+
+Skills
+Java 17, REST, Docker, Apache Kafka, AWS

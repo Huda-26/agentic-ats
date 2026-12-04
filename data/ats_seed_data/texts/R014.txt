@@ -1,0 +1,21 @@
+Mariam Ibrahim
+mariam.ibrahim@example.com | +1-555-0137 | Islamabad
+Address: House 39, Street 18, Islamabad
+
+Summary
+Junior Research Engineer with 1.3 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Research Engineer - Quanta Systems, Berlin (2025 - Present)
+* Built and maintained solutions with systems that classify and extract information from free text for production use.
+* Mentored colleagues on SQL and contributed to team standards.
+* Delivered projects using PyTorch, working closely with cross-functional teammates.
+* Used ML to improve turnaround time and reduce rework.
+* Applied pandas to solve recurring problems and documented the approach, reducing turnaround time by 59%.
+* Applied Git to solve recurring problems and documented the approach, reducing turnaround time by 58%.
+
+Education
+BS in Data Science, Meridian Institute of Computing (2025)
+
+Skills
+Python, pandas/NumPy, scikit-learn, PyTorch, SQL

@@ -1,0 +1,25 @@
+Sarah Iqbal
+sarah.iqbal42@example.com | +1-555-0166 | Singapore
+Address: House 69, Street 10, Singapore
+
+Summary
+Cloud Engineer with 4.1 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Cloud Engineer - Apex Cloud, Faisalabad (Aug 2024 - Present)
+* Applied Docker to solve recurring problems and documented the approach.
+* Applied Microsoft Azure to solve recurring problems and documented the approach.
+* Mentored colleagues on Amazon Web Services and contributed to team standards.
+* Used Terraform to improve turnaround time and reduce rework.
+* Used Ubuntu/RHEL to improve turnaround time and reduce rework.
+Cloud Engineer - Bright Cloud, Lahore (Oct 2022 - Jul 2024)
+* Delivered projects using Prometheus, working closely with cross-functional teammates, reducing turnaround time by 47%.
+* Applied CI/CD to solve recurring problems and documented the approach, reducing turnaround time by 20%.
+* Delivered projects using Ansible, working closely with cross-functional teammates, reducing turnaround time by 33%.
+* Mentored colleagues on Git and contributed to team standards.
+
+Education
+BS in Software Engineering, Silverline College (2022)
+
+Skills
+Linux, Docker, k8s, Terraform, Ansible, Prometheus, Git, Amazon Web Services, Azure

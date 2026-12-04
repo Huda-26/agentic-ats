@@ -1,0 +1,20 @@
+Ali Khan
+ali.khan@example.com | +1-555-0129 | London
+
+Summary
+Software Engineer with 4.7 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Software Engineer - Harbor Works, Bengaluru (Jul 2024 - Present)
+* Delivered projects using Python, working closely with cross-functional teammates.
+* Delivered projects using Postgres, working closely with cross-functional teammates.
+* Used REST to improve turnaround time and reduce rework, reducing turnaround time by 15%.
+Software Engineer - Vertex Works, Bengaluru (Apr 2022 - Jul 2024)
+* Mentored colleagues on Git and contributed to team standards.
+* Applied HTML/CSS to solve recurring problems and documented the approach, reducing turnaround time by 11%.
+
+Education
+BE in Electrical Engineering, Westbrook University (2021)
+
+Skills
+ES6, NodeJS, REST, HTML5 and CSS3, TypeScript, Python 3, GitHub, PostgreSQL

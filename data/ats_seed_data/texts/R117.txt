@@ -1,0 +1,26 @@
+Lucas Qureshi
+lucas.qureshi15@example.com | +1-555-0133 | Karachi
+Address: House 16, Street 13, Karachi
+
+Summary
+Senior Cloud Engineer with 8.3 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Cloud Engineer - Bright Systems, London (May 2024 - Present)
+* Applied Jenkins to solve recurring problems and documented the approach.
+* Built and maintained solutions with Docker for production use, reducing turnaround time by 59%.
+* Delivered projects using Terraform, working closely with cross-functional teammates.
+Site Reliability Engineer - Vertex Networks, Berlin (Jan 2022 - Apr 2024)
+* Used Git to improve turnaround time and reduce rework.
+* Delivered projects using Azure, working closely with cross-functional teammates.
+* Delivered projects using Ubuntu/RHEL, working closely with cross-functional teammates.
+DevOps Engineer - Lumen Group, Singapore (Jun 2018 - Dec 2021)
+* Built and maintained solutions with Python 3 for production use.
+* Used Helm to improve turnaround time and reduce rework.
+* Used k8s to improve turnaround time and reduce rework, reducing turnaround time by 36%.
+
+Education
+BS in Information Technology, Alder Hill University (2018)
+
+Skills
+Linux, Kubernetes, GitHub Actions, Terraform, Bash, Git, Helm, Microsoft Azure, AWS

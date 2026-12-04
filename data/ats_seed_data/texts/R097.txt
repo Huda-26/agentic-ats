@@ -1,0 +1,23 @@
+Yuki Raza
+yuki.raza68@example.com | +1-555-0126 | Dubai
+Date of birth: 1 July 1997
+
+About me
+QA Engineer with 4.2 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+QA Engineer - Ironleaf Works, Faisalabad (2024 - Present)
+* Delivered projects using test automation, working closely with cross-functional teammates.
+* Built and maintained solutions with Jenkins for production use.
+* Applied Postman to solve recurring problems and documented the approach.
+* Mentored colleagues on SQL and contributed to team standards.
+QA Engineer - Apex Group, Islamabad (2022 - 2024)
+* Delivered projects using exploratory testing, working closely with cross-functional teammates, reducing turnaround time by 25%.
+* Used REST to improve turnaround time and reduce rework.
+* Mentored colleagues on Jira and contributed to team standards, reducing turnaround time by 51%.
+
+Studies
+BE in Electrical Engineering, Northfield Institute of Technology (2021)
+
+What I know
+test automation, manual testing, Jira, Jenkins, SQL

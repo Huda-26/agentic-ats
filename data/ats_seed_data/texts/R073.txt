@@ -1,0 +1,23 @@
+Sofia Qureshi
+sofia.qureshi@example.com | +1-555-0125 | Rawalpindi
+Date of birth: 26 November 1998
+
+Summary
+API Developer with 3.6 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Harbor Works, Toronto (2025 - Present)
+* Applied GitHub Actions to solve recurring problems and documented the approach, reducing turnaround time by 29%.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 27%.
+* Used Flask to improve turnaround time and reduce rework.
+* Used Python 3 to improve turnaround time and reduce rework, reducing turnaround time by 31%.
+Software Engineer - Vertex Solutions, Singapore (2023 - 2025)
+* Used Git to improve turnaround time and reduce rework.
+* Applied PostgreSQL to solve recurring problems and documented the approach, reducing turnaround time by 32%.
+* Delivered projects using REST, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Riverbend College of Engineering (2023)
+
+Skills
+Python, SQL, Postgres, Git, Jenkins, Flask

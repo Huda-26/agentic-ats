@@ -1,0 +1,20 @@
+Hira Lee
+hira.lee@example.com | +1-555-0150 | Bengaluru
+Date of birth: 23 November 2001
+Address: House 91, Street 2, Bengaluru
+
+Summary
+Junior Reporting Analyst with 0.9 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Reporting Analyst - Skyline Labs, London (2026 - Present)
+* Applied Excel to solve recurring problems and documented the approach.
+* Applied SQL to solve recurring problems and documented the approach.
+* Built and maintained solutions with hypothesis tests and regression analysis for production use, reducing turnaround time by 27%.
+* Used pandas/NumPy to improve turnaround time and reduce rework.
+
+Education
+MS in Data Science, Eastgate Polytechnic (2025)
+
+Skills
+SQL, Excel, pandas, PowerBI

@@ -1,0 +1,16 @@
+Data Scientist (NLP) - Cedar Analytics (Remote)
+
+Cedar Analytics is hiring a Data Scientist to work on language understanding for customer feedback.
+
+Responsibilities
+- Build, evaluate and ship models that classify and extract information from text.
+- Design experiments, error analysis and evaluation metrics.
+- Work with engineers to put models into production.
+
+Requirements
+- 2+ years applying machine learning in practice, with Python as your main language.
+- Hands-on experience in natural language processing.
+- Comfortable with data wrangling and experiment design.
+
+Nice to have
+- PyTorch, transformer models, the Hugging Face ecosystem, scikit-learn, SQL, MLOps.

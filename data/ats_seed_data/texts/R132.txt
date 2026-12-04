@@ -1,0 +1,20 @@
+Hassan Tanaka
+hassan.tanaka@example.com | +1-555-0125 | Austin
+Date of birth: 3 March 2003
+
+Summary
+Junior Backend Engineer with 1.2 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Backend Engineer - Cedar Labs, Faisalabad (Sep 2025 - Present)
+* Used Maven to improve turnaround time and reduce rework.
+* Built and maintained solutions with microservices for production use, reducing turnaround time by 59%.
+* Used Spring Boot to improve turnaround time and reduce rework.
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates, reducing turnaround time by 45%.
+* Used Java 17 to improve turnaround time and reduce rework.
+
+Education
+BS in Information Technology, Granite State Institute (2025)
+
+Skills
+Java 17, microservice architecture, Maven, GitHub

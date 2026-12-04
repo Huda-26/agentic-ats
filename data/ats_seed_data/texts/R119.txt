@@ -1,0 +1,21 @@
+Yuki Khan
+yuki.khan@example.com | +1-555-0137 | Rawalpindi
+
+Summary
+React Developer with 4.6 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+React Developer - Bright Networks, Singapore (Apr 2025 - Present)
+* Applied HTML/CSS to solve recurring problems and documented the approach.
+* Applied Tailwind CSS to solve recurring problems and documented the approach.
+* Applied TypeScript to solve recurring problems and documented the approach.
+Web Developer - Verdant Cloud, Islamabad (Feb 2022 - Jan 2025)
+* Applied JS to solve recurring problems and documented the approach.
+* Used ReactJS to improve turnaround time and reduce rework, reducing turnaround time by 12%.
+* Applied Jest to solve recurring problems and documented the approach, reducing turnaround time by 30%.
+
+Education
+BS in Computer Science, Silverline College (2021)
+
+Skills
+ES6, HTML/CSS, TypeScript, Tailwind

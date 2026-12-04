@@ -1,0 +1,22 @@
+Adnan Sheikh
+adnan.sheikh37@example.com | +1-555-0136 | London
+
+Summary
+Senior Backend Engineer with 10.4 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Backend Engineer - Nimbus Networks, Austin (2023 - Present)
+* Used HTTP service endpoints consumed by web and mobile clients to improve turnaround time and reduce rework.
+* Delivered projects using Docker, working closely with cross-functional teammates, reducing turnaround time by 46%.
+Java Developer - Bright Works, Singapore (2021 - 2023)
+* Mentored colleagues on SQL and contributed to team standards.
+* Delivered projects using Spring, working closely with cross-functional teammates.
+Java Developer - Apex Digital, Rawalpindi (2016 - 2020)
+* Used Maven to improve turnaround time and reduce rework.
+* Used Java 17 to improve turnaround time and reduce rework, reducing turnaround time by 21%.
+
+Education
+BS in Computer Science, Alder Hill University (2016)
+
+Skills
+Spring Boot, SQL, Maven

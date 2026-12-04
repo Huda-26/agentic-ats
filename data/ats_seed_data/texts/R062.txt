@@ -1,0 +1,24 @@
+Priya Rossi
+priya.rossi@example.com | +1-555-0107 | Faisalabad
+
+Summary
+Senior Cloud Engineer with 8.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Cloud Engineer - Cobalt Analytics, Faisalabad (Mar 2022 - Present)
+* Mentored colleagues on Ansible and contributed to team standards.
+* Mentored colleagues on GitHub Actions and contributed to team standards.
+* Applied Linux to solve recurring problems and documented the approach, reducing turnaround time by 46%.
+Cloud Engineer - Ironleaf Digital, Bengaluru (Mar 2020 - Mar 2022)
+* Used GitHub to improve turnaround time and reduce rework.
+* Built and maintained solutions with Prometheus for production use.
+* Delivered projects using Helm, working closely with cross-functional teammates, reducing turnaround time by 54%.
+DevOps Engineer - Skyline Solutions, Bengaluru (Dec 2017 - Dec 2019)
+* Applied Terraform to solve recurring problems and documented the approach.
+* Delivered projects using Microsoft Azure, working closely with cross-functional teammates.
+
+Education
+MS in Computer Science, Summit Valley University (2016)
+
+Skills
+Linux, Docker, Jenkins, Ansible, Prometheus, Git, Python 3, Azure

@@ -1,0 +1,25 @@
+Adnan Hussain
+adnan.hussain@example.com | +1-555-0120 | Bengaluru
+Date of birth: 23 November 2000
+
+Summary
+Junior Full Stack Developer with 1.8 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Full Stack Developer - Skyline Digital, Lahore (Mar 2025 - Present)
+* Built and maintained solutions with JavaScript for production use.
+* Mentored colleagues on Docker and contributed to team standards.
+* Built and maintained solutions with MongoDB for production use.
+* Built and maintained solutions with Git for production use, reducing turnaround time by 57%.
+* Built and maintained solutions with Node.js for production use.
+* Applied RESTful services to solve recurring problems and documented the approach.
+* Applied relational databases, including schema design and query tuning to solve recurring problems and documented the approach, reducing turnaround time by 56%.
+* Delivered projects using React.js, working closely with cross-functional teammates.
+* Mentored colleagues on SQL and contributed to team standards.
+* Delivered projects using responsive page markup and styling, working closely with cross-functional teammates, reducing turnaround time by 51%.
+
+Education
+MS in Computer Science, Riverbend College of Engineering (2024)
+
+Skills
+JavaScript, Node.js, SQL, RESTful services, Docker, Git, MongoDB

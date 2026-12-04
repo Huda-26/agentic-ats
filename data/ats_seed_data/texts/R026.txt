@@ -1,0 +1,22 @@
+Sarah Rossi
+sarah.rossi@example.com | +1-555-0123 | Austin
+Date of birth: 27 July 1990
+
+Profile
+Senior React Developer with 11.0 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Career history
+Senior React Developer - Nimbus Systems, Karachi (May 2024 - Present)
+* Mentored colleagues on JS and contributed to team standards.
+* Built and maintained solutions with GitHub for production use, reducing turnaround time by 44%.
+Frontend Developer - Pioneer Technologies, Islamabad (Mar 2020 - Apr 2024)
+* Built and maintained solutions with Tailwind for production use, reducing turnaround time by 35%.
+* Mentored colleagues on HTML/CSS and contributed to team standards.
+Frontend Developer - Verdant Analytics, Toronto (Aug 2015 - Dec 2019)
+* Mentored colleagues on React.js and contributed to team standards.
+
+Academic background
+BS in Information Technology, Eastgate Polytechnic (2015)
+
+Technical toolbox
+ES6, React.js, TS, GitHub, Tailwind

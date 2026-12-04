@@ -1,0 +1,17 @@
+Amina Rossi
+amina.rossi@example.com | +1-555-0104 | Faisalabad
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Harbor Group, Bengaluru (Jun 2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+BS in Information Technology, Eastgate Polytechnic (2026)
+
+Skills
+SQL, Django, pandas, Terraform, REST APIs, Tableau, Postgres, Docker, JS, dashboarding, PyTorch, Microsoft Excel, Express, Power BI, FastAPI, CI/CD, AWS, natural language processing, GitHub, HTML/CSS, TS, React

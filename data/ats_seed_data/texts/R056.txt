@@ -1,0 +1,20 @@
+Ivan Cooper
+ivan.cooper@example.com | +1-555-0121 | Singapore
+Address: House 23, Street 14, Singapore
+
+Summary
+Data Scientist with 3.1 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Data Scientist - Nimbus Solutions, Singapore (Jun 2025 - Present)
+* Mentored colleagues on pandas and contributed to team standards.
+* Mentored colleagues on Python 3 and contributed to team standards, reducing turnaround time by 11%.
+ML Engineer - Nimbus Systems, Toronto (Oct 2023 - May 2025)
+* Used ML to improve turnaround time and reduce rework, reducing turnaround time by 31%.
+* Mentored colleagues on scikit-learn and contributed to team standards.
+
+Education
+BS in Data Science, Harbor City University (2023)
+
+Skills
+Python, ML, NLP, pandas, sklearn, PyTorch

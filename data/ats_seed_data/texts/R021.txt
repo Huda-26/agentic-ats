@@ -1,0 +1,21 @@
+Ayesha Qureshi
+ayesha.qureshi@example.com | +1-555-0165 | London
+
+Summary
+Senior API Developer with 10.0 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior API Developer - Bright Analytics, London (Oct 2022 - Present)
+* Mentored colleagues on Django REST Framework and contributed to team standards, reducing turnaround time by 49%.
+* Built and maintained solutions with Python 3 for production use, reducing turnaround time by 14%.
+Software Engineer - Skyline Solutions, Rawalpindi (Jul 2019 - Jul 2022)
+* Built and maintained solutions with Postgres for production use, reducing turnaround time by 50%.
+* Built and maintained solutions with GitHub Actions for production use.
+Python Developer - Zenith Networks, Bengaluru (Jul 2016 - May 2019)
+* Applied relational databases, including schema design and query tuning to solve recurring problems and documented the approach.
+
+Education
+MS in Computer Science, Harbor City University (2016)
+
+Skills
+Python 3, Postgres, Docker, GitHub Actions, Django

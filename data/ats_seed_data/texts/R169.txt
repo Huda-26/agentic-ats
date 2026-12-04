@@ -1,0 +1,19 @@
+Daniel Patel
+daniel.patel61@example.com | +1-555-0130 | Islamabad
+
+Summary
+Full Stack Developer with 5.3 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Full Stack Developer - Verdant Labs, Rawalpindi (Dec 2024 - Present)
+* Mentored colleagues on HTML5 and CSS3 and contributed to team standards.
+* Built and maintained solutions with GitHub for production use, reducing turnaround time by 45%.
+Software Engineer - Cedar Technologies, Toronto (Jun 2021 - Oct 2024)
+* Applied NodeJS to solve recurring problems and documented the approach.
+* Used React to improve turnaround time and reduce rework.
+
+Education
+BS in Software Engineering, Crescent Institute of Sciences (2021)
+
+Skills
+JavaScript, ReactJS, Node.js, HTML5 and CSS3, GitHub

@@ -1,0 +1,23 @@
+Hamza Okafor
+hamza.okafor13@example.com | +1-555-0155 | Karachi
+
+About me
+Senior Frontend Developer with 8.7 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+Senior Frontend Developer - Cobalt Systems, Berlin (2024 - Present)
+* Delivered projects using responsive page markup and styling, working closely with cross-functional teammates, reducing turnaround time by 33%.
+* Used TS to improve turnaround time and reduce rework.
+* Mentored colleagues on React.js and contributed to team standards, reducing turnaround time by 58%.
+Frontend Developer - Quanta Solutions, Bengaluru (2020 - 2024)
+* Built and maintained solutions with GitHub for production use.
+* Built and maintained solutions with NextJS for production use.
+* Used Jest to improve turnaround time and reduce rework, reducing turnaround time by 16%.
+React Developer - Orbit Digital, Dubai (2017 - 2020)
+* Built and maintained solutions with JS for production use, reducing turnaround time by 10%.
+
+Studies
+MS in Computer Science, Northfield Institute of Technology (2017)
+
+What I know
+JavaScript, React, TypeScript, Jest and Testing Library, GitHub

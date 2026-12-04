@@ -1,0 +1,23 @@
+Mei Qureshi
+mei.qureshi97@example.com | +1-555-0112 | Bengaluru
+
+Summary
+Junior API Developer with 0.9 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior API Developer - Nimbus Technologies, Karachi (2026 - Present)
+* Delivered projects using GitHub Actions, working closely with cross-functional teammates.
+* Built and maintained solutions with PostgreSQL for production use, reducing turnaround time by 32%.
+* Applied Python 3 to solve recurring problems and documented the approach, reducing turnaround time by 44%.
+* Delivered projects using Docker, working closely with cross-functional teammates.
+* Applied Redis to solve recurring problems and documented the approach, reducing turnaround time by 45%.
+* Delivered projects using REST, working closely with cross-functional teammates.
+* Used Django to improve turnaround time and reduce rework, reducing turnaround time by 46%.
+* Used SQL to improve turnaround time and reduce rework.
+* Built and maintained solutions with Git for production use.
+
+Education
+BE in Electrical Engineering, Lakeshore University (2026)
+
+Skills
+Python, REST APIs, PostgreSQL, Docker, GitHub, Redis, AWS, Django REST Framework

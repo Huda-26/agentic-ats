@@ -1,0 +1,19 @@
+Clara Ali
+clara.ali54@example.com | +1-555-0146 | Islamabad
+
+Summary
+BI Analyst with 3.1 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+BI Analyst - Harbor Digital, Islamabad (2025 - Present)
+* Mentored colleagues on Power BI and contributed to team standards.
+* Built and maintained solutions with data visualization for production use, reducing turnaround time by 44%.
+Data Analyst - Quanta Networks, Karachi (2023 - 2024)
+* Delivered projects using pandas, working closely with cross-functional teammates.
+* Mentored colleagues on SQL and contributed to team standards.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2023)
+
+Skills
+SQL, Microsoft Excel, dashboarding, pandas/NumPy, Power BI

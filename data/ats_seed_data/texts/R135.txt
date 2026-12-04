@@ -1,0 +1,22 @@
+Clara Raza
+clara.raza@example.com | +1-555-0198 | London
+Address: House 96, Street 27, London
+
+Summary
+Data Analyst with 4.7 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Data Analyst - Pioneer Labs, Berlin (Jul 2024 - Present)
+* Built and maintained solutions with Tableau for production use.
+* Delivered projects using SQL, working closely with cross-functional teammates, reducing turnaround time by 40%.
+* Mentored colleagues on Python and contributed to team standards, reducing turnaround time by 40%.
+BI Analyst - Lumen Digital, Dubai (Apr 2022 - Jul 2024)
+* Mentored colleagues on dashboarding and contributed to team standards, reducing turnaround time by 35%.
+* Used Microsoft Excel to improve turnaround time and reduce rework.
+* Mentored colleagues on pandas/NumPy and contributed to team standards.
+
+Education
+BS in Data Science, Meridian Institute of Computing (2022)
+
+Skills
+SQL, Excel, data visualization, Python, pandas/NumPy, Tableau

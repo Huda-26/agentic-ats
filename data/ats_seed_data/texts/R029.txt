@@ -1,0 +1,20 @@
+Priya Novak
+priya.novak@example.com | +1-555-0143 | Toronto
+
+Summary
+Java Developer with 3.1 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Java Developer - Harbor Labs, Rawalpindi (2025 - Present)
+* Mentored colleagues on SQL and contributed to team standards.
+* Applied Maven to solve recurring problems and documented the approach, reducing turnaround time by 45%.
+* Built and maintained solutions with Docker for production use.
+Java Developer - Pioneer Analytics, Toronto (2023 - 2025)
+* Built and maintained solutions with REST for production use, reducing turnaround time by 35%.
+* Mentored colleagues on Spring Boot and contributed to team standards, reducing turnaround time by 16%.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2023)
+
+Skills
+Java, Spring, REST APIs, Docker, Maven

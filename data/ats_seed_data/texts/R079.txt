@@ -1,0 +1,20 @@
+Ananya Raza
+ananya.raza79@example.com | +1-555-0154 | Karachi
+Address: House 83, Street 25, Karachi
+
+Summary
+Senior Data Analyst with 7.9 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Data Analyst - Bright Networks, Karachi (2024 - Present)
+* Used data visualization to improve turnaround time and reduce rework.
+Data Analyst - Lumen Technologies, Faisalabad (2020 - 2024)
+* Contributed to team deliverables and release cycles.
+Data Analyst - Apex Works, Austin (2018 - 2020)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Data Science, Granite State Institute (2017)
+
+Skills
+SQL, Microsoft Excel, dashboarding, PowerBI

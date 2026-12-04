@@ -1,0 +1,21 @@
+Ivan Rossi
+ivan.rossi69@example.com | +1-555-0141 | London
+Address: House 89, Street 9, London
+
+Summary
+Junior Data Scientist with 1.5 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Data Scientist - Skyline Networks, Berlin (Jun 2025 - Present)
+* Delivered projects using pandas, working closely with cross-functional teammates.
+* Built and maintained solutions with HF Hub for production use.
+* Mentored colleagues on scikit-learn and contributed to team standards.
+* Mentored colleagues on NLP and contributed to team standards.
+* Applied Python 3 to solve recurring problems and documented the approach.
+* Delivered projects using machine learning, working closely with cross-functional teammates, reducing turnaround time by 60%.
+
+Education
+MS in Data Science, Meridian Institute of Computing (2025)
+
+Skills
+Python, ML, natural language processing, pandas/NumPy, PyTorch, SQL, HF Hub

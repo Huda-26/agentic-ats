@@ -1,0 +1,20 @@
+Hira Okafor
+hira.okafor10@example.com | +1-555-0105 | Austin
+
+Summary
+NLP Engineer with 3.3 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+NLP Engineer - Cobalt Analytics, Austin (2025 - Present)
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Delivered projects using predictive models trained and evaluated on labelled data, working closely with cross-functional teammates.
+* Mentored colleagues on natural language processing and contributed to team standards, reducing turnaround time by 49%.
+NLP Engineer - Orbit Works, Faisalabad (2023 - 2025)
+* Mentored colleagues on sklearn and contributed to team standards.
+* Mentored colleagues on Python 3 and contributed to team standards, reducing turnaround time by 52%.
+
+Education
+BS in Data Science, Eastgate Polytechnic (2023)
+
+Skills
+pandas, sklearn, SQL

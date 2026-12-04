@@ -1,0 +1,20 @@
+Zainab Hussain
+zainab.hussain41@example.com | +1-555-0111 | Dubai
+
+Summary
+Junior DevOps Engineer with 1.7 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior DevOps Engineer - Quanta Digital, Lahore (Apr 2025 - Present)
+* Used Python 3 to improve turnaround time and reduce rework.
+* Mentored colleagues on Ubuntu/RHEL and contributed to team standards.
+* Mentored colleagues on Google Cloud and contributed to team standards.
+* Used Git to improve turnaround time and reduce rework.
+* Delivered projects using Kubernetes, working closely with cross-functional teammates.
+* Used Terraform to improve turnaround time and reduce rework.
+
+Education
+BS in Information Technology, Silverline College (2025)
+
+Skills
+Linux, Docker, k8s, Terraform, GitHub, Python 3, GCP

@@ -1,0 +1,21 @@
+Usman Lee
+usman.lee@example.com | +1-555-0128 | London
+
+Summary
+Senior React Developer with 10.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior React Developer - Skyline Analytics, Singapore (2022 - Present)
+* Delivered projects using Redux Toolkit, working closely with cross-functional teammates.
+* Built and maintained solutions with GitHub for production use.
+React Developer - Cobalt Systems, Islamabad (2019 - 2022)
+* Delivered projects using JavaScript, working closely with cross-functional teammates, reducing turnaround time by 14%.
+* Applied HTML/CSS to solve recurring problems and documented the approach.
+Frontend Developer - Skyline Works, Toronto (2015 - 2019)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Software Engineering, Westbrook University (2015)
+
+Skills
+JavaScript, Redux, GitHub, Tailwind CSS

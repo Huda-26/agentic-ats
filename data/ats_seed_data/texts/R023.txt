@@ -1,0 +1,25 @@
+Zainab Patel
+zainab.patel56@example.com | +1-555-0156 | Toronto
+Address: House 48, Street 14, Toronto
+
+Summary
+Full Stack Developer with 3.2 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Full Stack Developer - Pioneer Digital, Singapore (Apr 2025 - Present)
+* Built and maintained solutions with HTML5 and CSS3 for production use, reducing turnaround time by 30%.
+* Mentored colleagues on Apollo and contributed to team standards, reducing turnaround time by 14%.
+* Delivered projects using ES6, working closely with cross-functional teammates, reducing turnaround time by 57%.
+* Built and maintained solutions with SQL for production use.
+* Applied Docker to solve recurring problems and documented the approach.
+Web Application Developer - Lumen Labs, Faisalabad (Jul 2023 - Feb 2025)
+* Delivered projects using Mongo, working closely with cross-functional teammates.
+* Delivered projects using NodeJS, working closely with cross-functional teammates, reducing turnaround time by 31%.
+* Used REST APIs to improve turnaround time and reduce rework.
+* Used React.js to improve turnaround time and reduce rework, reducing turnaround time by 21%.
+
+Education
+MS in Computer Science, Northfield Institute of Technology (2023)
+
+Skills
+JavaScript, ReactJS, Node.js, SQL, REST APIs, HTML5 and CSS3, GitHub, MongoDB, Apollo

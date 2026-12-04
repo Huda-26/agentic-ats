@@ -1,0 +1,22 @@
+Sana Malik
+sana.malik65@example.com | +1-555-0185 | Faisalabad
+
+Summary
+Java Developer with 4.3 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Java Developer - Pioneer Digital, Islamabad (2025 - Present)
+* Mentored colleagues on Git and contributed to team standards, reducing turnaround time by 46%.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 54%.
+* Delivered projects using Java 17, working closely with cross-functional teammates.
+* Built and maintained solutions with REST APIs for production use.
+Java Developer - Cobalt Networks, Bengaluru (2022 - 2025)
+* Mentored colleagues on microservices and contributed to team standards.
+* Delivered projects using Amazon Web Services, working closely with cross-functional teammates.
+* Applied Kubernetes to solve recurring problems and documented the approach.
+
+Education
+BS in Computer Science, Crescent Institute of Sciences (2021)
+
+Skills
+Java 17, Docker, Git, Kubernetes

@@ -1,0 +1,25 @@
+Mei Iqbal
+mei.iqbal@example.com | +1-555-0146 | Bengaluru
+
+Summary
+Software Engineer with 5.2 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Software Engineer - Ironleaf Digital, Bengaluru (2024 - Present)
+* Built and maintained solutions with SQL for production use, reducing turnaround time by 35%.
+* Mentored colleagues on RESTful services and contributed to team standards.
+* Built and maintained solutions with Celery for production use.
+* Used cloud infrastructure for compute, storage and networking to improve turnaround time and reduce rework.
+* Delivered projects using automated build, test and release pipelines, working closely with cross-functional teammates.
+Backend Engineer - Skyline Digital, Dubai (2021 - 2024)
+* Mentored colleagues on Redis and contributed to team standards.
+* Mentored colleagues on PostgreSQL and contributed to team standards, reducing turnaround time by 35%.
+* Used Docker to improve turnaround time and reduce rework.
+* Built and maintained solutions with Python 3 for production use.
+* Applied Django to solve recurring problems and documented the approach.
+
+Education
+BS in Software Engineering, Summit Valley University (2021)
+
+Skills
+Python 3, SQL, Docker, Celery, Django

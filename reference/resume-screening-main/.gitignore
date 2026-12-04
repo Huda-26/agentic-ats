@@ -1,0 +1,13 @@
+/.env
+/Frontend
+/Haseeb_Ur_Rehman_Resume.pdf
+/Haseeb_Ur_Rehman_WEB_CV.pdf
+/PROJECT_DOCUMENTATION.md
+/Resume Screening RAG Pipeline.pdf
+/app.py
+/venv
+/testing_resumes
+./extract_ipynb.py
+./Demo_gradio_app.ipynb
+./notebook_code.py
+/guiding_files

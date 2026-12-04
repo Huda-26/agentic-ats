@@ -1,0 +1,19 @@
+Marco Patel
+marco.patel54@example.com | +1-555-0186 | Dubai
+
+Summary
+Java Developer with 3.2 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Java Developer - Apex Networks, Rawalpindi (2025 - Present)
+* Built and maintained solutions with Spring Boot for production use, reducing turnaround time by 25%.
+* Built and maintained solutions with Java for production use, reducing turnaround time by 46%.
+Software Engineer - Quanta Group, Rawalpindi (2023 - 2024)
+* Built and maintained solutions with cloud infrastructure for compute, storage and networking for production use, reducing turnaround time by 50%.
+* Used SQL to improve turnaround time and reduce rework.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2023)
+
+Skills
+Java 17, Spring

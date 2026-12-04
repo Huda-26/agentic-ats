@@ -1,0 +1,21 @@
+Kenji Okafor
+kenji.okafor@example.com | +1-555-0155 | Bengaluru
+
+Summary
+Senior BI Analyst with 8.9 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior BI Analyst - Vertex Analytics, Austin (2025 - Present)
+* Built and maintained solutions with Excel for production use.
+* Delivered projects using Tableau, working closely with cross-functional teammates.
+Reporting Analyst - Orbit Cloud, Berlin (2021 - 2025)
+* Built and maintained solutions with data visualization for production use.
+* Built and maintained solutions with pandas/NumPy for production use.
+Reporting Analyst - Vertex Technologies, Rawalpindi (2017 - 2021)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Data Science, Riverbend College of Engineering (2017)
+
+Skills
+pandas, statistics

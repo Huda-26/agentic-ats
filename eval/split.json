@@ -1,0 +1,8 @@
+{
+  "dataset": "data/ats_seed_data",
+  "qrels": "data/ats_seed_data/qrels/qrels_synthetic.tsv",
+  "note": "SYNTHETIC QRELS — split decided prior to any evaluation run.",
+  "dev": ["J01", "J02", "J03"],
+  "test": ["J04", "J05", "J06"],
+  "all": ["J01", "J02", "J03", "J04", "J05", "J06"]
+}

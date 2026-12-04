@@ -1,0 +1,23 @@
+Rohan Qureshi
+rohan.qureshi37@example.com | +1-555-0144 | London
+Address: House 19, Street 20, London
+
+Summary
+Backend Engineer with 4.3 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Backend Engineer - Cobalt Technologies, London (Apr 2024 - Present)
+* Delivered projects using PostgreSQL, working closely with cross-functional teammates.
+* Delivered projects using Git, working closely with cross-functional teammates, reducing turnaround time by 19%.
+* Delivered projects using FastAPI, working closely with cross-functional teammates.
+* Applied Docker to solve recurring problems and documented the approach, reducing turnaround time by 21%.
+Backend Engineer - Apex Group, Austin (May 2022 - Jan 2024)
+* Built and maintained solutions with GitHub Actions for production use.
+* Delivered projects using Python, working closely with cross-functional teammates.
+* Applied RESTful services to solve recurring problems and documented the approach.
+
+Education
+BS in Software Engineering, Lakeshore University (2022)
+
+Skills
+Python, RESTful services, PostgreSQL, Docker, GitHub, CI/CD

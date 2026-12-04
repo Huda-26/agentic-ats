@@ -1,0 +1,21 @@
+Samuel Cooper
+samuel.cooper@example.com | +1-555-0146 | Karachi
+Date of birth: 22 November 2001
+
+Summary
+Junior Data Scientist with 1.7 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Data Scientist - Apex Technologies, Lahore (2025 - Present)
+* Used ML to improve turnaround time and reduce rework, reducing turnaround time by 29%.
+* Built and maintained solutions with transformer models for production use.
+* Mentored colleagues on Python 3 and contributed to team standards, reducing turnaround time by 43%.
+* Mentored colleagues on sklearn and contributed to team standards.
+* Mentored colleagues on HF Hub and contributed to team standards.
+* Applied GitHub to solve recurring problems and documented the approach, reducing turnaround time by 29%.
+
+Education
+BS in Computer Science, Riverbend College of Engineering (2025)
+
+Skills
+machine learning, pandas/NumPy, sklearn, transformer models, Hugging Face, GitHub

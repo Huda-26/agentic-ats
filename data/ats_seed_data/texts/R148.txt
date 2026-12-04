@@ -1,0 +1,16 @@
+Daniel Okafor
+daniel.okafor@example.com | +1-555-0117 | Bengaluru
+
+Summary
+Junior Data Analyst with 2.1 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Data Analyst - Quanta Cloud, Austin (Nov 2024 - Present)
+* Applied SQL to solve recurring problems and documented the approach.
+* Applied Excel to solve recurring problems and documented the approach.
+
+Education
+BS in Data Science, Meridian Institute of Computing (2024)
+
+Skills
+SQL, Microsoft Excel, Tableau

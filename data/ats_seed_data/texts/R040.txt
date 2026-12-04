@@ -1,0 +1,23 @@
+Mariam Lee
+mariam.lee@example.com | +1-555-0103 | Lahore
+Address: House 12, Street 21, Lahore
+
+Summary
+Platform Engineer with 5.0 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Platform Engineer - Orbit Digital, Lahore (2025 - Present)
+* Built and maintained solutions with Terraform for production use, reducing turnaround time by 30%.
+* Applied Docker to solve recurring problems and documented the approach.
+* Mentored colleagues on Ansible and contributed to team standards.
+* Applied Python to solve recurring problems and documented the approach, reducing turnaround time by 53%.
+Cloud Engineer - Orbit Works, Toronto (2021 - 2025)
+* Built and maintained solutions with cloud infrastructure for compute, storage and networking for production use.
+* Applied Ubuntu/RHEL to solve recurring problems and documented the approach, reducing turnaround time by 15%.
+* Delivered projects using Helm, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Granite State Institute (2020)
+
+Skills
+Linux, Docker, k8s, GitHub Actions, Terraform, Ansible, shell scripting, GitHub, Python, Helm

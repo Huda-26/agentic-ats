@@ -1,0 +1,26 @@
+Daniel Kumar
+daniel.kumar29@example.com | +1-555-0171 | Berlin
+
+Summary
+Senior Software Engineer with 6.9 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Nimbus Networks, London (Nov 2024 - Present)
+* Used Docker to improve turnaround time and reduce rework, reducing turnaround time by 53%.
+* Built and maintained solutions with JS for production use, reducing turnaround time by 18%.
+* Delivered projects using React, working closely with cross-functional teammates, reducing turnaround time by 37%.
+* Used GitHub to improve turnaround time and reduce rework.
+Full Stack Developer - Skyline Analytics, Karachi (Feb 2022 - Aug 2024)
+* Built and maintained solutions with TS for production use.
+* Delivered projects using Node.js, working closely with cross-functional teammates.
+* Applied REST APIs to solve recurring problems and documented the approach.
+* Used SQL to improve turnaround time and reduce rework, reducing turnaround time by 30%.
+Software Engineer - Quanta Solutions, London (Jul 2019 - Nov 2021)
+* Built and maintained solutions with Mongo for production use, reducing turnaround time by 51%.
+* Mentored colleagues on HTML/CSS and contributed to team standards, reducing turnaround time by 43%.
+
+Education
+BS in Software Engineering, Summit Valley University (2018)
+
+Skills
+ES6, Node.js, SQL, RESTful services, TypeScript, Docker, GitHub, MongoDB

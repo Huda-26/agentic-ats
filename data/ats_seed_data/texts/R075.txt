@@ -1,0 +1,23 @@
+Sofia Cooper
+sofia.cooper@example.com | +1-555-0199 | Karachi
+
+About me
+Senior ML Engineer with 7.8 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+Senior ML Engineer - Zenith Networks, Bengaluru (2024 - Present)
+* Used transformer models to improve turnaround time and reduce rework.
+* Built and maintained solutions with natural language processing for production use.
+* Delivered projects using pandas, working closely with cross-functional teammates, reducing turnaround time by 16%.
+NLP Engineer - Cedar Group, Islamabad (2021 - 2024)
+* Applied machine learning to solve recurring problems and documented the approach.
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates.
+* Built and maintained solutions with Docker for production use.
+Data Scientist - Apex Cloud, Toronto (2018 - 2021)
+* Applied Python 3 to solve recurring problems and documented the approach.
+
+Studies
+MS in Data Science, Riverbend College of Engineering (2018)
+
+What I know
+Python, ML, natural language processing, pandas, transformer models, Docker

@@ -1,0 +1,25 @@
+Emily Patel
+emily.patel@example.com | +1-555-0146 | Karachi
+Date of birth: 8 March 2000
+Address: House 47, Street 30, Karachi
+
+Summary
+Backend Engineer with 4.4 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Backend Engineer - Orbit Analytics, London (Apr 2024 - Present)
+* Delivered projects using Redis, working closely with cross-functional teammates.
+* Delivered projects using HTTP service endpoints consumed by web and mobile clients, working closely with cross-functional teammates.
+* Used Python 3 to improve turnaround time and reduce rework.
+* Used GitHub to improve turnaround time and reduce rework.
+Software Engineer - Cobalt Digital, Singapore (Jul 2022 - Apr 2024)
+* Mentored colleagues on Flask and contributed to team standards.
+* Built and maintained solutions with relational databases, including schema design and query tuning for production use.
+* Built and maintained solutions with cloud infrastructure for compute, storage and networking for production use.
+* Built and maintained solutions with Jenkins for production use, reducing turnaround time by 34%.
+
+Education
+BS in Information Technology, Summit Valley University (2022)
+
+Skills
+Python, Redis, CI/CD, Flask

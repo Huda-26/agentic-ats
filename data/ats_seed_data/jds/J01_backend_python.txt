@@ -1,0 +1,16 @@
+Backend Python Engineer - Lumen Payments (Lahore (hybrid))
+
+We are looking for a Backend Python Engineer to build and scale the services behind our payments platform.
+
+What you will do
+- Design, build and document HTTP APIs used by our web and mobile apps.
+- Model data and tune queries in a relational database.
+- Own services end to end: testing, deployment and on-call.
+
+Requirements
+- 3+ years of professional experience writing production Python.
+- Solid experience with a Python web framework such as FastAPI, Django or Flask.
+- Strong knowledge of REST API design and SQL databases (PostgreSQL preferred).
+
+Nice to have
+- Docker, cloud experience (AWS), Redis or other caches, CI/CD pipelines, Kubernetes.

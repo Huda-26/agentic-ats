@@ -1,0 +1,21 @@
+Fatima Sheikh
+fatima.sheikh@example.com | +1-555-0110 | Berlin
+Date of birth: 21 March 2002
+
+Summary
+Junior Data Analyst with 1.1 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Data Analyst - Bright Analytics, Rawalpindi (2025 - Present)
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates.
+* Mentored colleagues on Power BI and contributed to team standards.
+* Delivered projects using Microsoft Excel, working closely with cross-functional teammates, reducing turnaround time by 15%.
+* Delivered projects using Tableau, working closely with cross-functional teammates, reducing turnaround time by 18%.
+* Applied pandas/NumPy to solve recurring problems and documented the approach, reducing turnaround time by 51%.
+* Used dashboarding to improve turnaround time and reduce rework, reducing turnaround time by 27%.
+
+Education
+BS in Data Science, Silverline College (2025)
+
+Skills
+Excel, data visualization, pandas, Tableau, PowerBI

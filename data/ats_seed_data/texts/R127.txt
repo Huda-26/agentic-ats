@@ -1,0 +1,22 @@
+Tariq Sheikh
+tariq.sheikh@example.com | +1-555-0117 | Bengaluru
+Address: House 16, Street 14, Bengaluru
+
+Summary
+Senior Web Developer with 6.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Web Developer - Cobalt Networks, Rawalpindi (Jul 2023 - Present)
+* Built and maintained solutions with JavaScript for production use.
+* Used TypeScript to improve turnaround time and reduce rework.
+Web Developer - Zenith Digital, London (Sep 2021 - Jun 2023)
+* Mentored colleagues on Jest and Testing Library and contributed to team standards, reducing turnaround time by 30%.
+* Built and maintained solutions with ReactJS for production use, reducing turnaround time by 54%.
+Frontend Developer - Bright Digital, Austin (Jan 2020 - Sep 2021)
+* Used HTML/CSS to improve turnaround time and reduce rework.
+
+Education
+BS in Software Engineering, Silverline College (2019)
+
+Skills
+ES6, ReactJS, HTML/CSS, TypeScript, Jest and Testing Library

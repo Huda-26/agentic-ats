@@ -1,0 +1,23 @@
+Wei Iqbal
+wei.iqbal95@example.com | +1-555-0145 | Lahore
+Address: House 27, Street 4, Lahore
+
+Summary
+Senior NLP Engineer with 6.8 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior NLP Engineer - Quanta Digital, London (2023 - Present)
+* Used natural language processing to improve turnaround time and reduce rework.
+* Applied Hugging Face to solve recurring problems and documented the approach.
+Research Engineer - Verdant Digital, London (2021 - 2023)
+* Built and maintained solutions with machine learning for production use.
+* Mentored colleagues on pandas/NumPy and contributed to team standards, reducing turnaround time by 35%.
+ML Engineer - Vertex Networks, Berlin (2019 - 2021)
+* Mentored colleagues on sklearn and contributed to team standards, reducing turnaround time by 58%.
+* Delivered projects using Python 3, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Alder Hill University (2019)
+
+Skills
+Python 3, ML, pandas, sklearn, Hugging Face

@@ -1,0 +1,24 @@
+Hassan Meyer
+hassan.meyer@example.com | +1-555-0168 | Dubai
+Date of birth: 14 March 1995
+
+Summary
+Senior QA Engineer with 9.8 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior QA Engineer - Lumen Digital, Dubai (2023 - Present)
+* Applied JavaScript to solve recurring problems and documented the approach.
+* Built and maintained solutions with REST for production use.
+* Applied Selenium WebDriver to solve recurring problems and documented the approach.
+SDET - Bright Works, Berlin (2020 - 2023)
+* Used automated testing to improve turnaround time and reduce rework.
+* Mentored colleagues on exploratory testing and contributed to team standards.
+* Built and maintained solutions with Cypress for production use.
+QA Engineer - Orbit Solutions, Dubai (2016 - 2020)
+* Used pytest to improve turnaround time and reduce rework.
+
+Education
+BE in Electrical Engineering, Riverbend College of Engineering (2016)
+
+Skills
+exploratory testing, pytest, REST APIs, JS, Cypress

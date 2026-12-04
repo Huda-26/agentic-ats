@@ -1,0 +1,25 @@
+Samuel Meyer
+samuel.meyer@example.com | +1-555-0155 | Faisalabad
+
+Summary
+Senior Site Reliability Engineer with 11.0 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Site Reliability Engineer - Vertex Analytics, Austin (2024 - Present)
+* Mentored colleagues on containerised services and images and contributed to team standards, reducing turnaround time by 18%.
+* Mentored colleagues on Grafana and contributed to team standards.
+* Applied Bash to solve recurring problems and documented the approach.
+DevOps Engineer - Pioneer Labs, London (2020 - 2023)
+* Built and maintained solutions with Python for production use, reducing turnaround time by 42%.
+* Used Ubuntu/RHEL to improve turnaround time and reduce rework.
+* Delivered projects using GCP, working closely with cross-functional teammates.
+Cloud Engineer - Harbor Analytics, Rawalpindi (2015 - 2020)
+* Used k8s to improve turnaround time and reduce rework.
+* Delivered projects using Ansible, working closely with cross-functional teammates, reducing turnaround time by 42%.
+* Built and maintained solutions with GitHub Actions for production use.
+
+Education
+BE in Electrical Engineering, Summit Valley University (2015)
+
+Skills
+Kubernetes, GitHub Actions, Ansible, Grafana, shell scripting

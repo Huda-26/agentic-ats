@@ -1,0 +1,21 @@
+Hannah Brown
+hannah.brown@example.com | +1-555-0147 | Berlin
+
+Summary
+Junior SDET with 1.2 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior SDET - Vertex Networks, Islamabad (2025 - Present)
+* Delivered projects using Selenium WebDriver, working closely with cross-functional teammates.
+* Applied Python 3 to solve recurring problems and documented the approach.
+* Mentored colleagues on Jira and contributed to team standards.
+* Used manual testing to improve turnaround time and reduce rework.
+* Built and maintained solutions with Jenkins for production use.
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Applied ES6 to solve recurring problems and documented the approach.
+
+Education
+MS in Computer Science, Eastgate Polytechnic (2024)
+
+Skills
+Selenium WebDriver, manual testing, Jira, Python 3, Jenkins, SQL, JS

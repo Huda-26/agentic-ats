@@ -1,0 +1,16 @@
+DevOps / Cloud Engineer - Harbor Cloud (Karachi (hybrid))
+
+Harbor Cloud is looking for a DevOps Engineer to run and improve our container platform.
+
+Responsibilities
+- Operate Kubernetes clusters and the services running on them.
+- Build and maintain automated build, test and release pipelines.
+- Improve monitoring, reliability and cost of our cloud infrastructure.
+
+Requirements
+- 3+ years in DevOps, SRE or platform roles, comfortable on Linux.
+- Production experience with Docker and Kubernetes.
+- CI/CD pipeline experience and a major public cloud (AWS, Azure or GCP).
+
+Nice to have
+- Infrastructure as code (Terraform), configuration management, Prometheus/Grafana, scripting.

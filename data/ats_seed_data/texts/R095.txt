@@ -1,0 +1,19 @@
+Tariq Novak
+tariq.novak@example.com | +1-555-0105 | London
+Address: House 26, Street 15, London
+
+Summary
+Frontend Developer with 4.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Frontend Developer - Pioneer Systems, Islamabad (May 2024 - Present)
+* Built and maintained solutions with ReactJS for production use, reducing turnaround time by 58%.
+* Used NextJS to improve turnaround time and reduce rework.
+Web Developer - Apex Analytics, Bengaluru (Mar 2022 - May 2024)
+* Delivered projects using ES6, working closely with cross-functional teammates, reducing turnaround time by 33%.
+
+Education
+BS in Software Engineering, Silverline College (2021)
+
+Skills
+ES6, HTML5 and CSS3, NextJS

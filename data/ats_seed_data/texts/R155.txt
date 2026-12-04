@@ -1,0 +1,17 @@
+Omar Iqbal
+omar.iqbal@example.com | +1-555-0114 | London
+
+About me
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Where I've worked
+Intern - Vertex Technologies, Islamabad (2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Studies
+BCom, Harbor City University (2026)
+
+What I know
+Kubernetes, REST, FastAPI, pandas/NumPy, ReactJS, NLP, Tableau, PostgreSQL, Python 3, ML, Excel, PowerBI, HTML5 and CSS3, Java 17, Terraform, AWS, data visualization, GitHub Actions, Django REST Framework, Ubuntu/RHEL, JavaScript, SQL

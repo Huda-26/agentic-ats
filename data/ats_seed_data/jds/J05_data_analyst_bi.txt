@@ -1,0 +1,16 @@
+Data Analyst (BI) - Meridian Retail (Lahore)
+
+Meridian Retail is hiring a Data Analyst to turn sales and operations data into decisions.
+
+What you will do
+- Write SQL to answer business questions and build reusable datasets.
+- Create dashboards and visual reports for managers.
+- Present findings clearly to non-technical stakeholders.
+
+Requirements
+- 1+ years in an analyst role.
+- Strong SQL and Excel skills.
+- Experience with a BI tool such as Tableau or Power BI and a good eye for data visualization.
+
+Nice to have
+- Python (pandas), statistics, dbt.

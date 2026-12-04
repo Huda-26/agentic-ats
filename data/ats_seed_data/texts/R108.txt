@@ -1,0 +1,20 @@
+Tariq Ahmed
+tariq.ahmed@example.com | +1-555-0189 | Singapore
+Date of birth: 2 November 1999
+
+Summary
+Backend Engineer with 3.6 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Backend Engineer - Quanta Analytics, Singapore (2024 - Present)
+* Applied Django REST Framework to solve recurring problems and documented the approach.
+* Applied cloud infrastructure for compute, storage and networking to solve recurring problems and documented the approach.
+Python Developer - Cedar Systems, Islamabad (2023 - 2024)
+* Mentored colleagues on relational databases, including schema design and query tuning and contributed to team standards.
+* Applied automated build, test and release pipelines to solve recurring problems and documented the approach.
+
+Education
+BE in Electrical Engineering, Harbor City University (2023)
+
+Skills
+Python, REST APIs

@@ -1,0 +1,21 @@
+Adnan Qureshi
+adnan.qureshi89@example.com | +1-555-0181 | Bengaluru
+
+Summary
+UI Engineer with 3.6 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+UI Engineer - Harbor Technologies, Austin (Jun 2025 - Present)
+* Used Redux Toolkit to improve turnaround time and reduce rework, reducing turnaround time by 23%.
+* Used TS to improve turnaround time and reduce rework.
+* Delivered projects using ES6, working closely with cross-functional teammates, reducing turnaround time by 56%.
+UI Engineer - Cobalt Solutions, Karachi (May 2023 - Jun 2025)
+* Used Next.js to improve turnaround time and reduce rework, reducing turnaround time by 47%.
+* Mentored colleagues on React.js and contributed to team standards.
+* Mentored colleagues on HTML5 and CSS3 and contributed to team standards.
+
+Education
+BS in Software Engineering, Riverbend College of Engineering (2023)
+
+Skills
+JavaScript, HTML/CSS, TypeScript, NextJS

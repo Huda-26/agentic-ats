@@ -1,0 +1,20 @@
+Wei Tanaka
+wei.tanaka@example.com | +1-555-0154 | Faisalabad
+
+Summary
+Junior Backend Engineer with 1.3 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Backend Engineer - Cedar Technologies, Singapore (Aug 2025 - Present)
+* Applied Spring Boot to solve recurring problems and documented the approach.
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates, reducing turnaround time by 43%.
+* Built and maintained solutions with RESTful services for production use, reducing turnaround time by 22%.
+* Used Java 17 to improve turnaround time and reduce rework.
+* Applied Git to solve recurring problems and documented the approach, reducing turnaround time by 42%.
+* Used Apache Kafka to improve turnaround time and reduce rework.
+
+Education
+MS in Computer Science, Riverbend College of Engineering (2025)
+
+Skills
+Java 17, REST, microservice architecture, Kafka, Git

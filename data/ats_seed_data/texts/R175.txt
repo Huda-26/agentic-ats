@@ -1,0 +1,23 @@
+Hamza Nguyen
+hamza.nguyen@example.com | +1-555-0178 | Bengaluru
+Date of birth: 26 July 1992
+
+Summary
+Senior ML Engineer with 10.0 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior ML Engineer - Bright Systems, Austin (2023 - Present)
+* Delivered projects using Transformers, working closely with cross-functional teammates.
+* Mentored colleagues on PyTorch and contributed to team standards.
+ML Engineer - Bright Systems, London (2020 - 2023)
+* Used predictive models trained and evaluated on labelled data to improve turnaround time and reduce rework.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 58%.
+Research Engineer - Lumen Labs, Lahore (2016 - 2020)
+* Mentored colleagues on scikit-learn and contributed to team standards.
+* Built and maintained solutions with pandas/NumPy for production use, reducing turnaround time by 23%.
+
+Education
+MS in Data Science, Alder Hill University (2016)
+
+Skills
+Python, sklearn, PyTorch, SQL, Transformers

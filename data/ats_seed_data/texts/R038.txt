@@ -1,0 +1,18 @@
+Noah Hussain
+noah.hussain67@example.com | +1-555-0139 | Austin
+
+Summary
+Junior BI Analyst with 1.4 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior BI Analyst - Harbor Analytics, Dubai (2025 - Present)
+* Used Tableau to improve turnaround time and reduce rework.
+* Used SQL to improve turnaround time and reduce rework.
+* Delivered projects using Excel, working closely with cross-functional teammates.
+* Applied Python 3 to solve recurring problems and documented the approach.
+
+Education
+BS in Statistics, Riverbend College of Engineering (2024)
+
+Skills
+SQL, Microsoft Excel, data visualization, Python, R, Tableau

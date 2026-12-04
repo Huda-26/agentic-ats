@@ -1,0 +1,22 @@
+Ivan Ibrahim
+ivan.ibrahim@example.com | +1-555-0147 | Singapore
+Date of birth: 18 January 2001
+
+Summary
+Junior Python Developer with 1.7 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Python Developer - Lumen Solutions, Bengaluru (Apr 2025 - Present)
+* Delivered projects using Docker, working closely with cross-functional teammates.
+* Used REST to improve turnaround time and reduce rework, reducing turnaround time by 52%.
+* Mentored colleagues on SQL and contributed to team standards, reducing turnaround time by 51%.
+* Built and maintained solutions with GitHub for production use.
+* Mentored colleagues on FastAPI and contributed to team standards.
+* Delivered projects using Jenkins, working closely with cross-functional teammates.
+* Applied Python to solve recurring problems and documented the approach.
+
+Education
+MS in Computer Science, Crescent Institute of Sciences (2025)
+
+Skills
+Python 3, REST APIs, Docker, Git, FastAPI

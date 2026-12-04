@@ -1,0 +1,23 @@
+Priya Patel
+priya.patel@example.com | +1-555-0163 | Toronto
+
+Summary
+Senior Test Engineer with 10.1 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Test Engineer - Cedar Analytics, Lahore (2024 - Present)
+* Delivered projects using Selenium, working closely with cross-functional teammates.
+* Delivered projects using exploratory testing, working closely with cross-functional teammates, reducing turnaround time by 20%.
+* Mentored colleagues on Cypress and contributed to team standards.
+Test Engineer - Skyline Technologies, London (2020 - 2023)
+* Applied Jira to solve recurring problems and documented the approach.
+* Used CI/CD to improve turnaround time and reduce rework, reducing turnaround time by 34%.
+* Mentored colleagues on Python 3 and contributed to team standards.
+Test Engineer - Vertex Labs, Singapore (2016 - 2020)
+* Applied relational databases, including schema design and query tuning to solve recurring problems and documented the approach, reducing turnaround time by 33%.
+
+Education
+BE in Electrical Engineering, Summit Valley University (2016)
+
+Skills
+automated testing, Selenium, manual testing, Jira, Python 3, Postman, Jenkins, Cypress

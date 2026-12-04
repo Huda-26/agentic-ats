@@ -1,0 +1,22 @@
+Yuki Qureshi
+yuki.qureshi@example.com | +1-555-0142 | Bengaluru
+Date of birth: 25 November 1999
+
+Summary
+Junior Platform Engineer with 2.2 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Platform Engineer - Verdant Systems, Faisalabad (Sep 2024 - Present)
+* Used AWS to improve turnaround time and reduce rework, reducing turnaround time by 18%.
+* Applied Jenkins to solve recurring problems and documented the approach.
+* Applied GitHub to solve recurring problems and documented the approach.
+* Applied Docker to solve recurring problems and documented the approach, reducing turnaround time by 18%.
+* Mentored colleagues on Terraform and contributed to team standards.
+* Mentored colleagues on Linux and contributed to team standards.
+* Applied k8s to solve recurring problems and documented the approach.
+
+Education
+MS in Computer Science, Westbrook University (2024)
+
+Skills
+Ubuntu/RHEL, Docker, CI/CD, Terraform, Git, Amazon Web Services

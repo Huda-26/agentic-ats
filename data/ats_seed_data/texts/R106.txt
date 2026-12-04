@@ -1,0 +1,17 @@
+Adnan Novak
+adnan.novak@example.com | +1-555-0109 | London
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Bright Technologies, Bengaluru (2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2025)
+
+Skills
+Tableau, Terraform, RESTful services, React, Linux, dashboarding, Java 17, TypeScript, NLP, PyTorch, HTML5 and CSS3, k8s, NodeJS, Django, Power BI, FastAPI, PostgreSQL, pandas/NumPy, Docker, AWS, ML, GitHub, SQL, Microsoft Excel, Python

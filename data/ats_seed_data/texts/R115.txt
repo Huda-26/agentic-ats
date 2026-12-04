@@ -1,0 +1,17 @@
+Clara Rossi
+clara.rossi8@example.com | +1-555-0192 | Faisalabad
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Cedar Works, Austin (Jun 2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+MBA, Lakeshore University (2026)
+
+Skills
+Tableau, Kubernetes, PowerBI, PostgreSQL, Terraform, pandas/NumPy, Java 17, SQL, ML, TS, GitHub Actions, RESTful services, ReactJS, Git, FastAPI, Python, NodeJS, Docker, Amazon Web Services, dashboarding, Linux, Django, Excel, PyTorch, natural language processing, HTML/CSS, ES6

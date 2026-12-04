@@ -1,0 +1,21 @@
+Yuki Cooper
+yuki.cooper@example.com | +1-555-0133 | Dubai
+Date of birth: 17 March 2001
+
+Summary
+API Developer with 3.7 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Cedar Labs, Karachi (2025 - Present)
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Used Redis to improve turnaround time and reduce rework.
+* Applied CI/CD to solve recurring problems and documented the approach.
+Software Engineer - Cobalt Solutions, Berlin (2023 - 2024)
+* Used REST APIs to improve turnaround time and reduce rework.
+* Delivered projects using Python 3, working closely with cross-functional teammates, reducing turnaround time by 11%.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2023)
+
+Skills
+Python, SQL, Jenkins, Celery, FastAPI

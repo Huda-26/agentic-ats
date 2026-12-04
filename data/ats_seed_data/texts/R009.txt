@@ -1,0 +1,17 @@
+Sarah Nguyen
+sarah.nguyen@example.com | +1-555-0193 | Berlin
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Nimbus Systems, Rawalpindi (Jan 2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+MS in Computer Science, Alder Hill University (2026)
+
+Skills
+SQL, CI/CD, pandas/NumPy, Tableau, k8s, Linux, Java 17, NLP, HTML/CSS, Express, ML, REST APIs, PyTorch, Django, Docker, Microsoft Excel, Terraform, data visualization, Amazon Web Services, Python 3, TypeScript, FastAPI, Git, PostgreSQL, JS, Power BI, ReactJS

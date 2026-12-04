@@ -1,0 +1,23 @@
+Laila Sheikh
+laila.sheikh@example.com | +1-555-0142 | Islamabad
+Address: House 62, Street 14, Islamabad
+
+Summary
+Python Developer with 4.8 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Python Developer - Harbor Systems, Islamabad (Jun 2024 - Present)
+* Delivered projects using Kubernetes, working closely with cross-functional teammates, reducing turnaround time by 28%.
+* Mentored colleagues on RESTful services and contributed to team standards.
+* Delivered projects using Python 3, working closely with cross-functional teammates.
+* Mentored colleagues on AWS and contributed to team standards, reducing turnaround time by 40%.
+Software Engineer - Quanta Networks, London (Dec 2021 - Mar 2024)
+* Applied GitHub to solve recurring problems and documented the approach.
+* Mentored colleagues on Docker and contributed to team standards.
+* Delivered projects using Redis, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Harbor City University (2021)
+
+Skills
+Python 3, RESTful services, k8s, FastAPI

@@ -1,0 +1,21 @@
+Ahmed Tanaka
+ahmed.tanaka@example.com | +1-555-0164 | London
+
+Summary
+SDET with 4.3 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+SDET - Nimbus Systems, Islamabad (Aug 2025 - Present)
+* Mentored colleagues on pytest and contributed to team standards, reducing turnaround time by 27%.
+* Applied Selenium WebDriver to solve recurring problems and documented the approach.
+* Used manual testing to improve turnaround time and reduce rework, reducing turnaround time by 26%.
+QA Engineer - Nimbus Cloud, Lahore (Jul 2022 - Jul 2025)
+* Used automated testing to improve turnaround time and reduce rework.
+* Used Jira to improve turnaround time and reduce rework.
+* Delivered projects using ES6, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Riverbend College of Engineering (2022)
+
+Skills
+automated testing, Selenium, manual testing, Jira, ES6

@@ -1,0 +1,20 @@
+Ivan Lee
+ivan.lee@example.com | +1-555-0142 | Austin
+Address: House 25, Street 18, Austin
+
+Summary
+BI Analyst with 4.8 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+BI Analyst - Orbit Solutions, Austin (Aug 2023 - Present)
+* Mentored colleagues on Python 3 and contributed to team standards.
+* Delivered projects using SQL, working closely with cross-functional teammates.
+BI Analyst - Harbor Labs, Lahore (Dec 2021 - May 2023)
+* Mentored colleagues on dbt and contributed to team standards.
+* Applied dashboarding to solve recurring problems and documented the approach, reducing turnaround time by 59%.
+
+Education
+MS in Data Science, Summit Valley University (2021)
+
+Skills
+Excel, data visualization, Python 3, dbt, Power BI

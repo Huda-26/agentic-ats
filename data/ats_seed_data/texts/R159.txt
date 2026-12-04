@@ -1,0 +1,21 @@
+Sana Tanaka
+sana.tanaka@example.com | +1-555-0135 | Islamabad
+
+Summary
+Junior Site Reliability Engineer with 2.0 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Site Reliability Engineer - Cedar Labs, Karachi (Dec 2024 - Present)
+* Delivered projects using k8s, working closely with cross-functional teammates.
+* Built and maintained solutions with Git for production use, reducing turnaround time by 30%.
+* Used Terraform to improve turnaround time and reduce rework, reducing turnaround time by 35%.
+* Used Python 3 to improve turnaround time and reduce rework.
+* Mentored colleagues on Amazon Web Services and contributed to team standards.
+* Built and maintained solutions with Docker for production use.
+* Mentored colleagues on Ansible and contributed to team standards, reducing turnaround time by 11%.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2024)
+
+Skills
+Ubuntu/RHEL, Docker, Kubernetes, Ansible, Bash, GitHub, Python 3, Microsoft Azure

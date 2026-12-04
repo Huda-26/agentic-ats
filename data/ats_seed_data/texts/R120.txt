@@ -1,0 +1,19 @@
+Ayesha Hussain
+ayesha.hussain96@example.com | +1-555-0199 | Berlin
+
+Summary
+Junior Frontend Developer with 1.7 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Frontend Developer - Skyline Analytics, London (Apr 2025 - Present)
+* Applied GitHub to solve recurring problems and documented the approach, reducing turnaround time by 12%.
+* Delivered projects using responsive page markup and styling, working closely with cross-functional teammates.
+* Built and maintained solutions with Redux for production use.
+* Applied component-based single-page web interfaces to solve recurring problems and documented the approach, reducing turnaround time by 15%.
+* Mentored colleagues on JavaScript and contributed to team standards.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2025)
+
+Skills
+JS, Redux Toolkit, Git, web accessibility

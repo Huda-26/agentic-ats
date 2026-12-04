@@ -1,0 +1,23 @@
+Ayesha Novak
+ayesha.novak@example.com | +1-555-0176 | Toronto
+Address: House 99, Street 28, Toronto
+
+Summary
+Data Analyst with 3.5 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Data Analyst - Ironleaf Works, Faisalabad (Sep 2025 - Present)
+* Used Microsoft Excel to improve turnaround time and reduce rework.
+* Built and maintained solutions with dbt for production use, reducing turnaround time by 58%.
+* Used hypothesis tests and regression analysis to improve turnaround time and reduce rework.
+* Mentored colleagues on R (tidyverse) and contributed to team standards, reducing turnaround time by 31%.
+BI Analyst - Skyline Networks, Rawalpindi (May 2023 - Aug 2025)
+* Built and maintained solutions with data visualization for production use, reducing turnaround time by 58%.
+* Built and maintained solutions with Python for production use, reducing turnaround time by 47%.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 10%.
+
+Education
+BS in Computer Science, Silverline College (2023)
+
+Skills
+SQL, Microsoft Excel, dashboarding, Python, dbt, R (tidyverse), Power BI

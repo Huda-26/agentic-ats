@@ -1,0 +1,21 @@
+Ananya Ibrahim
+ananya.ibrahim68@example.com | +1-555-0111 | Lahore
+
+About me
+Web Developer with 3.6 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+Web Developer - Cedar Digital, Dubai (2025 - Present)
+* Delivered projects using TS, working closely with cross-functional teammates.
+* Used HTML5 and CSS3 to improve turnaround time and reduce rework, reducing turnaround time by 47%.
+* Delivered projects using Tailwind CSS, working closely with cross-functional teammates.
+React Developer - Verdant Analytics, Faisalabad (2023 - 2025)
+* Built and maintained solutions with ES6 for production use.
+* Used Git to improve turnaround time and reduce rework.
+* Built and maintained solutions with interfaces usable with screen readers and keyboards for production use, reducing turnaround time by 41%.
+
+Studies
+BS in Information Technology, Silverline College (2023)
+
+What I know
+JavaScript, HTML/CSS, GitHub, Tailwind

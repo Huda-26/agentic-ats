@@ -1,0 +1,18 @@
+Yuki Nguyen
+yuki.nguyen76@example.com | +1-555-0152 | Dubai
+
+Summary
+Frontend Developer with 3.3 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Frontend Developer - Lumen Digital, Berlin (2025 - Present)
+* Delivered projects using TypeScript, working closely with cross-functional teammates.
+* Built and maintained solutions with JavaScript for production use, reducing turnaround time by 38%.
+UI Engineer - Zenith Systems, Rawalpindi (2023 - 2025)
+* Mentored colleagues on GitHub and contributed to team standards.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2023)
+
+Skills
+ES6, React, HTML5 and CSS3, GitHub, Tailwind, web accessibility, GraphQL

@@ -1,0 +1,23 @@
+Mateo Ahmed
+mateo.ahmed@example.com | +1-555-0127 | Faisalabad
+
+Summary
+Senior Software Engineer with 6.2 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Software Engineer - Verdant Analytics, Rawalpindi (2024 - Present)
+* Applied SQL to solve recurring problems and documented the approach.
+* Applied Spring to solve recurring problems and documented the approach.
+* Used GitHub to improve turnaround time and reduce rework, reducing turnaround time by 28%.
+Software Engineer - Apex Systems, Berlin (2022 - 2024)
+* Mentored colleagues on AWS and contributed to team standards.
+* Used Java 17 to improve turnaround time and reduce rework.
+* Built and maintained solutions with Docker for production use, reducing turnaround time by 31%.
+Backend Engineer - Orbit Labs, Bengaluru (2020 - 2022)
+* Applied HTTP service endpoints consumed by web and mobile clients to solve recurring problems and documented the approach.
+
+Education
+BS in Software Engineering, Riverbend College of Engineering (2019)
+
+Skills
+Java, Spring, SQL, microservices, Docker, Kubernetes, AWS

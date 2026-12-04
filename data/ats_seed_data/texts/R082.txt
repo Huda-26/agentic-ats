@@ -1,0 +1,19 @@
+Clara Silva
+clara.silva@example.com | +1-555-0144 | London
+Address: House 14, Street 17, London
+
+Summary
+Research Engineer with 4.2 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Research Engineer - Nimbus Analytics, Toronto (2025 - Present)
+* Mentored colleagues on Transformers and contributed to team standards.
+* Applied pandas to solve recurring problems and documented the approach, reducing turnaround time by 14%.
+Research Engineer - Verdant Cloud, Lahore (2022 - 2025)
+* Built and maintained solutions with PyTorch for production use.
+
+Education
+BS in Computer Science, Alder Hill University (2021)
+
+Skills
+Python 3, ML, pandas/NumPy, Transformers

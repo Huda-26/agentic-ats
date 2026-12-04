@@ -1,0 +1,22 @@
+Tariq Rossi
+tariq.rossi@example.com | +1-555-0111 | Berlin
+Address: House 17, Street 26, Berlin
+
+Summary
+BI Analyst with 3.8 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+BI Analyst - Cedar Networks, Berlin (Jun 2024 - Present)
+* Applied pandas/NumPy to solve recurring problems and documented the approach.
+* Delivered projects using Tableau, working closely with cross-functional teammates.
+* Built and maintained solutions with statistics for production use, reducing turnaround time by 30%.
+BI Analyst - Vertex Networks, Karachi (Jan 2023 - May 2024)
+* Delivered projects using SQL, working closely with cross-functional teammates, reducing turnaround time by 17%.
+* Used dashboarding to improve turnaround time and reduce rework, reducing turnaround time by 23%.
+* Mentored colleagues on PowerBI and contributed to team standards, reducing turnaround time by 45%.
+
+Education
+BS in Statistics, Alder Hill University (2022)
+
+Skills
+Microsoft Excel, data visualization, Python 3, dbt

@@ -1,0 +1,23 @@
+Ivan Sheikh
+ivan.sheikh12@example.com | +1-555-0115 | Rawalpindi
+
+Summary
+SDET with 5.4 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+SDET - Pioneer Analytics, Singapore (2024 - Present)
+* Used SQL to improve turnaround time and reduce rework.
+* Mentored colleagues on Selenium WebDriver and contributed to team standards, reducing turnaround time by 60%.
+* Built and maintained solutions with automated testing for production use.
+* Applied Cypress to solve recurring problems and documented the approach.
+Test Engineer - Verdant Labs, Toronto (2021 - 2024)
+* Mentored colleagues on Postman and contributed to team standards.
+* Applied Jira to solve recurring problems and documented the approach.
+* Built and maintained solutions with pytest for production use.
+* Applied Python to solve recurring problems and documented the approach.
+
+Education
+BS in Computer Science, Riverbend College of Engineering (2021)
+
+Skills
+Selenium WebDriver, Jira, Python 3, pytest, Postman, SQL, Cypress

@@ -1,0 +1,23 @@
+Fatima Okafor
+fatima.okafor@example.com | +1-555-0162 | Dubai
+
+Profile
+Senior Backend Engineer with 6.9 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Career history
+Senior Backend Engineer - Cobalt Analytics, Karachi (2024 - Present)
+* Applied microservices to solve recurring problems and documented the approach.
+* Delivered projects using containerised services and images, working closely with cross-functional teammates.
+* Applied Java 17 to solve recurring problems and documented the approach, reducing turnaround time by 40%.
+Software Engineer - Harbor Digital, Islamabad (2021 - 2024)
+* Mentored colleagues on AWS and contributed to team standards.
+* Built and maintained solutions with Maven for production use.
+* Applied Git to solve recurring problems and documented the approach, reducing turnaround time by 37%.
+Software Engineer - Orbit Solutions, Toronto (2019 - 2021)
+* Built and maintained solutions with SQL for production use.
+
+Academic background
+BS in Software Engineering, Silverline College (2018)
+
+Technical toolbox
+Java, Spring Boot, SQL, REST APIs, microservice architecture, Maven, Kafka, GitHub, AWS

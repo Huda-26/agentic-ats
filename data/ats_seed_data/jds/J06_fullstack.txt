@@ -1,0 +1,16 @@
+Full Stack Developer - Zenith Labs (Remote)
+
+Zenith Labs is looking for a Full Stack Developer to build features across our web product.
+
+Responsibilities
+- Ship features from database schema to React user interface.
+- Design and consume HTTP APIs.
+- Keep code quality high through reviews and tests.
+
+Requirements
+- 3+ years of experience building web applications.
+- JavaScript or TypeScript with React on the front end.
+- Back-end experience in Node.js or Python, with SQL databases and REST APIs.
+
+Nice to have
+- Docker, cloud deployment, GraphQL, document databases.

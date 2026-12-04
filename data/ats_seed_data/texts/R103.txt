@@ -1,0 +1,22 @@
+Ananya Hussain
+ananya.hussain79@example.com | +1-555-0102 | Dubai
+Address: House 74, Street 20, Dubai
+
+Summary
+Junior SDET with 1.4 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior SDET - Quanta Group, Rawalpindi (2025 - Present)
+* Mentored colleagues on REST APIs and contributed to team standards, reducing turnaround time by 10%.
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Applied pytest to solve recurring problems and documented the approach, reducing turnaround time by 30%.
+* Delivered projects using Jira, working closely with cross-functional teammates, reducing turnaround time by 51%.
+* Used manual testing to improve turnaround time and reduce rework, reducing turnaround time by 40%.
+* Built and maintained solutions with Postman for production use, reducing turnaround time by 19%.
+* Mentored colleagues on automated testing and contributed to team standards.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2025)
+
+Skills
+automated testing, exploratory testing, Jira, pytest, Postman, REST, SQL

@@ -1,0 +1,21 @@
+Hannah Sheikh
+hannah.sheikh@example.com | +1-555-0195 | London
+Address: House 45, Street 13, London
+
+Summary
+Backend Engineer with 5.1 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Backend Engineer - Skyline Systems, Bengaluru (2023 - Present)
+* Used Java 17 to improve turnaround time and reduce rework, reducing turnaround time by 17%.
+* Mentored colleagues on Spring Boot and contributed to team standards.
+* Applied GitHub to solve recurring problems and documented the approach.
+Software Engineer - Nimbus Labs, Singapore (2021 - 2023)
+* Used SQL to improve turnaround time and reduce rework.
+* Applied independently deployable services with clear boundaries to solve recurring problems and documented the approach, reducing turnaround time by 50%.
+
+Education
+MS in Computer Science, Silverline College (2021)
+
+Skills
+Java 17, Spring Boot, RESTful services, Git, AWS

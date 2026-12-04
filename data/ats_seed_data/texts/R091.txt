@@ -1,0 +1,22 @@
+Mateo Chen
+mateo.chen@example.com | +1-555-0116 | Toronto
+
+Summary
+API Developer with 5.1 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Skyline Works, Rawalpindi (2024 - Present)
+* Used SQL to improve turnaround time and reduce rework.
+* Mentored colleagues on Django REST Framework and contributed to team standards.
+* Mentored colleagues on AWS and contributed to team standards.
+* Applied REST to solve recurring problems and documented the approach.
+Python Developer - Nimbus Systems, Toronto (2021 - 2023)
+* Built and maintained solutions with Celery for production use.
+* Delivered projects using Flask, working closely with cross-functional teammates.
+* Built and maintained solutions with Python for production use.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2021)
+
+Skills
+Python 3, SQL, Amazon Web Services, k8s, Celery, Django REST Framework, Flask

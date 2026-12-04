@@ -1,0 +1,22 @@
+Mei Tanaka
+mei.tanaka46@example.com | +1-555-0179 | Faisalabad
+
+Summary
+Senior Backend Engineer with 9.3 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Backend Engineer - Vertex Cloud, Faisalabad (2023 - Present)
+* Built and maintained solutions with GitHub for production use.
+* Built and maintained solutions with Maven for production use.
+Java Developer - Ironleaf Works, Berlin (2019 - 2023)
+* Applied Spring Boot to solve recurring problems and documented the approach.
+* Used Java to improve turnaround time and reduce rework, reducing turnaround time by 18%.
+Backend Engineer - Pioneer Technologies, Austin (2017 - 2019)
+* Delivered projects using SQL, working closely with cross-functional teammates.
+* Built and maintained solutions with microservices for production use.
+
+Education
+BS in Information Technology, Alder Hill University (2017)
+
+Skills
+Java 17, Spring Boot, microservices, Maven, Git

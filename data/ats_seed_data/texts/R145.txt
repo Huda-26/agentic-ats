@@ -1,0 +1,20 @@
+Mariam Kumar
+mariam.kumar39@example.com | +1-555-0188 | Islamabad
+
+Summary
+BI Analyst with 4.4 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+BI Analyst - Orbit Analytics, Singapore (Dec 2023 - Present)
+* Built and maintained solutions with SQL for production use.
+* Built and maintained solutions with Tableau for production use, reducing turnaround time by 34%.
+* Used interactive dashboards for business stakeholders to improve turnaround time and reduce rework.
+Data Analyst - Cobalt Systems, Bengaluru (Jun 2022 - Nov 2023)
+* Delivered projects using Excel, working closely with cross-functional teammates, reducing turnaround time by 21%.
+* Applied hypothesis tests and regression analysis to solve recurring problems and documented the approach.
+
+Education
+MS in Data Science, Riverbend College of Engineering (2022)
+
+Skills
+SQL, Microsoft Excel, Tableau

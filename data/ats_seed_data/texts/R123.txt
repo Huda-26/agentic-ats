@@ -1,0 +1,21 @@
+Sarah Silva
+sarah.silva@example.com | +1-555-0138 | London
+
+Summary
+Senior Java Developer with 7.6 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Java Developer - Skyline Cloud, Rawalpindi (2024 - Present)
+* Applied Java to solve recurring problems and documented the approach, reducing turnaround time by 56%.
+* Used AWS to improve turnaround time and reduce rework.
+Backend Engineer - Orbit Solutions, Bengaluru (2022 - 2023)
+* Used relational databases, including schema design and query tuning to improve turnaround time and reduce rework.
+* Delivered projects using Maven, working closely with cross-functional teammates.
+Software Engineer - Cobalt Networks, Bengaluru (2019 - 2021)
+* Delivered projects using Spring, working closely with cross-functional teammates.
+
+Education
+BS in Information Technology, Summit Valley University (2018)
+
+Skills
+Java 17, Spring, Docker, Maven, AWS

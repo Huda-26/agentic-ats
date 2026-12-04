@@ -1,0 +1,23 @@
+Mei Meyer
+mei.meyer@example.com | +1-555-0114 | Rawalpindi
+Address: House 86, Street 10, Rawalpindi
+
+Summary
+Full Stack Developer with 4.5 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Full Stack Developer - Ironleaf Cloud, Dubai (Oct 2024 - Present)
+* Delivered projects using HTML5 and CSS3, working closely with cross-functional teammates.
+* Applied Docker to solve recurring problems and documented the approach.
+* Delivered projects using NodeJS, working closely with cross-functional teammates.
+* Built and maintained solutions with JavaScript for production use, reducing turnaround time by 36%.
+Web Application Developer - Pioneer Networks, Faisalabad (Apr 2022 - Aug 2024)
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates.
+* Mentored colleagues on Python and contributed to team standards.
+* Built and maintained solutions with GitHub for production use.
+
+Education
+BS in Software Engineering, Crescent Institute of Sciences (2021)
+
+Skills
+ES6, Express, HTML/CSS, Python, Docker, GitHub

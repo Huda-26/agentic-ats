@@ -1,0 +1,21 @@
+Ananya Malik
+ananya.malik51@example.com | +1-555-0176 | Islamabad
+Address: House 31, Street 26, Islamabad
+
+Summary
+Senior Data Analyst with 6.2 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Data Analyst - Cobalt Cloud, Toronto (2024 - Present)
+* Mentored colleagues on Excel and contributed to team standards, reducing turnaround time by 18%.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 29%.
+Reporting Analyst - Cedar Group, Dubai (2022 - 2024)
+* Mentored colleagues on Tableau and contributed to team standards, reducing turnaround time by 44%.
+BI Analyst - Vertex Networks, Bengaluru (2020 - 2021)
+* Contributed to team deliverables and release cycles.
+
+Education
+BS in Data Science, Harbor City University (2020)
+
+Skills
+Microsoft Excel, Tableau

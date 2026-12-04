@@ -1,0 +1,22 @@
+Priya Kumar
+priya.kumar@example.com | +1-555-0139 | Toronto
+
+About me
+Senior Software Engineer with 6.9 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+Senior Software Engineer - Bright Systems, Rawalpindi (Jun 2025 - Present)
+* Applied GitHub to solve recurring problems and documented the approach, reducing turnaround time by 18%.
+* Built and maintained solutions with Java 17 for production use, reducing turnaround time by 34%.
+Backend Engineer - Apex Solutions, Berlin (Nov 2022 - Apr 2025)
+* Mentored colleagues on Spring and contributed to team standards.
+* Built and maintained solutions with microservice architecture for production use.
+Backend Engineer - Apex Cloud, London (Aug 2019 - Aug 2022)
+* Built and maintained solutions with k8s for production use.
+* Mentored colleagues on Kafka and contributed to team standards.
+
+Studies
+MS in Computer Science, Summit Valley University (2019)
+
+What I know
+Spring, SQL, REST APIs, microservices, Apache Kafka

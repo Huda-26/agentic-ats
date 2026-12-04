@@ -1,0 +1,23 @@
+Amina Hussain
+amina.hussain22@example.com | +1-555-0151 | Karachi
+Address: House 63, Street 29, Karachi
+
+Summary
+Site Reliability Engineer with 4.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Site Reliability Engineer - Skyline Group, Faisalabad (Feb 2025 - Present)
+* Built and maintained solutions with GitHub for production use, reducing turnaround time by 38%.
+* Applied GCP to solve recurring problems and documented the approach.
+* Used Docker to improve turnaround time and reduce rework.
+* Delivered projects using Kubernetes, working closely with cross-functional teammates.
+Cloud Engineer - Cedar Technologies, Rawalpindi (Nov 2021 - Nov 2024)
+* Built and maintained solutions with Bash for production use.
+* Applied Linux to solve recurring problems and documented the approach, reducing turnaround time by 53%.
+* Delivered projects using Terraform, working closely with cross-functional teammates.
+
+Education
+BS in Software Engineering, Eastgate Polytechnic (2021)
+
+Skills
+Ubuntu/RHEL, Docker, k8s, GitHub Actions, Terraform, Bash, Google Cloud

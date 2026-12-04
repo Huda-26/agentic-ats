@@ -1,0 +1,22 @@
+Hamza Ali
+hamza.ali@example.com | +1-555-0141 | Karachi
+
+About me
+React Developer with 5.4 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+React Developer - Orbit Technologies, Dubai (2024 - Present)
+* Applied ReactJS to solve recurring problems and documented the approach.
+* Delivered projects using TS, working closely with cross-functional teammates.
+* Built and maintained solutions with NextJS for production use, reducing turnaround time by 18%.
+* Built and maintained solutions with JavaScript for production use.
+React Developer - Vertex Digital, Austin (2021 - 2024)
+* Delivered projects using HTML/CSS, working closely with cross-functional teammates.
+* Used Git to improve turnaround time and reduce rework, reducing turnaround time by 28%.
+* Applied Tailwind to solve recurring problems and documented the approach, reducing turnaround time by 29%.
+
+Studies
+MS in Computer Science, Westbrook University (2020)
+
+What I know
+ES6, ReactJS, TS, NextJS, GitHub, Tailwind

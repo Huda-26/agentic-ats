@@ -1,0 +1,21 @@
+Arjun Chen
+arjun.chen89@example.com | +1-555-0192 | Islamabad
+
+Summary
+Senior DevOps Engineer with 8.8 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior DevOps Engineer - Cobalt Works, Austin (Mar 2024 - Present)
+* Delivered projects using Terraform, working closely with cross-functional teammates, reducing turnaround time by 18%.
+* Used Git to improve turnaround time and reduce rework.
+Site Reliability Engineer - Zenith Solutions, Singapore (Mar 2022 - Jan 2024)
+* Delivered projects using shell scripting, working closely with cross-functional teammates, reducing turnaround time by 26%.
+* Delivered projects using k8s, working closely with cross-functional teammates.
+DevOps Engineer - Nimbus Solutions, Singapore (Nov 2017 - Feb 2022)
+* Delivered projects using Azure, working closely with cross-functional teammates.
+
+Education
+BS in Software Engineering, Westbrook University (2016)
+
+Skills
+Ubuntu/RHEL, Docker, Kubernetes, GitHub Actions, Terraform, shell scripting, Git, Python, Microsoft Azure

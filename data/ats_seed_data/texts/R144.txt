@@ -1,0 +1,21 @@
+Ayesha Nguyen
+ayesha.nguyen2@example.com | +1-555-0134 | Berlin
+Address: House 63, Street 18, Berlin
+
+Summary
+API Developer with 4.1 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Zenith Technologies, Dubai (Jun 2025 - Present)
+* Applied REST APIs to solve recurring problems and documented the approach.
+* Built and maintained solutions with SQL for production use.
+* Mentored colleagues on GitHub and contributed to team standards.
+Software Engineer - Vertex Works, Lahore (Aug 2022 - Mar 2025)
+* Mentored colleagues on k8s and contributed to team standards, reducing turnaround time by 58%.
+* Applied Flask to solve recurring problems and documented the approach, reducing turnaround time by 52%.
+
+Education
+MS in Computer Science, Crescent Institute of Sciences (2021)
+
+Skills
+Python 3, REST APIs, Docker, Git, Kubernetes, Flask

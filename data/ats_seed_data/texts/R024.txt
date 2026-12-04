@@ -1,0 +1,17 @@
+Ahmed Ibrahim
+ahmed.ibrahim@example.com | +1-555-0159 | Austin
+
+Summary
+Highly motivated fresh graduate eager to learn. Quick learner and team player.
+
+Experience
+Intern - Harbor Group, Lahore (2026 - Present)
+* Assisted the team with day-to-day tasks and documentation.
+* Attended training sessions and supported senior colleagues.
+* Helped prepare weekly status updates.
+
+Education
+MBA, Eastgate Polytechnic (2026)
+
+Skills
+Linux, ES6, Python, PyTorch, Java, TS, Microsoft Excel, Kubernetes, Docker, Postgres, Django, CI/CD, GitHub, Express, machine learning, pandas, SQL, Amazon Web Services, FastAPI, Terraform, RESTful services, HTML5 and CSS3, Tableau, NLP, PowerBI, dashboarding

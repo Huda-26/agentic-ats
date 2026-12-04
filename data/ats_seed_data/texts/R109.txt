@@ -1,0 +1,21 @@
+Noor Kumar
+noor.kumar@example.com | +1-555-0191 | Singapore
+
+Summary
+Senior Business Analyst with 7.0 years of experience in business reporting and analytics. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Business Analyst - Bright Networks, Faisalabad (Sep 2025 - Present)
+* Mentored colleagues on pandas/NumPy and contributed to team standards.
+* Used R to improve turnaround time and reduce rework.
+BI Analyst - Orbit Labs, Bengaluru (Nov 2022 - Jun 2025)
+* Used SQL to improve turnaround time and reduce rework.
+* Delivered projects using interactive dashboards for business stakeholders, working closely with cross-functional teammates, reducing turnaround time by 16%.
+Business Analyst - Ironleaf Systems, Islamabad (Jul 2019 - Sep 2022)
+* Delivered projects using Microsoft Excel, working closely with cross-functional teammates, reducing turnaround time by 56%.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2019)
+
+Skills
+SQL, Excel, pandas/NumPy, R, PowerBI

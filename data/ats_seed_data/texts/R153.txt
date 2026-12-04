@@ -1,0 +1,20 @@
+Usman Nguyen
+usman.nguyen@example.com | +1-555-0172 | Rawalpindi
+Date of birth: 25 July 1998
+
+Summary
+Frontend Developer with 4.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Frontend Developer - Quanta Systems, Dubai (2024 - Present)
+* Delivered projects using component-based single-page web interfaces, working closely with cross-functional teammates, reducing turnaround time by 47%.
+* Mentored colleagues on Redux Toolkit and contributed to team standards.
+UI Engineer - Skyline Digital, Berlin (2022 - 2024)
+* Applied HTML/CSS to solve recurring problems and documented the approach.
+* Applied ES6 to solve recurring problems and documented the approach.
+
+Education
+BS in Information Technology, Lakeshore University (2022)
+
+Skills
+ES6, TypeScript, Redux, GitHub

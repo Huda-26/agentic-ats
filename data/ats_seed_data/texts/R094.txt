@@ -1,0 +1,23 @@
+Laila Okafor
+laila.okafor6@example.com | +1-555-0177 | London
+
+Summary
+Python Developer with 4.2 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Python Developer - Pioneer Digital, Lahore (Feb 2025 - Present)
+* Applied Django to solve recurring problems and documented the approach.
+* Built and maintained solutions with RESTful services for production use.
+* Used Python 3 to improve turnaround time and reduce rework.
+* Used Kubernetes to improve turnaround time and reduce rework, reducing turnaround time by 16%.
+Python Developer - Bright Networks, Rawalpindi (Sep 2022 - Jan 2025)
+* Mentored colleagues on CI/CD and contributed to team standards.
+* Delivered projects using relational databases, including schema design and query tuning, working closely with cross-functional teammates, reducing turnaround time by 30%.
+* Delivered projects using Git, working closely with cross-functional teammates.
+* Applied SQL to solve recurring problems and documented the approach, reducing turnaround time by 24%.
+
+Education
+BS in Software Engineering, Meridian Institute of Computing (2022)
+
+Skills
+Python, REST APIs, Django REST Framework

@@ -1,0 +1,22 @@
+Marco Tanaka
+marco.tanaka43@example.com | +1-555-0143 | Singapore
+Date of birth: 17 November 1998
+
+Summary
+Senior SDET with 7.1 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior SDET - Lumen Networks, London (Jan 2024 - Present)
+* Used RESTful services to improve turnaround time and reduce rework.
+* Built and maintained solutions with Postman for production use.
+SDET - Lumen Labs, Austin (Jun 2021 - Nov 2023)
+* Used Jira to improve turnaround time and reduce rework.
+* Applied Selenium WebDriver to solve recurring problems and documented the approach.
+SDET - Vertex Technologies, Islamabad (Jul 2019 - Apr 2021)
+* Contributed to team deliverables and release cycles.
+
+Education
+MS in Computer Science, Crescent Institute of Sciences (2019)
+
+Skills
+Selenium, REST

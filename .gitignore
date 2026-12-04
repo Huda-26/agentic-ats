@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+*.tsbuildinfo
+
+# Local DB, uploads, indexes, caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/data/
+models_cache/
+.hf_cache/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Keep original raw archives ignored if desired, or track code only
+*.zip

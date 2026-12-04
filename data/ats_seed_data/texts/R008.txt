@@ -1,0 +1,20 @@
+Lucas Meyer
+lucas.meyer@example.com | +1-555-0196 | Karachi
+
+Summary
+Software Engineer with 4.8 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Software Engineer - Pioneer Group, Lahore (2025 - Present)
+* Used Spring Boot to improve turnaround time and reduce rework.
+* Used Git to improve turnaround time and reduce rework.
+* Delivered projects using Maven, working closely with cross-functional teammates.
+Java Developer - Vertex Analytics, Islamabad (2022 - 2025)
+* Built and maintained solutions with Java 17 for production use.
+* Used microservice architecture to improve turnaround time and reduce rework.
+
+Education
+BS in Computer Science, Harbor City University (2022)
+
+Skills
+Java, Spring Boot, microservices, Maven, GitHub

@@ -1,0 +1,23 @@
+Adnan Rossi
+adnan.rossi53@example.com | +1-555-0167 | Faisalabad
+
+Summary
+DevOps Engineer with 5.3 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+DevOps Engineer - Bright Systems, Bengaluru (2024 - Present)
+* Built and maintained solutions with containerised services and images for production use.
+* Built and maintained solutions with automated build, test and release pipelines for production use, reducing turnaround time by 31%.
+* Used Python 3 to improve turnaround time and reduce rework, reducing turnaround time by 47%.
+* Applied GitHub to solve recurring problems and documented the approach.
+DevOps Engineer - Pioneer Group, London (2021 - 2024)
+* Used Grafana to improve turnaround time and reduce rework, reducing turnaround time by 51%.
+* Mentored colleagues on Microsoft Azure and contributed to team standards.
+* Applied Linux to solve recurring problems and documented the approach, reducing turnaround time by 47%.
+* Applied k8s to solve recurring problems and documented the approach, reducing turnaround time by 30%.
+
+Education
+BS in Computer Science, Summit Valley University (2021)
+
+Skills
+Prometheus

@@ -1,0 +1,15 @@
+Frontend Developer (React) - Orbit Commerce (Islamabad (onsite))
+
+Orbit Commerce needs a Frontend Developer to craft the storefront and merchant dashboard.
+
+You will
+- Build responsive, accessible interfaces with React.
+- Turn designs into reusable components and keep them tested.
+- Collaborate with backend engineers on API contracts.
+
+Requirements
+- 2+ years building production web interfaces with JavaScript or TypeScript.
+- Strong React skills and a solid grasp of HTML and CSS.
+
+Nice to have
+- Next.js, state management (Redux), unit testing (Jest), Tailwind, accessibility practice.

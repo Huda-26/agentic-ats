@@ -1,0 +1,20 @@
+Maria Schmidt
+maria.schmidt38@example.com | +1-555-0163 | Rawalpindi
+
+Summary
+Junior Web Developer with 1.0 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Web Developer - Cedar Analytics, Faisalabad (2025 - Present)
+* Mentored colleagues on web accessibility and contributed to team standards, reducing turnaround time by 10%.
+* Delivered projects using HTML/CSS, working closely with cross-functional teammates.
+* Mentored colleagues on Git and contributed to team standards.
+* Used ES6 to improve turnaround time and reduce rework.
+* Delivered projects using TypeScript, working closely with cross-functional teammates.
+* Delivered projects using Tailwind CSS, working closely with cross-functional teammates.
+
+Education
+BS in Computer Science, Eastgate Polytechnic (2024)
+
+Skills
+ReactJS, HTML/CSS, TypeScript, GitHub

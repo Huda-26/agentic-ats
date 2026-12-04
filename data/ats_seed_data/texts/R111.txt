@@ -1,0 +1,20 @@
+Samuel Ali
+samuel.ali54@example.com | +1-555-0142 | Toronto
+Date of birth: 15 May 2004
+
+Summary
+Junior UI Engineer with 0.7 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior UI Engineer - Ironleaf Solutions, Austin (Apr 2026 - Present)
+* Mentored colleagues on Apollo and contributed to team standards, reducing turnaround time by 20%.
+* Applied TypeScript to solve recurring problems and documented the approach.
+* Mentored colleagues on NextJS and contributed to team standards.
+* Built and maintained solutions with React.js for production use.
+* Built and maintained solutions with Jest and Testing Library for production use.
+
+Education
+BS in Software Engineering, Harbor City University (2026)
+
+Skills
+JS, ReactJS, HTML/CSS, Next.js, Jest, GraphQL

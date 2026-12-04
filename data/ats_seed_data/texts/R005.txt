@@ -1,0 +1,22 @@
+Arjun Novak
+arjun.novak56@example.com | +1-555-0141 | Singapore
+
+Summary
+Web Application Developer with 3.8 years of experience in end-to-end web application development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Web Application Developer - Skyline Solutions, Austin (Jan 2025 - Present)
+* Applied HTML/CSS to solve recurring problems and documented the approach, reducing turnaround time by 54%.
+* Mentored colleagues on Python and contributed to team standards, reducing turnaround time by 51%.
+* Used GitHub to improve turnaround time and reduce rework.
+* Mentored colleagues on REST APIs and contributed to team standards.
+Full Stack Developer - Quanta Technologies, Berlin (Dec 2022 - Nov 2024)
+* Built and maintained solutions with JS for production use, reducing turnaround time by 59%.
+* Built and maintained solutions with SQL for production use.
+* Built and maintained solutions with Apollo for production use, reducing turnaround time by 12%.
+
+Education
+BS in Software Engineering, Summit Valley University (2022)
+
+Skills
+JS, React.js, SQL, HTML5 and CSS3, Python 3, Git, Apollo

@@ -1,0 +1,26 @@
+version: "scoring-v1.0.0"
+description: "Decomposed fixed-weight candidate scoring configuration with must-have gate and anti-gaming penalties."
+weights:
+  must_have_coverage: 0.40
+  experience_fit: 0.20
+  semantic_relevance: 0.20
+  evidence_strength: 0.12
+  nice_to_have_coverage: 0.08
+penalties:
+  stuffing_penalty_max: 0.25
+  injection_flag_penalty: 0.15
+must_have_gate:
+  cap_if_missing_must_have: 0.59
+  min_must_have_ratio_for_tier1: 1.0
+retrieval:
+  rrf_k: 60
+  bm25_top_k: 80
+  dense_top_k: 80
+  rerank_top_k: 50
+  embedding_model: "BAAI/bge-small-en-v1.5"
+  reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  fallback_embedding_model: "tfidf-svd-256-local"
+  fallback_reranker_model: "deterministic-feature-reranker-v1"
+stuffing_thresholds:
+  max_listed_skills_without_evidence: 12
+  min_evidence_ratio: 0.25

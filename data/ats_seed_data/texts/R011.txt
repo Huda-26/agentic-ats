@@ -1,0 +1,20 @@
+Arjun Nguyen
+arjun.nguyen65@example.com | +1-555-0114 | Karachi
+
+Summary
+Junior DevOps Engineer with 1.7 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior DevOps Engineer - Harbor Digital, Singapore (2025 - Present)
+* Mentored colleagues on shell scripting and contributed to team standards, reducing turnaround time by 42%.
+* Applied Ubuntu/RHEL to solve recurring problems and documented the approach, reducing turnaround time by 16%.
+* Mentored colleagues on Ansible and contributed to team standards.
+* Mentored colleagues on Helm and contributed to team standards.
+* Used GitHub Actions to improve turnaround time and reduce rework, reducing turnaround time by 45%.
+* Applied Docker to solve recurring problems and documented the approach, reducing turnaround time by 31%.
+
+Education
+BS in Computer Science, Meridian Institute of Computing (2024)
+
+Skills
+Linux, Docker, Kubernetes, CI/CD, Ansible, Helm, Microsoft Azure

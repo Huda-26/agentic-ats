@@ -1,0 +1,19 @@
+Samuel Raza
+samuel.raza@example.com | +1-555-0145 | Rawalpindi
+Address: House 1, Street 17, Rawalpindi
+
+Summary
+Junior Cloud Engineer with 0.9 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Cloud Engineer - Apex Group, Faisalabad (Jan 2026 - Present)
+* Mentored colleagues on k8s and contributed to team standards.
+* Mentored colleagues on Ansible and contributed to team standards.
+* Used Azure to improve turnaround time and reduce rework.
+* Mentored colleagues on Docker and contributed to team standards.
+
+Education
+MS in Computer Science, Westbrook University (2026)
+
+Skills
+Linux, k8s, GitHub Actions, Terraform, Ansible, Git, Amazon Web Services

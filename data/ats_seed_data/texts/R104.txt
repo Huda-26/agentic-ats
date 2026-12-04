@@ -1,0 +1,25 @@
+Kenji Tanaka
+kenji.tanaka@example.com | +1-555-0157 | Toronto
+Address: House 62, Street 4, Toronto
+
+Summary
+API Developer with 4.3 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+API Developer - Skyline Networks, Rawalpindi (2023 - Present)
+* Delivered projects using Redis, working closely with cross-functional teammates.
+* Used Kubernetes to improve turnaround time and reduce rework.
+* Delivered projects using Flask, working closely with cross-functional teammates.
+* Used HTTP service endpoints consumed by web and mobile clients to improve turnaround time and reduce rework, reducing turnaround time by 16%.
+* Built and maintained solutions with SQL for production use.
+Software Engineer - Cedar Technologies, Singapore (2022 - 2023)
+* Mentored colleagues on FastAPI and contributed to team standards.
+* Mentored colleagues on Git and contributed to team standards.
+* Mentored colleagues on Mongo and contributed to team standards.
+* Mentored colleagues on Jenkins and contributed to team standards, reducing turnaround time by 59%.
+
+Education
+BS in Software Engineering, Alder Hill University (2021)
+
+Skills
+Python, GitHub, Redis, Jenkins, k8s, MongoDB, Flask, FastAPI

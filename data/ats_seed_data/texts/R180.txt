@@ -1,0 +1,24 @@
+Fatima Kumar
+fatima.kumar@example.com | +1-555-0127 | Islamabad
+Date of birth: 18 September 2001
+Address: House 93, Street 19, Islamabad
+
+Summary
+Data Scientist with 4.2 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Data Scientist - Verdant Digital, Toronto (2024 - Present)
+* Used ML to improve turnaround time and reduce rework.
+* Built and maintained solutions with NLP for production use, reducing turnaround time by 15%.
+* Mentored colleagues on SQL and contributed to team standards, reducing turnaround time by 57%.
+* Used transformer models to improve turnaround time and reduce rework.
+Research Engineer - Bright Solutions, Faisalabad (2022 - 2024)
+* Delivered projects using PyTorch, working closely with cross-functional teammates, reducing turnaround time by 47%.
+* Built and maintained solutions with Python 3 for production use.
+* Delivered projects using HF Hub, working closely with cross-functional teammates.
+
+Education
+BS in Data Science, Northfield Institute of Technology (2022)
+
+Skills
+Python, ML, NLP, pandas/NumPy, SQL, Hugging Face

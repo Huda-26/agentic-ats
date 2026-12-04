@@ -1,0 +1,26 @@
+Wei Ali
+wei.ali29@example.com | +1-555-0177 | Toronto
+Address: House 52, Street 2, Toronto
+
+About me
+Site Reliability Engineer with 5.2 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Where I've worked
+Site Reliability Engineer - Harbor Analytics, Toronto (Jan 2024 - Present)
+* Used Docker to improve turnaround time and reduce rework.
+* Built and maintained solutions with Prometheus for production use.
+* Delivered projects using Git, working closely with cross-functional teammates.
+* Applied Kubernetes to solve recurring problems and documented the approach, reducing turnaround time by 31%.
+* Built and maintained solutions with Bash for production use.
+Site Reliability Engineer - Lumen Works, London (Sep 2021 - Jan 2024)
+* Used Azure to improve turnaround time and reduce rework.
+* Used Python to improve turnaround time and reduce rework.
+* Delivered projects using Terraform, working closely with cross-functional teammates.
+* Mentored colleagues on Google Cloud and contributed to team standards, reducing turnaround time by 21%.
+* Used Ubuntu/RHEL to improve turnaround time and reduce rework, reducing turnaround time by 25%.
+
+Studies
+BS in Information Technology, Meridian Institute of Computing (2020)
+
+What I know
+Ubuntu/RHEL, Docker, CI/CD, Terraform, Grafana, Bash, GitHub, Python, Microsoft Azure, GCP

@@ -1,0 +1,20 @@
+Ayesha Patel
+ayesha.patel@example.com | +1-555-0125 | Lahore
+
+Summary
+Junior Site Reliability Engineer with 2.0 years of experience in infrastructure and release engineering. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior Site Reliability Engineer - Pioneer Systems, Karachi (Dec 2024 - Present)
+* Applied Linux to solve recurring problems and documented the approach, reducing turnaround time by 16%.
+* Mentored colleagues on AWS and contributed to team standards.
+* Delivered projects using Docker, working closely with cross-functional teammates.
+* Applied Ansible to solve recurring problems and documented the approach.
+* Built and maintained solutions with container orchestration clusters in production for production use.
+* Applied Bash to solve recurring problems and documented the approach.
+
+Education
+BE in Electrical Engineering, Crescent Institute of Sciences (2024)
+
+Skills
+Linux, Docker, GitHub Actions, Ansible, Prometheus, GitHub, Helm, AWS

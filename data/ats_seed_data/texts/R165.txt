@@ -1,0 +1,21 @@
+Yuki Kumar
+yuki.kumar@example.com | +1-555-0185 | Berlin
+
+Summary
+Java Developer with 3.5 years of experience in enterprise server-side development. Comfortable working in small teams and shipping steadily.
+
+Experience
+Java Developer - Lumen Digital, Singapore (Feb 2025 - Present)
+* Applied Spring Boot to solve recurring problems and documented the approach.
+* Used Java 17 to improve turnaround time and reduce rework.
+* Mentored colleagues on Maven and contributed to team standards, reducing turnaround time by 31%.
+Backend Engineer - Nimbus Analytics, Singapore (Jun 2023 - Feb 2025)
+* Built and maintained solutions with Apache Kafka for production use.
+* Built and maintained solutions with GitHub for production use, reducing turnaround time by 36%.
+* Built and maintained solutions with HTTP service endpoints consumed by web and mobile clients for production use, reducing turnaround time by 11%.
+
+Education
+BS in Computer Science, Crescent Institute of Sciences (2022)
+
+Skills
+Java, Spring, microservice architecture, Maven, Kafka, GitHub

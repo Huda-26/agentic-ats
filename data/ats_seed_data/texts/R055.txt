@@ -1,0 +1,26 @@
+Hamza Kumar
+hamza.kumar93@example.com | +1-555-0121 | Singapore
+Address: House 6, Street 4, Singapore
+
+Summary
+Senior Data Scientist with 8.0 years of experience in applied data work. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior Data Scientist - Skyline Group, Rawalpindi (May 2023 - Present)
+* Applied machine learning to solve recurring problems and documented the approach.
+* Built and maintained solutions with scikit-learn for production use.
+* Built and maintained solutions with natural language processing for production use, reducing turnaround time by 46%.
+ML Engineer - Orbit Solutions, Islamabad (Jan 2021 - Apr 2023)
+* Mentored colleagues on PyTorch and contributed to team standards, reducing turnaround time by 20%.
+* Applied Python 3 to solve recurring problems and documented the approach.
+* Delivered projects using Git, working closely with cross-functional teammates, reducing turnaround time by 56%.
+ML Engineer - Quanta Cloud, London (Nov 2018 - Jan 2021)
+* Delivered projects using SQL, working closely with cross-functional teammates, reducing turnaround time by 31%.
+* Delivered projects using pandas/NumPy, working closely with cross-functional teammates.
+* Mentored colleagues on Transformers and contributed to team standards, reducing turnaround time by 14%.
+
+Education
+MS in Data Science, Alder Hill University (2018)
+
+Skills
+machine learning, NLP, pandas, sklearn, PyTorch, SQL, transformer models, GitHub

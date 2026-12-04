@@ -1,0 +1,23 @@
+Mei Silva
+mei.silva99@example.com | +1-555-0140 | Dubai
+
+Summary
+Senior UI Engineer with 8.8 years of experience in building user interfaces for the web. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior UI Engineer - Pioneer Networks, Austin (2023 - Present)
+* Delivered projects using JavaScript, working closely with cross-functional teammates, reducing turnaround time by 40%.
+* Used TypeScript to improve turnaround time and reduce rework.
+* Applied HTML/CSS to solve recurring problems and documented the approach.
+Web Developer - Vertex Cloud, Faisalabad (2021 - 2023)
+* Delivered projects using Git, working closely with cross-functional teammates.
+* Used NextJS to improve turnaround time and reduce rework, reducing turnaround time by 43%.
+* Mentored colleagues on Redux and contributed to team standards.
+React Developer - Nimbus Works, Islamabad (2017 - 2021)
+* Built and maintained solutions with React.js for production use.
+
+Education
+BE in Electrical Engineering, Eastgate Polytechnic (2017)
+
+Skills
+ES6, ReactJS, HTML5 and CSS3, TS, Next.js, Tailwind CSS

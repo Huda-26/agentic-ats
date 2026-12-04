@@ -1,0 +1,22 @@
+Adnan Kumar
+adnan.kumar85@example.com | +1-555-0175 | Austin
+
+Summary
+Junior QA Engineer with 2.2 years of experience in software quality assurance. Comfortable working in small teams and shipping steadily.
+
+Experience
+Junior QA Engineer - Verdant Digital, Karachi (Oct 2024 - Present)
+* Delivered projects using automated testing, working closely with cross-functional teammates.
+* Built and maintained solutions with relational databases, including schema design and query tuning for production use.
+* Mentored colleagues on GitHub Actions and contributed to team standards.
+* Built and maintained solutions with Selenium for production use, reducing turnaround time by 36%.
+* Delivered projects using exploratory testing, working closely with cross-functional teammates.
+* Delivered projects using pytest, working closely with cross-functional teammates.
+* Delivered projects using Jira, working closely with cross-functional teammates, reducing turnaround time by 15%.
+* Mentored colleagues on Postman and contributed to team standards.
+
+Education
+BS in Computer Science, Northfield Institute of Technology (2024)
+
+Skills
+test automation, Selenium, Jira, pytest, Postman, CI/CD

@@ -1,0 +1,25 @@
+Noah Lee
+noah.lee@example.com | +1-555-0103 | Karachi
+
+Summary
+Senior API Developer with 8.8 years of experience in building server-side systems. Comfortable working in small teams and shipping steadily.
+
+Experience
+Senior API Developer - Quanta Technologies, Berlin (May 2023 - Present)
+* Used automated build, test and release pipelines to improve turnaround time and reduce rework.
+* Mentored colleagues on FastAPI and contributed to team standards.
+* Mentored colleagues on Flask and contributed to team standards, reducing turnaround time by 46%.
+Python Developer - Bright Digital, Bengaluru (Jul 2019 - Mar 2023)
+* Mentored colleagues on container orchestration clusters in production and contributed to team standards, reducing turnaround time by 20%.
+* Applied SQL to solve recurring problems and documented the approach.
+* Mentored colleagues on Python 3 and contributed to team standards, reducing turnaround time by 59%.
+Python Developer - Cobalt Analytics, Karachi (Sep 2017 - Apr 2019)
+* Delivered projects using GitHub, working closely with cross-functional teammates, reducing turnaround time by 12%.
+* Mentored colleagues on Docker and contributed to team standards.
+* Used RESTful services to improve turnaround time and reduce rework.
+
+Education
+BS in Computer Science, Silverline College (2016)
+
+Skills
+Python 3, SQL, Docker, Git, FastAPI, Flask
