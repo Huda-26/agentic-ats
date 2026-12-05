@@ -234,7 +234,7 @@ export function ExplanationDrawer({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex justify-end bg-slate-950/60 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex justify-end bg-slate-950/60 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-label="Candidate explanation drawer"
@@ -803,7 +803,7 @@ export function ExplanationDrawer({
                         key={i}
                         title={sp.criterion}
                         style={{ left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }}
-                        className={`absolute pointer-events-none rounded-xs ${
+                        className={`absolute pointer-events-none rounded-sm ${
                           isAct ? 'bg-indigo-600/35 ring-2 ring-indigo-600' : 'bg-emerald-400/25 border border-emerald-500/70'
                         }`}
                       />

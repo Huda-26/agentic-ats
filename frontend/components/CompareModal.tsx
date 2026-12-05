@@ -24,7 +24,7 @@ export function CompareModal({ data, onClose }: CompareModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Side-by-side candidate comparison"

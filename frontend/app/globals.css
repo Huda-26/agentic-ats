@@ -20,9 +20,11 @@
   --status-warning: 217 119 6;
   --status-alert: 245 158 11;
   --radius: 0.75rem;
+  color-scheme: light;
 }
 
 .dark {
+  color-scheme: dark;
   --primary-bg: 17 24 39;
   --secondary-bg: 11 15 23;
   --primary-fg: 30 41 59;
@@ -38,6 +40,7 @@
 @layer base {
   * {
     @apply border-border;
+    scrollbar-width: thin;
   }
   body {
     font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;

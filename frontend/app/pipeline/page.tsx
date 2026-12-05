@@ -123,7 +123,7 @@ export default function PipelinePage() {
                       return (
                         <div
                           key={it.id}
-                          className="bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-800 p-3 space-y-2 shadow-2xs"
+                          className="bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-800 p-3 space-y-2 shadow-sm"
                         >
                           <div>
                             <div className="text-xs font-bold text-slate-900 dark:text-white truncate">{it.candidate_name}</div>
@@ -173,7 +173,7 @@ export default function PipelinePage() {
 
       {/* Scorecards Modal */}
       {inspectResumeId && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
           <div className="w-full max-w-lg bg-white dark:bg-[#111827] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
             <div className="px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50 dark:bg-slate-900">
               <div>

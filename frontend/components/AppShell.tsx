@@ -111,7 +111,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div>
         <div className="h-14 px-4 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
-            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center text-white shadow-xs">
+            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center text-white shadow-sm">
               <Sparkles className="w-4 h-4" />
             </div>
             <div className="leading-none">
@@ -232,7 +232,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {/* Mobile Slide-Over Sidebar Drawer */}
       {mobileNavOpen && (
         <div
-          className="fixed inset-0 z-50 lg:hidden flex bg-slate-950/60 backdrop-blur-xs"
+          className="fixed inset-0 z-50 lg:hidden flex bg-slate-950/60 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-label="Mobile navigation drawer"
