@@ -63,7 +63,7 @@ export default function DashboardPage() {
         <div className="space-y-5">
           {/* Top Pipeline Funnel Strip */}
           <section aria-label="Application pipeline status">
-            <div className="flex items-center justify-between mb-3">
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
               <div>
                 <h1 className="text-lg font-bold text-slate-900 dark:text-white font-heading">Hiring Command Center</h1>
                 <p className="text-xs text-slate-500 dark:text-slate-400">

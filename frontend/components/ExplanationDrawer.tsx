@@ -241,7 +241,7 @@ export function ExplanationDrawer({
     >
       <div className="w-full max-w-6xl bg-white dark:bg-[#0B0F17] h-full shadow-2xl flex flex-col overflow-hidden border-l border-slate-200 dark:border-slate-800">
         {/* Header */}
-        <div className="px-6 py-3.5 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3 bg-slate-50 dark:bg-[#111827]">
+        <div className="px-4 sm:px-6 py-3 sm:py-3.5 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2.5 bg-slate-50 dark:bg-[#111827]">
           <div>
             <div className="font-mono text-xs font-semibold text-indigo-600 dark:text-indigo-400 tabular-nums">
               Rank #{candidate.rank} · {candidate.resume_id} · Overall {(candidate.overall_score * 100).toFixed(1)}%
@@ -300,10 +300,10 @@ export function ExplanationDrawer({
         )}
 
         {/* Body */}
-        <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+        <div className="flex-1 overflow-y-auto lg:overflow-hidden grid grid-cols-1 lg:grid-cols-12">
           {/* Left Pane: 5-Tab Agentic & Governance Workspace */}
-          <div className="lg:col-span-6 flex flex-col overflow-hidden border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827]">
-            <div className="px-4 pt-2.5 pb-0 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1 overflow-x-auto bg-slate-50/70 dark:bg-slate-900/50">
+          <div className="lg:col-span-6 flex flex-col lg:overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827]">
+            <div className="px-3 sm:px-4 pt-2.5 pb-0 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1 overflow-x-auto bg-slate-50/70 dark:bg-slate-900/50">
               {[
                 { id: 'evidence', label: 'Evidence & Score', icon: Scale },
                 { id: 'interview', label: 'AI Interview Kit', icon: MessageSquare },
@@ -329,7 +329,7 @@ export function ExplanationDrawer({
               })}
             </div>
 
-            <div className="flex-1 p-6 overflow-y-auto space-y-5">
+            <div className="flex-1 p-4 sm:p-6 lg:overflow-y-auto space-y-5">
               {leftTab === 'evidence' && (
                 <>
                   <div>
@@ -720,7 +720,7 @@ export function ExplanationDrawer({
           </div>
 
           {/* Right Pane: Text Evidence OR Visual PDF BBox Overlay */}
-          <div className="lg:col-span-6 p-6 overflow-y-auto bg-slate-50/70 dark:bg-[#0B0F17] space-y-4">
+          <div className="lg:col-span-6 p-4 sm:p-6 lg:overflow-y-auto bg-slate-50/70 dark:bg-[#0B0F17] space-y-4">
             <div className="flex items-center justify-between">
               <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
                 <FileText className="w-4 h-4 text-indigo-500" /> Resume Evidence Viewer

@@ -71,7 +71,7 @@ export default function PipelinePage() {
           aria-label="Filter pipeline by job"
           value={jobFilter}
           onChange={(e) => setJobFilter(e.target.value)}
-          className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 px-3 py-1.5 text-xs outline-none focus:border-indigo-500"
+          className="w-full sm:w-auto max-w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 px-3 py-1.5 text-xs outline-none focus:border-indigo-500"
         >
           <option value="">All Job Pipelines</option>
           {(jobs || []).map((j) => (
@@ -96,14 +96,14 @@ export default function PipelinePage() {
           ))}
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-7 gap-3">
+        <div className="flex lg:grid lg:grid-cols-4 xl:grid-cols-7 gap-3 overflow-x-auto pb-2">
           {stages.map((st) => {
             const meta = STAGE_META[st] || { label: st, badge: 'bg-slate-100 text-slate-700' }
             const colItems = items.filter((it) => it.stage === st)
             return (
               <div
                 key={st}
-                className="bg-slate-100/70 dark:bg-[#111827]/70 rounded-xl border border-slate-200 dark:border-slate-800 p-2.5 flex flex-col min-h-[420px]"
+                className="w-[260px] lg:w-auto shrink-0 bg-slate-100/70 dark:bg-[#111827]/70 rounded-xl border border-slate-200 dark:border-slate-800 p-2.5 flex flex-col min-h-[340px] lg:min-h-[420px]"
               >
                 <div className="flex items-center justify-between px-1 pb-2.5 mb-2 border-b border-slate-200 dark:border-slate-800">
                   <span className={`px-2 py-0.5 rounded-md text-[11px] font-semibold ${meta.badge}`}>

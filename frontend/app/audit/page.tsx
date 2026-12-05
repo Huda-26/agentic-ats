@@ -34,13 +34,13 @@ export default function AuditPage() {
             Cryptographic SHA-256 chain linking actor, action, state diff, model IDs, and prior entry hash.
           </p>
         </div>
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
           <input
             type="text"
             placeholder="Filter actor, action, resource..."
             value={filter}
             onChange={(e) => setFilter(e.target.value)}
-            className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs w-60 outline-none focus:border-indigo-500"
+            className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs w-full sm:w-60 outline-none focus:border-indigo-500"
           />
           <Button
             size="sm"

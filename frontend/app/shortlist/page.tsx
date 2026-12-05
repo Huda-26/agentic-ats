@@ -199,8 +199,8 @@ function ShortlistContent() {
 
       {/* Controls bar */}
       <div className="bg-white dark:bg-[#111827] rounded-xl border border-slate-200 dark:border-slate-800 p-4 mb-5 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-3">
-          <div>
+        <div className="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+          <div className="w-full sm:w-auto min-w-0">
             <label htmlFor="job-select" className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-0.5">Job</label>
             <select
               id="job-select"
@@ -210,7 +210,7 @@ function ShortlistContent() {
                 setSelectedRunId(null)
                 setSelectedForCompare([])
               }}
-              className="rounded-lg border border-slate-300 dark:border-slate-700 px-3 py-1.5 text-xs bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 outline-none focus:border-indigo-500"
+              className="w-full sm:w-auto max-w-full rounded-lg border border-slate-300 dark:border-slate-700 px-3 py-1.5 text-xs bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 outline-none focus:border-indigo-500"
             >
               {(jobs || []).map((j) => (
                 <option key={j.id} value={j.id}>
@@ -220,7 +220,7 @@ function ShortlistContent() {
             </select>
           </div>
 
-          <div>
+          <div className="w-full sm:w-auto min-w-0">
             <label htmlFor="run-select" className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-0.5">Ranking Run</label>
             <select
               id="run-select"
@@ -229,7 +229,7 @@ function ShortlistContent() {
                 setSelectedRunId(e.target.value)
                 setSelectedForCompare([])
               }}
-              className="rounded-lg border border-slate-300 dark:border-slate-700 px-3 py-1.5 text-xs font-mono bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 outline-none focus:border-indigo-500"
+              className="w-full sm:w-auto max-w-full rounded-lg border border-slate-300 dark:border-slate-700 px-3 py-1.5 text-xs font-mono bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 outline-none focus:border-indigo-500"
             >
               {(runs || []).map((r) => (
                 <option key={r.id} value={r.id}>
@@ -316,7 +316,7 @@ function ShortlistContent() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
             <label className="block">
               <span className="text-slate-600 dark:text-slate-300 font-medium">Must-Have Weight ({simMustWeight})</span>
               <input

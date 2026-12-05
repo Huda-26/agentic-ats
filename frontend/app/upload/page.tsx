@@ -172,7 +172,7 @@ function TalentPoolContent() {
           }}
           className="flex flex-wrap items-center gap-2.5"
         >
-          <div className="flex-1 min-w-[260px] flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-2">
+          <div className="flex-1 min-w-0 w-full sm:min-w-[260px] flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-2">
             <Sparkles className="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" />
             <input
               type="text"
@@ -249,9 +249,9 @@ function TalentPoolContent() {
           placeholder="Filter by ID, filename, name, or skill..."
           value={filterText}
           onChange={(e) => setFilterText(e.target.value)}
-          className="w-72 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 px-3 py-1.5 text-xs outline-none focus:border-indigo-500"
+          className="w-full sm:w-72 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 px-3 py-1.5 text-xs outline-none focus:border-indigo-500"
         />
-        <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-0.5 gap-0.5">
+        <div className="inline-flex flex-wrap items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-0.5 gap-0.5">
           {(['all', 'injection', 'stuffed', 'scanned'] as const).map((f) => (
             <button
               key={f}

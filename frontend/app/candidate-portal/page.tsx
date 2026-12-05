@@ -29,7 +29,7 @@ export default function CandidatePortalPage() {
   return (
     <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B0F17] text-slate-900 dark:text-slate-100">
       {/* Top Bar */}
-      <header className="h-14 bg-white/90 dark:bg-[#111827]/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-6 flex items-center justify-between sticky top-0 z-20">
+      <header className="h-14 bg-white/90 dark:bg-[#111827]/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 flex items-center justify-between gap-2 sticky top-0 z-20">
         <div className="flex items-center gap-2.5">
           <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center text-white">
             <Globe className="w-4 h-4" />
@@ -49,15 +49,15 @@ export default function CandidatePortalPage() {
         </div>
       </header>
 
-      <main className="max-w-6xl mx-auto p-6 space-y-6">
+      <main className="max-w-6xl mx-auto p-3 sm:p-6 space-y-6">
         {/* Hero */}
-        <section className="rounded-2xl bg-gradient-to-r from-indigo-600 to-emerald-600 p-6 text-white shadow-sm">
+        <section className="rounded-2xl bg-gradient-to-r from-indigo-600 to-emerald-600 p-4 sm:p-6 text-white shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="max-w-2xl space-y-1.5">
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-[11px] font-semibold">
                 <Lock className="w-3 h-3" /> Privacy-First Ephemeral Check — Not Saved to Employer Database
               </div>
-              <h1 className="text-2xl font-bold font-heading">Free ATS Readability &amp; Career Match Pre-Check</h1>
+              <h1 className="text-xl sm:text-2xl font-bold font-heading">Free ATS Readability &amp; Career Match Pre-Check</h1>
               <p className="text-xs text-indigo-100 leading-relaxed">
                 See exactly what an automated ATS extracts from your PDF or DOCX before applying. Detect OCR quality issues,
                 listed-without-evidence skill gaps, and discover public open roles matched to your experience.
