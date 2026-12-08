@@ -1,0 +1,6 @@
+# Privacy Notice & PII Handling Policy
+
+1. **Data Minimization & Default Masking:** Resume ingestion (`backend/app/ingest/parser.py`) detects emails, phone numbers, dates of birth, and street addresses, producing `masked_text` (`[REDACTED_EMAIL]`, `[REDACTED_PHONE]`, `[REDACTED_DOB]`, `[REDACTED_ADDRESS]`). Candidate names are substituted with `Candidate {id}` when `blind_mode=True`.
+2. **Scoring Isolation:** Retrieval (`BM25Index`, `DenseIndex`), reranking (`CrossEncoderReranker`), and scoring (`DecomposedScorer`) never consume protected demographic attributes (`gender`, `age_band`) or raw PII. `demographics.csv` is used strictly offline inside `eval/scripts/run_fairness_eval.py`.
+3. **Ephemeral Candidate Self-Check:** Public pre-checks at `POST /api/v1/candidate-portal/readability` inspect uploaded PDF/DOCX files in memory and return readability feedback without persisting records to the database.
+4. **Right to Erasure (`DELETE /api/v1/resumes/{id}`):** Removes physical uploaded files under `backend/storage/uploads/`, deletes SQL rows (`Resume`, `RankedCandidate`, `Approval`, `CandidatePipeline`, `InterviewFeedback`, `HumanQrel`, `EmailOutbox`), scrubs candidate PII from `RankingRun` checkpoints and `AgentTrace` summaries, updates `bm25.json` and `dense.faiss`, and leaves only a non-PII tombstone entry in `audit_logs`.

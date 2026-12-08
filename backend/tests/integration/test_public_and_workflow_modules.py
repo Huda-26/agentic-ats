@@ -204,3 +204,44 @@ def test_pipeline_scorecard_outbox_and_human_qrels(pub_client):
     assert qrel.status_code == 200
     assert qrel.json()["metrics"]["available"] is True
     assert qrel.json()["metrics"]["ndcg10_mean"] == 1.0
+
+
+def test_public_portal_apply_status_and_retention_endpoints(pub_client):
+    from backend.app.core.config import get_settings
+
+    settings = get_settings()
+    sample_pdf = sorted((settings.seed_data_dir / "resumes").glob("R004.*"))[0]
+
+    # 1. Public candidate apply + observability headers
+    with open(sample_pdf, "rb") as f:
+        apply_res = pub_client.post(
+            "/api/v1/candidate-portal/apply",
+            data={"job_id": "J01", "full_name": "Zara Applicant", "email": "zara@example.com"},
+            files={"file": (sample_pdf.name, f, "application/pdf")},
+        )
+    assert apply_res.status_code == 201
+    assert "X-Request-ID" in apply_res.headers
+    assert "X-Response-Time-Ms" in apply_res.headers
+    applied_body = apply_res.json()
+    assert applied_body["stage"] == "applied"
+    rid = applied_body["resume_id"]
+
+    # 2. Public application status lookup
+    st_res = pub_client.get(f"/api/v1/candidate-portal/status/{rid}")
+    assert st_res.status_code == 200
+    assert st_res.json()["applications"][0]["job_id"] == "J01"
+    assert st_res.json()["applications"][0]["stage"] == "applied"
+
+    # 3. Retention report + dry-run purge endpoint (admin/approver/auditor)
+    app_tok = _tok(pub_client, "approver", "Approver@123")
+    rep = pub_client.get("/api/v1/privacy/retention-report", headers={"Authorization": f"Bearer {app_tok}"})
+    assert rep.status_code == 200
+    assert "policy_retention_days" in rep.json()
+
+    dry = pub_client.post(
+        "/api/v1/privacy/retention-purge?dry_run=true",
+        headers={"Authorization": f"Bearer {app_tok}"},
+    )
+    assert dry.status_code == 200
+    assert dry.json()["dry_run"] is True
+

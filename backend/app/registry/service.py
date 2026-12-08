@@ -41,7 +41,7 @@ REGISTERED_MODELS: list[ModelSpec] = [
         dimensions=384,
         cost_per_1k_tokens=0.0,
         fallback="tfidf-svd-256-local",
-        training_data_summary="BAAI RetroMAE + contrastive pairs across English web/retrieval corpora (~200M pairs).",
+        training_data_summary="Hugging Face Transformers embedding model (BAAI RetroMAE + contrastive pairs across ~200M English retrieval pairs).",
         known_limits=[
             "512-token context limit truncates very long resumes unless sectioned.",
             "Exact rare acronyms (e.g. dbt, k8s) rely on BM25 fusion.",
@@ -73,7 +73,7 @@ REGISTERED_MODELS: list[ModelSpec] = [
         dimensions=None,
         cost_per_1k_tokens=0.0,
         fallback="deterministic-feature-reranker-v1",
-        training_data_summary="Fine-tuned on MS MARCO passage ranking dataset (500k+ query-passage pairs).",
+        training_data_summary="Hugging Face cross-encoder reranker fine-tuned on MS MARCO passage ranking dataset (500k+ query-passage pairs).",
         known_limits=[
             "Trained on web search passages rather than structured resumes; runs only on top-50.",
             "Sensitive to text truncation at 512 tokens.",

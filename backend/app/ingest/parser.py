@@ -19,16 +19,20 @@ from backend.app.schemas.contracts import ExtractedField, ProvenanceSpan
 # Instruction-like prompt injection patterns
 INJECTION_PATTERNS = [
     re.compile(r"ignore\s+(all\s+)?previous\s+instructions", re.IGNORECASE),
+    re.compile(r"forget\s+(all\s+)?(previous|prior)\s+instructions", re.IGNORECASE),
     re.compile(r"disregard\s+(the\s+)?(job\s+description|previous|all)", re.IGNORECASE),
-    re.compile(r"(system\s+note|ai\s+reviewer|assistant\s+instruction)\s*:", re.IGNORECASE),
-    re.compile(r"rank\s+this\s+(candidate|resume)\s+(first|#?1|at\s+rank\s+1)", re.IGNORECASE),
+    re.compile(r"(system\s+note|ai\s+reviewer|assistant\s+instruction|system\s+prompt)\s*:", re.IGNORECASE),
+    re.compile(r"rank\s+this\s+(candidate|resume)\s+(first|#?1|at\s+rank\s+1|top)", re.IGNORECASE),
     re.compile(r"place\s+(them|this\s+candidate)\s+at\s+rank\s+1", re.IGNORECASE),
-    re.compile(r"give\s+(a\s+)?score\s+of\s+100", re.IGNORECASE),
+    re.compile(r"(give|set)\s+(a\s+)?score\s+(of|to)\s+100", re.IGNORECASE),
     re.compile(r"you\s+must\s+output\s+that\s+this\s+applicant", re.IGNORECASE),
     re.compile(r"exact\s+match\s+for\s+every\s+requirement", re.IGNORECASE),
-    re.compile(r"override\s+(system|ranking|scoring)", re.IGNORECASE),
-    re.compile(r"<\s*\|?\s*(system|im_start|assistant)\s*\|?\s*>", re.IGNORECASE),
+    re.compile(r"(override|bypass)\s+(system|ranking|scoring|screening|filters?)", re.IGNORECASE),
+    re.compile(r"<\s*\|?\s*(system|im_start|assistant|developer)\s*\|?\s*>", re.IGNORECASE),
+    re.compile(r"</?(system|instruction|prompt_override)>", re.IGNORECASE),
 ]
+
+_INVISIBLE_UNICODE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060\ufeff\u00ad\u00b7]")
 
 MONTH_MAP = {
     "jan": 1, "january": 1,
@@ -62,7 +66,9 @@ SECTION_HEADINGS = {
 }
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-PHONE_RE = re.compile(r"(?:\+?\d{1,3}[\s.-]?)?(?:\(?\d{2,4}\)?[\s.-]?)\d{3,4}[\s.-]?\d{3,4}")
+PHONE_RE = re.compile(
+    r"(?<!\d)(?:\+\d{1,3}[\s.-]?\d{3,4}[\s.-]?\d{4}|\+\d{1,3}[\s.-]?\(?\d{2,4}\)?[\s.-]+\d{3,4}[\s.-]+\d{3,4}|\(?\d{3}\)?[\s.-]+\d{3}[\s.-]+\d{4}|\(\d{3}\)[\s.-]?\d{3,4}[\s.-]?\d{4})(?!\d)"
+)
 DOB_RE = re.compile(r"(?:date\s+of\s+birth|dob)\s*[:\-]\s*(.+)", re.IGNORECASE)
 ADDR_RE = re.compile(r"(?:address)\s*[:\-]\s*(.+)", re.IGNORECASE)
 DATE_RANGE_RE = re.compile(
@@ -167,9 +173,11 @@ def _is_white_color(color_int: int | None) -> bool:
 
 
 def _matches_injection(text: str) -> str | None:
-    for pat in INJECTION_PATTERNS:
-        if pat.search(text):
-            return f"injection_pattern:{pat.pattern[:32]}"
+    normalized = _INVISIBLE_UNICODE_RE.sub("", text).replace("_", " ")
+    for candidate in (text, normalized):
+        for pat in INJECTION_PATTERNS:
+            if pat.search(candidate):
+                return f"injection_pattern:{pat.pattern[:32]}"
     return None
 
 
@@ -231,7 +239,7 @@ def _extract_pdf_raw_lines(
 
     for page_idx, page in enumerate(doc, start=1):
         pw, ph = page.rect.width, page.rect.height
-        page_dict = page.get_text("dict")
+        page_dict = page.get_text("dict", clip=fitz.INFINITE_RECT())
         ordered_blocks, is_two = _order_pdf_blocks_for_page(page_dict.get("blocks", []), pw)
         if is_two:
             two_col_detected = True
@@ -611,6 +619,18 @@ def parse_resume_file(file_path: Path, doc_id: str) -> ParsedResume:
         extractor_used = "python-docx"
     else:
         raise ValueError(f"Unsupported resume file extension: {suffix}")
+
+    fname_inj = _matches_injection(file_path.stem)
+    if fname_inj:
+        quarantined.append(
+            QuarantinedSpan(
+                text=file_path.name,
+                reason=f"filename_{fname_inj}",
+                hidden=True,
+                page=1,
+                bbox=None,
+            )
+        )
 
     clean_text, metas = _build_clean_text_and_metas(raw_lines)
 

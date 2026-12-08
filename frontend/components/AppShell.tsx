@@ -187,7 +187,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <div className="flex items-center justify-between px-2 py-1.5 rounded-lg bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-900/60 text-[11px]">
           <span className="flex items-center gap-1.5 font-medium text-emerald-800 dark:text-emerald-300">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            6 Agents Ready
+            6 LangGraph Agents
           </span>
           <span className="font-mono text-[10px] text-emerald-700 dark:text-emerald-400">LOCAL</span>
         </div>

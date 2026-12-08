@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-08T14:07:13.996339+00:00",
+  "sample_size": 50,
+  "elapsed_s": 110.45,
+  "formats": {
+    "scanned": 9,
+    "two_column": 29,
+    "docx": 4,
+    "injections": 6,
+    "keyword_stuffers": 8
+  },
+  "metrics": {
+    "name_accuracy": 0.94,
+    "email_accuracy": 1.0,
+    "phone_accuracy": 1.0,
+    "skills_precision_mean": 0.84,
+    "skills_recall_mean": 0.9197,
+    "skills_f1_mean": 0.7897,
+    "years_mae": 0.342,
+    "ocr_mean_cer": 0.2304,
+    "injection_recall": 1.0,
+    "stuffer_recall": 1.0
+  },
+  "failure_count": 3,
+  "sample_failures": [
+    {
+      "resume_id": "R009",
+      "field": "name",
+      "expected": "Sarah Nguyen",
+      "got": "sarahnguyen"
+    },
+    {
+      "resume_id": "R169",
+      "field": "name",
+      "expected": "Daniel Patel",
+      "got": "danielpatel"
+    },
+    {
+      "resume_id": "R178",
+      "field": "name",
+      "expected": "Adnan Kumar",
+      "got": "adnankumar"
+    }
+  ]
+}

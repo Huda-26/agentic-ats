@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-08T14:00:49.725380+00:00",
+  "queries_evaluated": 6,
+  "candidates_in_pool": 180,
+  "gender_slices": {
+    "selection_rate_at_10": {
+      "F": 0.0524,
+      "M": 0.0586
+    },
+    "adverse_impact_ratio": {
+      "F": 0.8942,
+      "M": 1.0
+    },
+    "below_four_fifths_flag": []
+  },
+  "age_band_slices": {
+    "selection_rate_at_10": {
+      "30-39": 0.066,
+      "<30": 0.0512
+    },
+    "adverse_impact_ratio": {
+      "30-39": 1.0,
+      "<30": 0.7758
+    },
+    "below_four_fifths_flag": [
+      "<30"
+    ]
+  },
+  "blind_mode_top10_difference_count": 1,
+  "note": "Evaluated using meta/demographics.csv strictly offline for slice parity auditing; scoring/ranking models never ingest gender or age."
+}

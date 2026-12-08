@@ -1,0 +1,11 @@
+{
+  "pools_generated": [
+    "pool_J01.csv",
+    "pool_J02.csv",
+    "pool_J03.csv",
+    "pool_J04.csv",
+    "pool_J05.csv",
+    "pool_J06.csv"
+  ],
+  "human_labels_present": false
+}

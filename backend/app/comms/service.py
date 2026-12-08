@@ -43,8 +43,12 @@ def queue_outbox_email(
     subject: str,
     body: str,
     category: str,
-    created_by: User,
+    created_by: User | str,
+    org_id: str | None = None,
 ) -> EmailOutbox:
+    actor_name = created_by if isinstance(created_by, str) else created_by.username
+    actor_role = "public" if isinstance(created_by, str) else created_by.role
+    resolved_org = org_id or ("default-org" if isinstance(created_by, str) else created_by.org_id)
     msg = EmailOutbox(
         id=f"msg_{uuid.uuid4().hex[:14]}",
         job_id=job_id,
@@ -56,14 +60,14 @@ def queue_outbox_email(
         body=body.strip(),
         category=category,
         status="queued_for_approval",
-        created_by=created_by.username,
-        org_id=created_by.org_id,
+        created_by=actor_name,
+        org_id=resolved_org,
     )
     db.add(msg)
     record_audit_event(
         db,
-        actor=created_by.username,
-        actor_role=created_by.role,
+        actor=actor_name,
+        actor_role=actor_role,
         action="outbox_queued",
         resource_type="email_outbox",
         resource_id=msg.id,

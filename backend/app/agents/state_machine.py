@@ -5,9 +5,11 @@ import json
 import re
 import time
 import uuid
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
+from typing import Any, TypedDict
 
+from langgraph.checkpoint.memory import MemorySaver
+from langgraph.graph import END, START, StateGraph
 from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
@@ -532,6 +534,117 @@ def _record_trace(
     db.flush()
 
 
+class PipelineGraphState(TypedDict, total=False):
+    run_id: str
+    current_state: str
+    pause_after_state: str | None
+    halted: bool
+    needs_revise: bool
+
+
+def _build_ranking_graph(handlers: dict[str, Any]):
+    """
+    Construct the explicit 6-agent LangGraph StateGraph with cyclic CRITIQUED -> REVISE -> RETRIEVED edge,
+    pause/resume entry routing, and MemorySaver checkpointing.
+    """
+    builder: StateGraph = StateGraph(PipelineGraphState)
+
+    builder.add_node("route_entry", handlers["route_entry"])
+    builder.add_node("planner_extractor", handlers["planner_extractor"])
+    builder.add_node("retriever", handlers["retriever"])
+    builder.add_node("ranker", handlers["ranker"])
+    builder.add_node("critic", handlers["critic"])
+    builder.add_node("revise_step", handlers["revise_step"])
+    builder.add_node("compliance", handlers["compliance"])
+    builder.add_node("persist_awaiting", handlers["persist_awaiting"])
+    builder.add_node("complete_run", handlers["complete_run"])
+
+    builder.add_edge(START, "route_entry")
+
+    def _entry_edge(state: PipelineGraphState) -> str:
+        if state.get("halted"):
+            return END
+        cur = state.get("current_state", "")
+        if cur == "PLANNED":
+            return "planner_extractor"
+        if cur in ("JD_EXTRACTED", "REVISE"):
+            return "retriever"
+        if cur == "RETRIEVED":
+            return "ranker"
+        if cur == "RANKED":
+            return "critic"
+        if cur == "CRITIQUED":
+            return "revise_step" if state.get("needs_revise") else "compliance"
+        if cur == "COMPLIANCE_CHECKED":
+            return "persist_awaiting"
+        if cur == "AWAITING_HUMAN":
+            return "complete_run"
+        return END
+
+    def _after(next_node: str):
+        def _edge(state: PipelineGraphState) -> str:
+            return END if state.get("halted") else next_node
+
+        return _edge
+
+    def _after_critic(state: PipelineGraphState) -> str:
+        if state.get("halted"):
+            return END
+        return "revise_step" if state.get("needs_revise") else "compliance"
+
+    builder.add_conditional_edges(
+        "route_entry",
+        _entry_edge,
+        {
+            "planner_extractor": "planner_extractor",
+            "retriever": "retriever",
+            "ranker": "ranker",
+            "critic": "critic",
+            "revise_step": "revise_step",
+            "compliance": "compliance",
+            "persist_awaiting": "persist_awaiting",
+            "complete_run": "complete_run",
+            END: END,
+        },
+    )
+    builder.add_conditional_edges("planner_extractor", _after("retriever"), {"retriever": "retriever", END: END})
+    builder.add_conditional_edges("retriever", _after("ranker"), {"ranker": "ranker", END: END})
+    builder.add_conditional_edges("ranker", _after("critic"), {"critic": "critic", END: END})
+    builder.add_conditional_edges(
+        "critic",
+        _after_critic,
+        {"revise_step": "revise_step", "compliance": "compliance", END: END},
+    )
+    builder.add_conditional_edges("revise_step", _after("retriever"), {"retriever": "retriever", END: END})
+    builder.add_conditional_edges(
+        "compliance", _after("persist_awaiting"), {"persist_awaiting": "persist_awaiting", END: END}
+    )
+    builder.add_conditional_edges(
+        "persist_awaiting", _after("complete_run"), {"complete_run": "complete_run", END: END}
+    )
+    builder.add_edge("complete_run", END)
+
+    return builder.compile(checkpointer=MemorySaver())
+
+
+def get_ranking_graph():
+    """Return a structural compiled LangGraph StateGraph for inspection and verification."""
+    noop = lambda state: state
+    return _build_ranking_graph(
+        {
+            "route_entry": noop,
+            "planner_extractor": noop,
+            "retriever": noop,
+            "ranker": noop,
+            "critic": noop,
+            "revise_step": noop,
+            "compliance": noop,
+            "persist_awaiting": noop,
+            "complete_run": noop,
+        }
+    )
+
+
 def execute_ranking_run(
     db: Session,
     run_id: str,
@@ -539,8 +652,8 @@ def execute_ranking_run(
     pause_after_state: str | None = None,
 ) -> RankingRun:
     """
-    Execute or resume a RankingRun through the explicit state machine.
-    If interrupted mid-run (e.g. crash/pause), calling this again resumes from the saved checkpoint!
+    Execute or resume a RankingRun through the explicit LangGraph 6-agent StateGraph.
+    If interrupted mid-run (e.g. crash/pause), calling this again resumes from the saved checkpoint.
     """
     run = db.execute(select(RankingRun).where(RankingRun.id == run_id)).scalar_one_or_none()
     if not run:
@@ -571,6 +684,7 @@ def execute_ranking_run(
     compliance = ComplianceAgent()
 
     def _check_caps() -> bool:
+        nonlocal step_idx
         elapsed = time.perf_counter() - run_start_t
         if elapsed > run.max_wall_time_s or run.tokens_used > run.max_tokens or run.iteration_count > run.max_iterations:
             run.error_message = (
@@ -585,232 +699,294 @@ def execute_ranking_run(
                 state="FAILED_CAP_EXCEEDED",
                 agent_name="StateMachineGuard",
                 input_obj={"state": run.current_state},
-                output_summary={"error": run.error_message},
+                output_summary={"error": run.error_message, "framework": "langgraph-StateGraph"},
                 tool_calls=[],
                 model_ids=[],
                 latency_ms=0.0,
                 tokens=0,
                 error=run.error_message,
             )
+            step_idx += 1
             db.commit()
             return True
         return False
 
+    def _should_halt() -> bool:
+        return bool(pause_after_state and run.current_state == pause_after_state) or (
+            run.current_state in TERMINAL_STATES
+        )
+
+    def node_route_entry(state: PipelineGraphState) -> PipelineGraphState:
+        return {
+            "run_id": run.id,
+            "current_state": run.current_state,
+            "pause_after_state": pause_after_state,
+            "halted": run.current_state in TERMINAL_STATES,
+            "needs_revise": bool(cp.get("needs_revise")),
+        }
+
+    def node_planner_extractor(state: PipelineGraphState) -> PipelineGraphState:
+        nonlocal step_idx
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+
+        t0 = time.perf_counter()
+        res = planner.execute(job, run)
+        lat = round((time.perf_counter() - t0) * 1000.0, 2)
+        run.tokens_used += res["tokens"]
+        plan_out = dict(res["output"])
+        plan_out["framework"] = "langgraph-StateGraph"
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="JD_EXTRACTED",
+            agent_name=planner.name,
+            input_obj={"job_id": job.id},
+            output_summary=plan_out,
+            tool_calls=res["tool_calls"],
+            model_ids=res["model_ids"],
+            latency_ms=lat,
+            tokens=res["tokens"],
+        )
+        step_idx += 1
+
+        t1 = time.perf_counter()
+        ext_res = extractor.execute(db, job)
+        lat2 = round((time.perf_counter() - t1) * 1000.0, 2)
+        run.tokens_used += ext_res["tokens"]
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="JD_EXTRACTED",
+            agent_name=extractor.name,
+            input_obj={"job_id": job.id},
+            output_summary=ext_res["output"],
+            tool_calls=ext_res["tool_calls"],
+            model_ids=ext_res["model_ids"],
+            latency_ms=lat2,
+            tokens=ext_res["tokens"],
+        )
+        step_idx += 1
+        cp["jd_extracted"] = True
+        transition_state(db, run, "JD_EXTRACTED", cp)
+        db.commit()
+        return {"current_state": run.current_state, "halted": _should_halt()}
+
+    def node_retriever(state: PipelineGraphState) -> PipelineGraphState:
+        nonlocal step_idx
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+
+        t0 = time.perf_counter()
+        top_n = 80 if run.iteration_count > 0 else 50
+        ret_res = retriever.execute(db, job, run, resumes, top_n=top_n)
+        lat = round((time.perf_counter() - t0) * 1000.0, 2)
+        run.tokens_used += ret_res["tokens"]
+        run.index_version = ret_res["index_version"]
+        fused_dicts = [
+            {
+                "doc_id": f.doc_id,
+                "rrf_score": f.rrf_score,
+                "bm25_rank": f.bm25_rank,
+                "bm25_score": f.bm25_score,
+                "dense_rank": f.dense_rank,
+                "dense_score": f.dense_score,
+            }
+            for f in ret_res["fused"]
+        ]
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="RETRIEVED",
+            agent_name=retriever.name,
+            input_obj={"job_id": job.id, "top_n": top_n},
+            output_summary=ret_res["output"],
+            tool_calls=ret_res["tool_calls"],
+            model_ids=ret_res["model_ids"],
+            latency_ms=lat,
+            tokens=ret_res["tokens"],
+        )
+        step_idx += 1
+        cp.update(
+            {
+                "fused": fused_dicts,
+                "embedding_model_id": ret_res["embedding_model_id"],
+                "index_version": ret_res["index_version"],
+            }
+        )
+        transition_state(db, run, "RETRIEVED", cp)
+        db.commit()
+        return {"current_state": run.current_state, "halted": _should_halt()}
+
+    def node_ranker(state: PipelineGraphState) -> PipelineGraphState:
+        nonlocal step_idx
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+
+        t0 = time.perf_counter()
+        fused_objs = [FusedCandidate(**fd) for fd in cp.get("fused", [])]
+        docs_by_id = {r.id: (r.masked_text if run.blind_mode else r.clean_text) for r in resumes}
+        emb_id = cp.get("embedding_model_id", "tfidf-svd-256-local")
+        idx_ver = cp.get("index_version", run.index_version)
+
+        if not fused_objs:
+            ret_res = retriever.execute(db, job, run, resumes, top_n=80)
+            fused_objs = ret_res["fused"]
+            emb_id = ret_res["embedding_model_id"]
+            idx_ver = ret_res["index_version"]
+
+        rk_res = ranker.execute(db, job, run, fused_objs, docs_by_id, resumes_by_id, emb_id, idx_ver)
+        lat = round((time.perf_counter() - t0) * 1000.0, 2)
+        run.tokens_used += rk_res["tokens"]
+        run.model_ids_used_json = json.dumps(rk_res["model_ids_used"])
+        run.scoring_config_version = rk_res["scoring_config_version"]
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="RANKED",
+            agent_name=ranker.name,
+            input_obj={"candidate_count": len(fused_objs)},
+            output_summary=rk_res["output"],
+            tool_calls=rk_res["tool_calls"],
+            model_ids=rk_res["model_ids"],
+            latency_ms=lat,
+            tokens=rk_res["tokens"],
+        )
+        step_idx += 1
+        cp["scored_items"] = rk_res["scored_items"]
+        transition_state(db, run, "RANKED", cp)
+        db.commit()
+        return {"current_state": run.current_state, "halted": _should_halt()}
+
+    def node_critic(state: PipelineGraphState) -> PipelineGraphState:
+        nonlocal step_idx
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+
+        t0 = time.perf_counter()
+        scored_items = cp.get("scored_items", [])
+        cr_res = critic.execute(scored_items, resumes_by_id, run.iteration_count, run.max_iterations)
+        lat = round((time.perf_counter() - t0) * 1000.0, 2)
+        run.tokens_used += cr_res["tokens"]
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="CRITIQUED",
+            agent_name=critic.name,
+            input_obj={"scored_count": len(scored_items)},
+            output_summary=cr_res["output"],
+            tool_calls=cr_res["tool_calls"],
+            model_ids=cr_res["model_ids"],
+            latency_ms=lat,
+            tokens=cr_res["tokens"],
+        )
+        step_idx += 1
+        needs_revise = bool(cr_res["needs_revise"])
+        cp["needs_revise"] = needs_revise
+        transition_state(db, run, "CRITIQUED", cp)
+        db.commit()
+        return {"current_state": run.current_state, "needs_revise": needs_revise, "halted": _should_halt()}
+
+    def node_revise_step(state: PipelineGraphState) -> PipelineGraphState:
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+        run.iteration_count += 1
+        cp["fused"] = []
+        cp["needs_revise"] = False
+        transition_state(db, run, "REVISE", cp)
+        db.commit()
+        return {"current_state": run.current_state, "needs_revise": False, "halted": _should_halt()}
+
+    def node_compliance(state: PipelineGraphState) -> PipelineGraphState:
+        nonlocal step_idx
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+
+        t0 = time.perf_counter()
+        scored_items = cp.get("scored_items", [])
+        co_res = compliance.execute(scored_items, run.blind_mode)
+        lat = round((time.perf_counter() - t0) * 1000.0, 2)
+        run.tokens_used += co_res["tokens"]
+        _record_trace(
+            db,
+            run_id=run.id,
+            step_index=step_idx,
+            state="COMPLIANCE_CHECKED",
+            agent_name=compliance.name,
+            input_obj={"blind_mode": run.blind_mode, "count": len(scored_items)},
+            output_summary=co_res["output"],
+            tool_calls=co_res["tool_calls"],
+            model_ids=co_res["model_ids"],
+            latency_ms=lat,
+            tokens=co_res["tokens"],
+        )
+        step_idx += 1
+        cp["scored_items"] = co_res["scored_items"]
+        transition_state(db, run, "COMPLIANCE_CHECKED", cp)
+        db.commit()
+        return {"current_state": run.current_state, "halted": _should_halt()}
+
+    def node_persist_awaiting(state: PipelineGraphState) -> PipelineGraphState:
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+        db.execute(delete(RankedCandidate).where(RankedCandidate.run_id == run.id))
+        for item in cp.get("scored_items", []):
+            db.add(
+                RankedCandidate(
+                    id=f"rc_{uuid.uuid4().hex[:14]}",
+                    run_id=run.id,
+                    job_id=job.id,
+                    resume_id=item["resume_id"],
+                    rank=item["rank"],
+                    overall_score=item["overall_score"],
+                    subscores_json=json.dumps(item["subscores"]),
+                    must_have_gaps_json=json.dumps(item["must_have_gaps"]),
+                    flags_json=json.dumps(item["flags"]),
+                    decision_status=item["decision_status"],
+                    explanation_json=json.dumps(item["explanation"]),
+                )
+            )
+        transition_state(db, run, "AWAITING_HUMAN")
+        db.commit()
+        return {"current_state": run.current_state, "halted": _should_halt()}
+
+    def node_complete_run(state: PipelineGraphState) -> PipelineGraphState:
+        if _check_caps():
+            return {"current_state": run.current_state, "halted": True}
+        transition_state(db, run, "COMPLETED")
+        db.commit()
+        return {"current_state": run.current_state, "halted": True}
+
+    graph = _build_ranking_graph(
+        {
+            "route_entry": node_route_entry,
+            "planner_extractor": node_planner_extractor,
+            "retriever": node_retriever,
+            "ranker": node_ranker,
+            "critic": node_critic,
+            "revise_step": node_revise_step,
+            "compliance": node_compliance,
+            "persist_awaiting": node_persist_awaiting,
+            "complete_run": node_complete_run,
+        }
+    )
+
     try:
-        while run.current_state not in TERMINAL_STATES:
-            if _check_caps():
-                return run
-
-            state = run.current_state
-            t0 = time.perf_counter()
-
-            if state == "PLANNED":
-                res = planner.execute(job, run)
-                lat = round((time.perf_counter() - t0) * 1000.0, 2)
-                run.tokens_used += res["tokens"]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="JD_EXTRACTED",
-                    agent_name=planner.name,
-                    input_obj={"job_id": job.id},
-                    output_summary=res["output"],
-                    tool_calls=res["tool_calls"],
-                    model_ids=res["model_ids"],
-                    latency_ms=lat,
-                    tokens=res["tokens"],
-                )
-                step_idx += 1
-
-                t1 = time.perf_counter()
-                ext_res = extractor.execute(db, job)
-                lat2 = round((time.perf_counter() - t1) * 1000.0, 2)
-                run.tokens_used += ext_res["tokens"]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="JD_EXTRACTED",
-                    agent_name=extractor.name,
-                    input_obj={"job_id": job.id},
-                    output_summary=ext_res["output"],
-                    tool_calls=ext_res["tool_calls"],
-                    model_ids=ext_res["model_ids"],
-                    latency_ms=lat2,
-                    tokens=ext_res["tokens"],
-                )
-                step_idx += 1
-                transition_state(db, run, "JD_EXTRACTED", {"jd_extracted": True})
-                db.commit()
-
-            elif state in ("JD_EXTRACTED", "REVISE"):
-                if state == "REVISE":
-                    transition_state(db, run, "RETRIEVED")
-                    # Next loop iteration executes RETRIEVED -> RANKED
-                    db.commit()
-                    continue
-
-                top_n = 80 if run.iteration_count > 0 else 50
-                ret_res = retriever.execute(db, job, run, resumes, top_n=top_n)
-                lat = round((time.perf_counter() - t0) * 1000.0, 2)
-                run.tokens_used += ret_res["tokens"]
-                run.index_version = ret_res["index_version"]
-                fused_dicts = [
-                    {
-                        "doc_id": f.doc_id,
-                        "rrf_score": f.rrf_score,
-                        "bm25_rank": f.bm25_rank,
-                        "bm25_score": f.bm25_score,
-                        "dense_rank": f.dense_rank,
-                        "dense_score": f.dense_score,
-                    }
-                    for f in ret_res["fused"]
-                ]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="RETRIEVED",
-                    agent_name=retriever.name,
-                    input_obj={"job_id": job.id, "top_n": top_n},
-                    output_summary=ret_res["output"],
-                    tool_calls=ret_res["tool_calls"],
-                    model_ids=ret_res["model_ids"],
-                    latency_ms=lat,
-                    tokens=ret_res["tokens"],
-                )
-                step_idx += 1
-                cp.update(
-                    {
-                        "fused": fused_dicts,
-                        "embedding_model_id": ret_res["embedding_model_id"],
-                        "index_version": ret_res["index_version"],
-                    }
-                )
-                transition_state(db, run, "RETRIEVED", cp)
-                db.commit()
-
-            elif state == "RETRIEVED":
-                fused_objs = [FusedCandidate(**fd) for fd in cp.get("fused", [])]
-                docs_by_id = {r.id: (r.masked_text if run.blind_mode else r.clean_text) for r in resumes}
-                emb_id = cp.get("embedding_model_id", "tfidf-svd-256-local")
-                idx_ver = cp.get("index_version", run.index_version)
-
-                if not fused_objs:
-                    # Fallback if REVISE jumped into RETRIEVED directly
-                    ret_res = retriever.execute(db, job, run, resumes, top_n=80)
-                    fused_objs = ret_res["fused"]
-                    emb_id = ret_res["embedding_model_id"]
-                    idx_ver = ret_res["index_version"]
-
-                rk_res = ranker.execute(
-                    db, job, run, fused_objs, docs_by_id, resumes_by_id, emb_id, idx_ver
-                )
-                lat = round((time.perf_counter() - t0) * 1000.0, 2)
-                run.tokens_used += rk_res["tokens"]
-                run.model_ids_used_json = json.dumps(rk_res["model_ids_used"])
-                run.scoring_config_version = rk_res["scoring_config_version"]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="RANKED",
-                    agent_name=ranker.name,
-                    input_obj={"candidate_count": len(fused_objs)},
-                    output_summary=rk_res["output"],
-                    tool_calls=rk_res["tool_calls"],
-                    model_ids=rk_res["model_ids"],
-                    latency_ms=lat,
-                    tokens=rk_res["tokens"],
-                )
-                step_idx += 1
-                cp["scored_items"] = rk_res["scored_items"]
-                transition_state(db, run, "RANKED", cp)
-                db.commit()
-
-            elif state == "RANKED":
-                scored_items = cp.get("scored_items", [])
-                cr_res = critic.execute(scored_items, resumes_by_id, run.iteration_count, run.max_iterations)
-                lat = round((time.perf_counter() - t0) * 1000.0, 2)
-                run.tokens_used += cr_res["tokens"]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="CRITIQUED",
-                    agent_name=critic.name,
-                    input_obj={"scored_count": len(scored_items)},
-                    output_summary=cr_res["output"],
-                    tool_calls=cr_res["tool_calls"],
-                    model_ids=cr_res["model_ids"],
-                    latency_ms=lat,
-                    tokens=cr_res["tokens"],
-                )
-                step_idx += 1
-                cp["needs_revise"] = cr_res["needs_revise"]
-                transition_state(db, run, "CRITIQUED", cp)
-                db.commit()
-
-            elif state == "CRITIQUED":
-                if cp.get("needs_revise"):
-                    run.iteration_count += 1
-                    transition_state(db, run, "REVISE", {"fused": []})
-                    db.commit()
-                    continue
-
-                scored_items = cp.get("scored_items", [])
-                co_res = compliance.execute(scored_items, run.blind_mode)
-                lat = round((time.perf_counter() - t0) * 1000.0, 2)
-                run.tokens_used += co_res["tokens"]
-                _record_trace(
-                    db,
-                    run_id=run.id,
-                    step_index=step_idx,
-                    state="COMPLIANCE_CHECKED",
-                    agent_name=compliance.name,
-                    input_obj={"blind_mode": run.blind_mode, "count": len(scored_items)},
-                    output_summary=co_res["output"],
-                    tool_calls=co_res["tool_calls"],
-                    model_ids=co_res["model_ids"],
-                    latency_ms=lat,
-                    tokens=co_res["tokens"],
-                )
-                step_idx += 1
-                cp["scored_items"] = co_res["scored_items"]
-                transition_state(db, run, "COMPLIANCE_CHECKED", cp)
-                db.commit()
-
-            elif state == "COMPLIANCE_CHECKED":
-                # Persist RankedCandidate rows and enter AWAITING_HUMAN -> COMPLETED
-                db.execute(delete(RankedCandidate).where(RankedCandidate.run_id == run.id))
-                for item in cp.get("scored_items", []):
-                    db.add(
-                        RankedCandidate(
-                            id=f"rc_{uuid.uuid4().hex[:14]}",
-                            run_id=run.id,
-                            job_id=job.id,
-                            resume_id=item["resume_id"],
-                            rank=item["rank"],
-                            overall_score=item["overall_score"],
-                            subscores_json=json.dumps(item["subscores"]),
-                            must_have_gaps_json=json.dumps(item["must_have_gaps"]),
-                            flags_json=json.dumps(item["flags"]),
-                            decision_status=item["decision_status"],
-                            explanation_json=json.dumps(item["explanation"]),
-                        )
-                    )
-                transition_state(db, run, "AWAITING_HUMAN")
-                db.commit()
-
-            elif state == "AWAITING_HUMAN":
-                # Run finishes producing recommendations; human approvals happen via /approvals
-                transition_state(db, run, "COMPLETED")
-                db.commit()
-
-            if pause_after_state and run.current_state == pause_after_state:
-                return run
-
+        graph.invoke(
+            {
+                "run_id": run.id,
+                "current_state": run.current_state,
+                "pause_after_state": pause_after_state,
+                "halted": False,
+                "needs_revise": bool(cp.get("needs_revise")),
+            },
+            config={"configurable": {"thread_id": f"{run.id}:{uuid.uuid4().hex[:8]}"}, "recursion_limit": 25},
+        )
         return run
     except Exception as exc:
         run.error_message = str(exc)
@@ -821,7 +997,7 @@ def execute_ranking_run(
             run_id=run.id,
             step_index=step_idx,
             state="FAILED",
-            agent_name="StateMachineRunner",
+            agent_name="LangGraphRunner",
             input_obj={"state": run.current_state},
             output_summary={"error": str(exc)},
             tool_calls=[],

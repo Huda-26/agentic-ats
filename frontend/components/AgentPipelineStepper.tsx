@@ -5,7 +5,7 @@ import { CheckCircle2, Clock, Cpu, Loader2, ShieldCheck } from 'lucide-react'
 const AGENT_PIPELINE = [
   { name: 'PlannerAgent', label: 'Plan & Caps' },
   { name: 'ExtractorAgent', label: 'JD Criteria' },
-  { name: 'RetrieverAgent', label: 'BM25 + Dense + RRF' },
+  { name: 'RetrieverAgent', label: 'BM25 + FAISS + RRF' },
   { name: 'RankerAgent', label: 'Top-50 Rerank & Explain' },
   { name: 'CriticAgent', label: 'Span & Stuffing Audit' },
   { name: 'ComplianceAgent', label: 'PII & Policy Guard' },
@@ -24,6 +24,12 @@ export function AgentPipelineStepper({ steps, streaming = false }: AgentPipeline
 
   return (
     <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+        <span className="inline-flex items-center gap-1.5 font-mono font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/50 px-2.5 py-0.5 rounded-full">
+          <ShieldCheck className="w-3.5 h-3.5" /> LangGraph StateGraph · 6 Agents
+        </span>
+        <span className="font-mono">FAISS IndexFlatIP + Hugging Face Cross-Encoder</span>
+      </div>
       {/* Horizontal 6-Agent Visual Node Track */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
         {AGENT_PIPELINE.map((node, idx) => {

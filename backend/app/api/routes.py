@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import fitz
-from fastapi import APIRouter, BackgroundTasks, Depends, File, Header, HTTPException, Query, Request, Response, UploadFile, status
+from fastapi import APIRouter, BackgroundTasks, Depends, File, Form, Header, HTTPException, Query, Request, Response, UploadFile, status
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select
@@ -33,6 +33,7 @@ from backend.app.audit.service import record_audit_event, verify_audit_chain
 from backend.app.comms.service import dispatch_outbox_email, emit_webhook_event, queue_outbox_email, serialize_outbox
 from backend.app.compliance.approvals import decide_approval, guard_no_direct_adverse_status, propose_adverse_action
 from backend.app.compliance.erasure import erase_candidate
+from backend.app.compliance.retention import build_retention_report, execute_retention_purge
 from backend.app.core.config import get_settings, load_scoring_config
 from backend.app.core.security import (
     create_token,
@@ -42,7 +43,8 @@ from backend.app.core.security import (
     verify_password,
 )
 from backend.app.db import database as db_mod
-from backend.app.db.database import get_db
+from backend.app.db.database import get_database_backend_info, get_db
+from backend.app.retrieval.dense_index import DenseIndex
 from backend.app.db.models import (
     AgentTrace,
     Approval,
@@ -92,9 +94,22 @@ class RefreshRequest(BaseModel):
     refresh_token: str
 
 
+def _runtime_stack_info() -> dict[str, Any]:
+    db_info = get_database_backend_info(db_mod.engine)
+    return {
+        "frontend": "React.js (React 18 + Next.js 15)",
+        "backend": "Python + FastAPI",
+        "database": "PostgreSQL (SQLAlchemy + psycopg + Alembic)" if db_info["is_postgres"] else "SQLite fallback (PostgreSQL + psycopg + Alembic ready via DATABASE_URL)",
+        "database_details": db_info,
+        "vector_search": f"FAISS ({DenseIndex.vector_engine})",
+        "agent_framework": "LangGraph (StateGraph + MemorySaver)",
+        "ai_models": "Hugging Face (BAAI/bge-small-en-v1.5 + cross-encoder/ms-marco-MiniLM-L-6-v2)",
+    }
+
+
 @router.get("/health")
 def health():
-    return {"status": "ok", "service": "agentic-ats"}
+    return {"status": "ok", "service": "agentic-ats", "stack": _runtime_stack_info()}
 
 
 @router.post("/auth/login", dependencies=[Depends(rate_limit(limit=30, window_s=60))])
@@ -221,6 +236,7 @@ def dashboard_summary(user: User = Depends(get_current_user), db: Session = Depe
             for r in recent_runs
         ],
         "models_health": models,
+        "stack": _runtime_stack_info(),
     }
 
 
@@ -777,7 +793,7 @@ def decide_approval_endpoint(
 # --- Model Registry ---
 @router.get("/models")
 def api_list_models(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
-    return {"models": [m.model_dump() for m in list_models(db)]}
+    return {"models": [m.model_dump() for m in list_models(db)], "stack": _runtime_stack_info()}
 
 
 @router.get("/models/{model_id:path}/card")
@@ -1187,6 +1203,154 @@ def public_fair_jobs_board(db: Session = Depends(get_db)):
             for j in rows
         ]
     }
+
+
+@router.post("/candidate-portal/apply", status_code=201, dependencies=[Depends(rate_limit(limit=20, window_s=60))])
+async def public_apply_to_job(
+    job_id: str = Form(...),
+    full_name: str = Form(...),
+    email: str = Form(...),
+    file: UploadFile = File(...),
+    db: Session = Depends(get_db),
+):
+    job = db.execute(select(Job).where(Job.id == job_id)).scalar_one_or_none()
+    if not job or job.status == "closed":
+        raise HTTPException(status_code=404, detail=f"Open job '{job_id}' not found")
+
+    fname = Path(file.filename or "application.pdf").name
+    ext = Path(fname).suffix.lower()
+    if ext not in (".pdf", ".docx"):
+        raise HTTPException(status_code=400, detail=f"Unsupported file type '{ext}'. Allowed: .pdf, .docx")
+    data = await file.read()
+    if len(data) > 10 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail="File exceeds 10MB limit")
+    if ext == ".pdf" and not data.startswith(b"%PDF"):
+        raise HTTPException(status_code=400, detail="File failed PDF magic-byte check")
+
+    settings = get_settings()
+    rid = f"R_APP_{uuid.uuid4().hex[:8].upper()}"
+    save_path = settings.uploads_dir / f"{rid}_{fname}"
+    save_path.write_bytes(data)
+
+    row, parsed = ingest_resume_to_db(db, file_path=save_path, doc_id=rid, org_id=job.org_id)
+    if full_name.strip():
+        row.name = full_name.strip()
+    if email.strip():
+        row.email = email.strip()
+
+    pipe = CandidatePipeline(
+        id=f"pipe_{uuid.uuid4().hex[:14]}",
+        job_id=job.id,
+        resume_id=row.id,
+        run_id=None,
+        stage="applied",
+        notes=f"Self-applied via Public Candidate Portal ({fname})",
+        owner="candidate-portal",
+        org_id=job.org_id,
+    )
+    db.add(pipe)
+
+    queue_outbox_email(
+        db,
+        job_id=job.id,
+        resume_id=row.id,
+        run_id=None,
+        recipient_email=row.email or email.strip(),
+        recipient_name=row.name or full_name.strip(),
+        subject=f"Application received for {job.title} ({job.id})",
+        body=(
+            f"Hello {row.name or full_name.strip()},\n\n"
+            f"We received your application for {job.title} at {job.company}.\n"
+            f"Your application tracking reference ID is: {row.id}\n\n"
+            "Human Oversight Guarantee: Automated screening only surfaces verifiable resume evidence; "
+            "no rejection or offer is finalized without human review.\n"
+        ),
+        category="feedback",
+        created_by="candidate-portal",
+        org_id=job.org_id,
+    )
+    record_audit_event(
+        db,
+        actor="candidate-portal",
+        actor_role="public",
+        action="candidate_self_applied",
+        resource_type="pipeline",
+        resource_id=pipe.id,
+        reason=f"Public application submitted for job {job.id}",
+        after_state={"job_id": job.id, "resume_id": row.id, "stage": "applied"},
+    )
+    db.commit()
+
+    readability = ResumeReadabilityAgent().inspect_bytes(db, filename=fname, content=data, org_id=job.org_id)
+    return {
+        "application_id": pipe.id,
+        "resume_id": row.id,
+        "job_id": job.id,
+        "job_title": job.title,
+        "stage": "applied",
+        "readability_score": readability["readability_score"],
+        "evidenced_skills_count": len(parsed.skills_evidenced),
+        "has_injection": row.has_injection,
+        "transparency_summary": "Application recorded. Use your Resume ID to track stage transitions or request erasure.",
+    }
+
+
+@router.get("/candidate-portal/status/{resume_id}")
+def public_application_status(resume_id: str, db: Session = Depends(get_db)):
+    resume = db.execute(select(Resume).where(Resume.id == resume_id)).scalar_one_or_none()
+    if not resume:
+        raise HTTPException(status_code=404, detail=f"Application '{resume_id}' not found")
+    pipes = (
+        db.execute(select(CandidatePipeline).where(CandidatePipeline.resume_id == resume_id).order_by(CandidatePipeline.updated_at.desc()))
+        .scalars()
+        .all()
+    )
+    jobs_map = {j.id: j for j in db.execute(select(Job).where(Job.org_id == resume.org_id)).scalars().all()}
+    return {
+        "resume_id": resume.id,
+        "submitted_at": resume.created_at.isoformat(),
+        "extractor_used": resume.extractor_used,
+        "is_scanned": resume.is_scanned,
+        "has_injection": resume.has_injection,
+        "applications": [
+            {
+                "application_id": p.id,
+                "job_id": p.job_id,
+                "job_title": jobs_map[p.job_id].title if p.job_id in jobs_map else p.job_id,
+                "company": jobs_map[p.job_id].company if p.job_id in jobs_map else "",
+                "stage": p.stage,
+                "updated_at": p.updated_at.isoformat(),
+            }
+            for p in pipes
+        ],
+        "human_oversight": "Final hiring or rejection decisions always require human approver sign-off.",
+    }
+
+
+@router.get("/privacy/retention-report")
+def api_retention_report(
+    retention_days: int | None = Query(None, ge=1, le=3650),
+    user: User = Depends(require_roles("admin", "auditor", "approver")),
+    db: Session = Depends(get_db),
+):
+    return build_retention_report(db, org_id=user.org_id, retention_days=retention_days)
+
+
+@router.post("/privacy/retention-purge")
+def api_retention_purge(
+    dry_run: bool = Query(True),
+    retention_days: int | None = Query(None, ge=1, le=3650),
+    user: User = Depends(require_roles("admin", "approver")),
+    db: Session = Depends(get_db),
+):
+    return execute_retention_purge(
+        db,
+        org_id=user.org_id,
+        actor=user.username,
+        actor_role=user.role,
+        retention_days=retention_days,
+        dry_run=dry_run,
+    )
 
 
 @router.post("/rankings/{run_id}/candidates/{resume_id}/feedback")

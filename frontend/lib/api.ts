@@ -33,6 +33,11 @@ export async function getMeApi() {
   return data as AuthUser
 }
 
+export async function getHealthApi() {
+  const { data } = await api.get('/health')
+  return data
+}
+
 export async function getDashboardSummary() {
   const { data } = await api.get('/dashboard/summary')
   return data
@@ -312,4 +317,33 @@ export async function rateHumanQrelApi(payload: { job_id: string; resume_id: str
 export async function listHumanQrelsApi() {
   const { data } = await api.get('/eval/qrels')
   return data as { qrels: any[]; metrics: any }
+}
+
+export async function publicApplyJobApi(payload: { job_id: string; full_name: string; email: string; file: File }) {
+  const form = new FormData()
+  form.append('job_id', payload.job_id)
+  form.append('full_name', payload.full_name)
+  form.append('email', payload.email)
+  form.append('file', payload.file)
+  const { data } = await api.post('/candidate-portal/apply', form, {
+    headers: { 'Content-Type': 'multipart/form-data' },
+  })
+  return data
+}
+
+export async function publicApplicationStatusApi(resumeId: string) {
+  const { data } = await api.get(`/candidate-portal/status/${encodeURIComponent(resumeId)}`)
+  return data
+}
+
+export async function getRetentionReportApi(retentionDays?: number) {
+  const q = retentionDays ? `?retention_days=${retentionDays}` : ''
+  const { data } = await api.get(`/privacy/retention-report${q}`)
+  return data
+}
+
+export async function runRetentionPurgeApi(dryRun = true, retentionDays?: number) {
+  const q = retentionDays ? `&retention_days=${retentionDays}` : ''
+  const { data } = await api.post(`/privacy/retention-purge?dry_run=${dryRun}${q}`)
+  return data
 }

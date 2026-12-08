@@ -316,6 +316,25 @@ export default function DashboardPage() {
                     </div>
                   ))}
                 </div>
+                {data.stack && (
+                  <div className="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                    {[
+                      'React.js',
+                      'FastAPI',
+                      data.stack.database_details?.is_postgres ? 'PostgreSQL' : 'PostgreSQL/SQLite',
+                      'FAISS',
+                      'LangGraph',
+                      'Hugging Face',
+                    ].map((badge) => (
+                      <span
+                        key={badge}
+                        className="font-mono text-[10px] px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                      >
+                        {badge}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </section>
           </div>

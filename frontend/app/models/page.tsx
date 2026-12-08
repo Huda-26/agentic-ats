@@ -3,13 +3,14 @@
 import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { AppShell } from '@/components/AppShell'
-import { getEvalResultsApi, getModelCardApi, listHumanQrelsApi, listModelsApi } from '@/lib/api'
+import { getEvalResultsApi, getHealthApi, getModelCardApi, listHumanQrelsApi, listModelsApi } from '@/lib/api'
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend } from 'recharts'
-import { AlertTriangle, CheckCircle2, Cpu, FileText, X } from 'lucide-react'
+import { AlertTriangle, CheckCircle2, Cpu, FileText, Layers, X } from 'lucide-react'
 
 export default function ModelsAndEvalPage() {
   const [selectedModelId, setSelectedModelId] = useState<string | null>(null)
 
+  const { data: healthData } = useQuery({ queryKey: ['health'], queryFn: getHealthApi })
   const { data: models, isLoading: mLoading } = useQuery({ queryKey: ['models'], queryFn: listModelsApi })
   const { data: card } = useQuery({
     queryKey: ['model-card', selectedModelId],
@@ -39,6 +40,33 @@ export default function ModelsAndEvalPage() {
             </p>
           </div>
         </div>
+
+        {/* Runtime Technology Stack */}
+        <section className="bg-white dark:bg-[#111827] rounded-xl border border-slate-200 dark:border-slate-800 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 className="text-sm font-semibold text-slate-900 dark:text-white flex items-center gap-2 font-heading">
+              <Layers className="w-4 h-4 text-indigo-600 dark:text-indigo-400" /> Runtime Technology Stack
+            </h2>
+            <span className="font-mono text-[11px] px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold">
+              {healthData?.stack?.database_details?.is_postgres ? 'PostgreSQL Active' : 'PostgreSQL Ready (SQLite Fallback)'}
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            {[
+              ['Frontend', healthData?.stack?.frontend || 'React.js (React 18 + Next.js 15)'],
+              ['Backend', healthData?.stack?.backend || 'Python + FastAPI'],
+              ['Database', healthData?.stack?.database || 'PostgreSQL (SQLAlchemy + psycopg + Alembic)'],
+              ['Vector Search', healthData?.stack?.vector_search || 'FAISS (faiss-IndexFlatIP)'],
+              ['Agent Framework', healthData?.stack?.agent_framework || 'LangGraph (StateGraph + MemorySaver)'],
+              ['AI Models', healthData?.stack?.ai_models || 'Hugging Face (BAAI/bge-small-en-v1.5 + MS MARCO MiniLM)'],
+            ].map(([lbl, val]) => (
+              <div key={lbl} className="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-3">
+                <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">{lbl}</div>
+                <div className="font-mono text-xs font-medium text-slate-800 dark:text-slate-200 mt-1 break-words">{val}</div>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* Model Registry */}
         <section className="bg-white dark:bg-[#111827] rounded-xl border border-slate-200 dark:border-slate-800 p-5">

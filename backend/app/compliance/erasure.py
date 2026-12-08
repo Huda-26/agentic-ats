@@ -9,7 +9,17 @@ from sqlalchemy.orm import Session
 
 from backend.app.audit.service import record_audit_event
 from backend.app.core.config import get_settings
-from backend.app.db.models import AgentTrace, Approval, RankedCandidate, RankingRun, Resume
+from backend.app.db.models import (
+    AgentTrace,
+    Approval,
+    CandidatePipeline,
+    EmailOutbox,
+    HumanQrel,
+    InterviewFeedback,
+    RankedCandidate,
+    RankingRun,
+    Resume,
+)
 from backend.app.retrieval.bm25_index import BM25Index
 from backend.app.retrieval.dense_index import DenseEmbedder, DenseIndex
 
@@ -76,12 +86,17 @@ def erase_candidate(
             keep_mask = [i for i, did in enumerate(dense.doc_ids) if did != resume_id]
             dense.doc_ids = [dense.doc_ids[i] for i in keep_mask]
             dense.embeddings = dense.embeddings[keep_mask] if keep_mask else np.zeros((0, dense.embeddings.shape[1]), dtype=np.float32)
+            dense._rebuild_faiss_index()
             dense.save(settings.indexes_dir)
             dense_removed = True
 
-    # 3. Delete RankedCandidate & Approval rows
+    # 3. Delete RankedCandidate, Approval, Pipeline, Scorecard, Qrel, and Outbox rows
     db.execute(delete(Approval).where(Approval.resume_id == resume_id))
     db.execute(delete(RankedCandidate).where(RankedCandidate.resume_id == resume_id))
+    db.execute(delete(CandidatePipeline).where(CandidatePipeline.resume_id == resume_id))
+    db.execute(delete(InterviewFeedback).where(InterviewFeedback.resume_id == resume_id))
+    db.execute(delete(HumanQrel).where(HumanQrel.resume_id == resume_id))
+    db.execute(delete(EmailOutbox).where(EmailOutbox.resume_id == resume_id))
 
     # 4. Scrub any PII/resume_id references from RankingRun checkpoints & AgentTrace outputs
     for run in db.execute(select(RankingRun)).scalars().all():
